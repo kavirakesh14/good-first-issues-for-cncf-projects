@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T04:57:37.247010+00:00",
+  "last_updated": "2026-11-29T14:56:10.877083+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -67806,24 +67806,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "ci: declare least-privilege permissions in every workflow",
-      "url": "https://github.com/oras-project/oras/issues/2414",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "ci",
-        "github_actions"
-      ],
-      "created_at": "2026-11-28T19:29:47Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
       "title": "ci: open the monthly bump PR automatically",
       "url": "https://github.com/oras-project/oras/issues/2413",
       "labels": [
@@ -80081,11 +80063,78 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
+      "title": "ci-flake: github.com/hivecommons/hive/pkg/hub.TestMarketplaceStartRefreshDisabledAndSeedGate",
+      "url": "https://github.com/hivecommons/hive/issues/20392",
+      "labels": [
+        "help wanted",
+        "ci-flake",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-11-29T13:54:19Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[scanner] Supervisor policies should read agent health with hive-status faults",
+      "url": "https://github.com/hivecommons/hive/issues/20377",
+      "labels": [
+        "help wanted",
+        "agent/scanner",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-11-29T08:10:53Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "The default supervisor policy judges health by bead activity, has no end rule, and reads the whole store",
+      "url": "https://github.com/hivecommons/hive/issues/20373",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-11-29T07:55:57Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "A turn that only writes beads is reported as ended_no_visible_action",
+      "url": "https://github.com/hivecommons/hive/issues/20368",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-11-29T07:23:47Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
       "title": "converse does not let an ADVISORY agent comment through the Forgejo request relay",
       "url": "https://github.com/hivecommons/hive/issues/20349",
       "labels": [
         "help wanted",
-        "hive/claimed-by-scanner",
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-11-29T02:26:57Z"
