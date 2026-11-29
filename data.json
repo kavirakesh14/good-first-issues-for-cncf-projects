@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:17:15.663019+00:00",
+  "last_updated": "2026-11-29T04:57:37.247010+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -24809,23 +24809,6 @@
       "subcategory": "Container Runtime",
       "description": "A container runtime written in Rust",
       "ai_related": false,
-      "title": "[FEATURE]: build the device rule Emulator in one place for the cgroupfs v2 and systemd drivers",
-      "url": "https://github.com/youki-dev/youki/issues/3908",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "kind/cleanup"
-      ],
-      "created_at": "2026-11-21T14:43:58Z"
-    },
-    {
-      "repo": "youki-dev/youki",
-      "tier": "Sandbox",
-      "lang": "Rust",
-      "category": "Runtime",
-      "subcategory": "Container Runtime",
-      "description": "A container runtime written in Rust",
-      "ai_related": false,
       "title": "refactor(test): move checkpoint-only tests out of ContainerLifecycle into a dedicated checkpoint test group",
       "url": "https://github.com/youki-dev/youki/issues/3641",
       "labels": [
@@ -25343,7 +25326,8 @@
       "labels": [
         "kind/enhancement",
         "help wanted",
-        "good first issue"
+        "good first issue",
+        "lifecycle/stale"
       ],
       "created_at": "2019-02-13T17:44:24Z"
     },
@@ -67840,6 +67824,76 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
+      "title": "ci: open the monthly bump PR automatically",
+      "url": "https://github.com/oras-project/oras/issues/2413",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "ci",
+        "github_actions"
+      ],
+      "created_at": "2026-11-28T19:29:45Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "ci: validate the release in CI and publish it after one maintainer approval",
+      "url": "https://github.com/oras-project/oras/issues/2412",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "ci",
+        "github_actions"
+      ],
+      "created_at": "2026-11-28T19:29:43Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "ci: tag the release when the bump PR merges, using the release GitHub App",
+      "url": "https://github.com/oras-project/oras/issues/2411",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "ci",
+        "github_actions"
+      ],
+      "created_at": "2026-11-28T19:29:41Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "oras push: support streamed uploading from stdin",
+      "url": "https://github.com/oras-project/oras/issues/2409",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-11-28T15:35:37Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
       "title": "refactor: use ClientBuilder debug logging for --debug",
       "url": "https://github.com/oras-project/oras/issues/2389",
       "labels": [
@@ -67847,6 +67901,22 @@
         "logging"
       ],
       "created_at": "2026-11-27T02:47:07Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "Support multiple tags, formatted output and TTY progress in `oras check`",
+      "url": "https://github.com/oras-project/oras/issues/2361",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-11-25T00:57:40Z"
     },
     {
       "repo": "oras-project/oras",
@@ -68525,21 +68595,6 @@
         "good first issue"
       ],
       "created_at": "2021-06-21T15:13:26Z"
-    },
-    {
-      "repo": "project-stacker/stacker",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Stacker is a tool for building OCI images and related artifacts such as SBOMs natively via a declarative yaml format.",
-      "ai_related": false,
-      "title": "cached dir content changed message should print out *what* changed ",
-      "url": "https://github.com/project-stacker/stacker/issues/159",
-      "labels": [
-        "good first issue"
-      ],
-      "created_at": "2021-04-21T20:07:26Z"
     },
     {
       "repo": "telepresenceio/telepresence",
@@ -80026,15 +80081,50 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "Forgejo-only hive: `hive-review --record-verdict` is rejected like every review request, and the CLI says the verdict was recorded",
-      "url": "https://github.com/hivecommons/hive/issues/20288",
+      "title": "converse does not let an ADVISORY agent comment through the Forgejo request relay",
+      "url": "https://github.com/hivecommons/hive/issues/20349",
       "labels": [
         "help wanted",
-        "hive/verified-open",
-        "stage/010-actionable",
-        "hive/partially-addressed"
+        "hive/claimed-by-scanner",
+        "stage/040-covered-by-pr"
       ],
-      "created_at": "2026-11-28T17:59:07Z"
+      "created_at": "2026-11-29T02:26:57Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "The no-GitHub supervisor kick on a Forgejo-only hive names GitHub and never names the forge",
+      "url": "https://github.com/hivecommons/hive/issues/20347",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-11-29T02:14:37Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[architect] Gate proposal: hand-copied policy rules drift (push sign-off is the 4th instance)",
+      "url": "https://github.com/hivecommons/hive/issues/20338",
+      "labels": [
+        "help wanted",
+        "agent/architect",
+        "architecture",
+        "tech-debt",
+        "stage/045-needs-decision"
+      ],
+      "created_at": "2026-11-29T00:19:25Z"
     },
     {
       "repo": "hivecommons/hive",
