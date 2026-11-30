@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T23:40:06.202410+00:00",
+  "last_updated": "2026-11-30T05:34:07.324872+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -2540,24 +2540,6 @@
         "language/go"
       ],
       "created_at": "2026-11-22T14:09:58Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[mesheryctl] Fix duplicate word \"one one\" in system context switch description",
-      "url": "https://github.com/meshery/meshery/issues/24084",
-      "labels": [
-        "kind/bug",
-        "good first issue",
-        "component/mesheryctl",
-        "language/go"
-      ],
-      "created_at": "2026-11-21T12:34:31Z"
     },
     {
       "repo": "meshery/meshery",
@@ -11914,27 +11896,6 @@
         "priority/normal"
       ],
       "created_at": "2026-08-30T23:32:14Z"
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "tier": "Incubating",
-      "lang": "Java",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-      "ai_related": false,
-      "title": "Combining client x509 cert credentials and JWT Authorization Grants creates audience clash",
-      "url": "https://github.com/keycloak/keycloak/issues/52192",
-      "labels": [
-        "area/oidc",
-        "kind/bug",
-        "help wanted",
-        "priority/low",
-        "status/auto-expire",
-        "status/auto-bump",
-        "team/core-protocols"
-      ],
-      "created_at": "2026-08-28T20:42:51Z"
     },
     {
       "repo": "keycloak/keycloak",
@@ -31610,6 +31571,57 @@
         "stage/stalled"
       ],
       "created_at": "2026-06-06T13:20:27Z"
+    },
+    {
+      "repo": "kubestellar/kubestellar",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
+      "ai_related": false,
+      "title": "bug: A recreate on the WDS caught by a disconnect makes the edge object flip between the old and the new spec (sub-issue of #4062)",
+      "url": "https://github.com/kubestellar/kubestellar/issues/4064",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "stage/010-actionable"
+      ],
+      "created_at": "2026-11-30T05:26:23Z"
+    },
+    {
+      "repo": "kubestellar/kubestellar",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
+      "ai_related": false,
+      "title": "bug: Recreating a broken StatefulSet on the WDS does not fix it on the edges (sub-issue of #4062)",
+      "url": "https://github.com/kubestellar/kubestellar/issues/4063",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "stage/010-actionable"
+      ],
+      "created_at": "2026-11-30T04:40:37Z"
+    },
+    {
+      "repo": "kubestellar/kubestellar",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
+      "ai_related": false,
+      "title": "bug: A recreate on the WDS (delete, then create) is delivered to the edges as an in-place update (Race Condition)",
+      "url": "https://github.com/kubestellar/kubestellar/issues/4062",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "stage/010-actionable"
+      ],
+      "created_at": "2026-11-30T04:11:40Z"
     },
     {
       "repo": "kubestellar/kubestellar",
@@ -66138,7 +66150,8 @@
       "title": "fix: `TestStatusWaitForDelete` flakes due to `WaitForDelete` informer initialization race",
       "url": "https://github.com/helm/helm/issues/32261",
       "labels": [
-        "help wanted"
+        "help wanted",
+        "Stale"
       ],
       "created_at": "2026-06-23T20:31:07Z"
     },
@@ -80029,14 +80042,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[scanner] 🌱 test: Forgejo hive lane catalog, contributor-assign, dashboard-hold and ci-state scenarios",
-      "url": "https://github.com/hivecommons/hive/issues/20417",
+      "title": "[selfreport] ioscan_classifier_unavailable: ioscan classifier failed closed; text withheld",
+      "url": "https://github.com/hivecommons/hive/issues/20517",
       "labels": [
-        "good first issue",
-        "agent/scanner",
-        "blocked"
+        "help wanted",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
-      "created_at": "2026-11-29T18:05:24Z"
+      "created_at": "2026-11-30T05:29:49Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80046,47 +80059,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[scanner] beads: stamp filed_by=hive on spektacular import, plan epics and plan-review remove",
-      "url": "https://github.com/hivecommons/hive/issues/20487",
+      "title": "A Forgejo-only hive logs about 26 GitHub-only warnings an hour: SHA hold, duplicate-PR guard, complexity snapshot",
+      "url": "https://github.com/hivecommons/hive/issues/20515",
       "labels": [
         "help wanted",
-        "agent/scanner"
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
       ],
-      "created_at": "2026-11-29T23:39:42Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[scanner] beads: add filed_by=hive provenance stamp, check it in hiveFiledBead, stamp supervisor fault beads",
-      "url": "https://github.com/hivecommons/hive/issues/20486",
-      "labels": [
-        "help wanted",
-        "agent/scanner"
-      ],
-      "created_at": "2026-11-29T23:39:22Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[architect] hiveFiledBead denylist misses hive bead writers again (#20445 supervisor fault beads): stamp provenance at the writer",
-      "url": "https://github.com/hivecommons/hive/issues/20485",
-      "labels": [
-        "help wanted",
-        "agent/architect",
-        "architecture",
-        "tech-debt"
-      ],
-      "created_at": "2026-11-29T23:32:53Z"
+      "created_at": "2026-11-30T05:15:55Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80101,7 +80081,6 @@
       "labels": [
         "help wanted",
         "agent/scanner",
-        "hive/claimed-by-scanner",
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-11-29T22:03:03Z"
@@ -80121,40 +80100,6 @@
         "stage/045-needs-decision"
       ],
       "created_at": "2026-11-29T22:02:43Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "Hub GitHub link: add a UI, name both logins on a refusal, and document that a GitHub App works",
-      "url": "https://github.com/hivecommons/hive/issues/20467",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-11-29T22:02:42Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "Hub dashboard reset button on the agent restarts pill fails with 'hive not found' on a self-hosted hub",
-      "url": "https://github.com/hivecommons/hive/issues/20454",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-11-29T21:02:39Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80203,7 +80148,6 @@
       "labels": [
         "help wanted",
         "agent/scanner",
-        "hive/claimed-by-scanner",
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-11-29T20:57:32Z"
@@ -80236,7 +80180,7 @@
       "url": "https://github.com/hivecommons/hive/issues/20434",
       "labels": [
         "help wanted",
-        "stage/010-actionable"
+        "stage/045-needs-decision"
       ],
       "created_at": "2026-11-29T19:31:52Z"
     },
@@ -80269,7 +80213,6 @@
       "labels": [
         "help wanted",
         "agent/scanner",
-        "hive/claimed-by-scanner",
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-11-29T18:05:39Z"
@@ -80287,7 +80230,6 @@
       "labels": [
         "help wanted",
         "agent/scanner",
-        "hive/claimed-by-scanner",
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-11-29T18:04:42Z"
@@ -80724,6 +80666,22 @@
       "subcategory": "Framework",
       "description": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
       "ai_related": true,
+      "title": "Manage external image versions in one place",
+      "url": "https://github.com/kserve/kserve/issues/6713",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-11-30T02:12:27Z"
+    },
+    {
+      "repo": "kserve/kserve",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Inference",
+      "subcategory": "Framework",
+      "description": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
+      "ai_related": true,
       "title": "Align llm-d component versions across KServe",
       "url": "https://github.com/kserve/kserve/issues/6699",
       "labels": [
@@ -80746,6 +80704,21 @@
         "good first issue"
       ],
       "created_at": "2026-05-22T05:37:27Z"
+    },
+    {
+      "repo": "llm-d/llm-d",
+      "tier": "Sandbox",
+      "lang": "Python",
+      "category": "Inference",
+      "subcategory": "Framework",
+      "description": "llm-d is a Kubernetes-native, high-performance distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension, providing intelligent inference scheduling, prefix-cache-aware routing, prefill/decode disaggregation, hierarchical KV offloading, and traffic- and hardware-aware autoscaling across NVIDIA, AMD, Intel, and Google TPU accelerators.",
+      "ai_related": true,
+      "title": "[wide-ep] add GKE overlay to all wide-ep guides",
+      "url": "https://github.com/llm-d/llm-d/issues/2620",
+      "labels": [
+        "help wanted"
+      ],
+      "created_at": "2026-09-29T16:51:37Z"
     },
     {
       "repo": "llm-d/llm-d",
