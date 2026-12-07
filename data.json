@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:54:09.083627+00:00",
+  "last_updated": "2026-12-07T05:37:30.499465+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -25368,24 +25368,6 @@
         "area/tests"
       ],
       "created_at": "2026-08-26T23:59:28Z"
-    },
-    {
-      "repo": "agones-dev/agones",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Orchestration & Management",
-      "subcategory": "Scheduling & Orchestration",
-      "description": "Agones is a library for hosting, running, and scaling dedicated game servers on Kubernetes.",
-      "ai_related": false,
-      "title": "[Feature Proposal] - Run the C++ SDK conformance tests with AddressSanitizer and UndefinedBehaviorSanitizer",
-      "url": "https://github.com/agones-dev/agones/issues/4854",
-      "labels": [
-        "kind/feature",
-        "help wanted",
-        "good first issue",
-        "area/tests"
-      ],
-      "created_at": "2026-11-16T03:23:21Z"
     },
     {
       "repo": "agones-dev/agones",
@@ -67814,22 +67796,6 @@
       "created_at": "2021-02-02T20:05:09Z"
     },
     {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "oras push: support streamed uploading from stdin",
-      "url": "https://github.com/oras-project/oras/issues/2409",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2026-11-28T15:35:37Z"
-    },
-    {
       "repo": "podman-desktop/podman-desktop",
       "tier": "Sandbox",
       "lang": "TypeScript",
@@ -80082,16 +80048,15 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[dashboard] betty-gap: can you confirm the final details",
-      "url": "https://github.com/hivecommons/hive/issues/21914",
+      "title": "[shared-ci] NOTICE matches the module graph failing across hivecommons/hive",
+      "url": "https://github.com/hivecommons/hive/issues/21954",
       "labels": [
         "good first issue",
         "help wanted",
-        "stage/010-actionable",
-        "betty-gap",
-        "origin/dashboard"
+        "agent/scanner",
+        "stage/010-actionable"
       ],
-      "created_at": "2026-12-06T22:20:54Z"
+      "created_at": "2026-12-07T03:09:22Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80101,16 +80066,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[dashboard] betty-gap: jonas 930 albany california quorum repo",
-      "url": "https://github.com/hivecommons/hive/issues/21913",
+      "title": "[scanner] ✨ Aggregate run and PR statistics by run configuration, keeping a model-only rollup",
+      "url": "https://github.com/hivecommons/hive/issues/21933",
       "labels": [
-        "good first issue",
         "help wanted",
-        "stage/010-actionable",
-        "betty-gap",
-        "origin/dashboard"
+        "agent/scanner",
+        "stage/010-actionable"
       ],
-      "created_at": "2026-12-06T22:20:54Z"
+      "created_at": "2026-12-07T01:29:03Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80120,15 +80083,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 v6 hive dispatches rework for a stale needs-rebase label on a head that already resolved the conflict",
-      "url": "https://github.com/hivecommons/hive/issues/21903",
+      "title": "✨ Attribute contributor run and PR stats by OMP configuration and verify the Operations handoff",
+      "url": "https://github.com/hivecommons/hive/issues/21930",
       "labels": [
         "help wanted",
-        "needs-human",
-        "stage/045-needs-decision",
+        "hive/verified-open",
+        "stage/010-actionable",
+        "hive/partially-addressed",
         "v6"
       ],
-      "created_at": "2026-12-06T21:29:00Z"
+      "created_at": "2026-12-07T01:22:59Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80240,26 +80204,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ Wire usage ledger as the usage source for CLI backends whose local account is unreadable",
-      "url": "https://github.com/hivecommons/hive/issues/21182",
-      "labels": [
-        "help wanted",
-        "triage/accepted",
-        "hive/verified-open",
-        "kind/design",
-        "hive/partially-addressed",
-        "stage/018-open-for-discussion"
-      ],
-      "created_at": "2026-12-03T03:52:11Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "[outreach] Offer hivecommons/vexa's 27 fork-only bot fixes upstream to Vexa-ai/vexa",
       "url": "https://github.com/hivecommons/hive/issues/20809",
       "labels": [
@@ -80285,7 +80229,8 @@
         "help wanted",
         "hold",
         "kind/design",
-        "proposal"
+        "proposal",
+        "hive/selfreport"
       ],
       "created_at": "2026-11-16T18:40:19Z"
     },
