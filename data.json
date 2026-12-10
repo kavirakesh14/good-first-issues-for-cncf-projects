@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T08:56:55.712397+00:00",
+  "last_updated": "2026-12-10T02:08:07.918397+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -1100,6 +1100,321 @@
       "subcategory": "Automation & Configuration",
       "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
       "ai_related": true,
+      "title": "docs(bots): document Slack DM commands and Webex reasoning effort",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3558",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:34Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "docs(security): link CAS coverage from the security overview",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3557",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:31Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(release-notes): compare normalized values before enabling Save",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3556",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:29Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(feedback): expose the selected reason to assistive technology",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3555",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:26Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(onboarding): add retry when guided setup status fails to load",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3554",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:24Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(mcp): show when remote catalog settings fail to load",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3553",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:21Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "docs(native-extensions): show the current v2 manifest and package exports",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3552",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:18Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(apps): add retry when the Apps hub catalog fails to load",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3551",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:16Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(skills): show an error and retry when the live-skills template fails to load",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3550",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:13Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(autonomous): keep run history visible when a background refresh fails",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3549",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:11Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(workflows): handle agent configuration failures in the step tool picker",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3548",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:08Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(knowledge-bases): show failed team loading in bulk datasource edits",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3547",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:06Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(models): handle non-JSON responses from Test Connection",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3546",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:03Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(remote-agents): explain the A2A discovery URL limit inline",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3545",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:03:00Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(harness): associate operator profile validation errors with their fields",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3544",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:02:58Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(agent-builder): show tool discovery failures in the approval-rule picker",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3543",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:02:55Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(search): clear stale resource results when the query changes",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3542",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T18:02:52Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(notifications): add retry when delivery settings fail to load",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3541",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T17:57:23Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(notifications): expose unread status on each inbox row",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3540",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T17:57:20Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(notifications): recover when marking all notifications as read fails",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3539",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T17:57:18Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(notifications): keep the inbox on the current page during refresh",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3538",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-09T17:57:16Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
       "title": "feat(webex): support opt-in identity auto-linking for direct messages",
       "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3140",
       "labels": [
@@ -1109,6 +1424,22 @@
         "webex-bot"
       ],
       "created_at": "2026-10-29T13:35:57Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(docs): guideline for running CAIPE behind custom public domains (all settings that must change, per environment)",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3090",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "created_at": "2026-10-27T10:21:13Z"
     },
     {
       "repo": "caipe-io/ai-platform-engineering",
@@ -1129,6 +1460,21 @@
         "area/rbac-auth"
       ],
       "created_at": "2026-10-22T20:32:03Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(victorops): validate incident filters and normalize upstream errors",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3016",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-10-19T15:22:02Z"
     },
     {
       "repo": "caipe-io/ai-platform-engineering",
@@ -1162,6 +1508,25 @@
         "0.5.x"
       ],
       "created_at": "2026-06-22T10:38:24Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "Stale channel diagnostics error remains after URL/config is fixed",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/1912",
+      "labels": [
+        "bug",
+        "good first issue",
+        "P2",
+        "area/ui-admin",
+        "0.5.x"
+      ],
+      "created_at": "2026-06-18T12:24:16Z"
     },
     {
       "repo": "caipe-io/ai-platform-engineering",
@@ -1211,6 +1576,23 @@
         "area/bots-webhooks"
       ],
       "created_at": "2026-04-28T17:56:32Z"
+    },
+    {
+      "repo": "caipe-io/ai-platform-engineering",
+      "tier": "Sandbox",
+      "lang": "TypeScript",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+      "ai_related": true,
+      "title": "fix(rag): restore per-result truncation marker in snippet_utils.py format_search_result()",
+      "url": "https://github.com/caipe-io/ai-platform-engineering/issues/1090",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "area/rag-kb"
+      ],
+      "created_at": "2026-04-01T17:36:38Z"
     },
     {
       "repo": "caipe-io/ai-platform-engineering",
@@ -3405,6 +3787,24 @@
         "component/catalog"
       ],
       "created_at": "2023-11-01T20:10:44Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Docs] Fix typos, repeated words, and capabilities JSON example in Providers reference",
+      "url": "https://github.com/meshery/meshery/issues/25291",
+      "labels": [
+        "help wanted",
+        "area/docs",
+        "language/markdown",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-09T08:57:06Z"
     },
     {
       "repo": "meshery/meshery",
@@ -9701,23 +10101,6 @@
       "subcategory": "Security & Compliance",
       "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
       "ai_related": false,
-      "title": "Add leaderElect warning to replicaCount values",
-      "url": "https://github.com/external-secrets/external-secrets/issues/7359",
-      "labels": [
-        "good first issue",
-        "kind/feature",
-        "area/charts"
-      ],
-      "created_at": "2026-11-26T12:37:05Z"
-    },
-    {
-      "repo": "external-secrets/external-secrets",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
-      "ai_related": false,
       "title": "Azure KeyVault + AKS: Support for Identity Binding",
       "url": "https://github.com/external-secrets/external-secrets/issues/7329",
       "labels": [
@@ -10441,6 +10824,91 @@
       "subcategory": "Security & Compliance",
       "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
       "ai_related": false,
+      "title": "local-date validator accepts a valid date followed by trailing text",
+      "url": "https://github.com/keycloak/keycloak/issues/56002",
+      "labels": [
+        "kind/bug",
+        "area/user-profile",
+        "help wanted",
+        "team/core-iam",
+        "status/auto-expire",
+        "status/auto-bump",
+        "priority/normal"
+      ],
+      "created_at": "2026-12-09T12:01:49Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "Removing a never-subscribed SSF subject incorrectly enables removal-grace delivery",
+      "url": "https://github.com/keycloak/keycloak/issues/55978",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "team/core-iam",
+        "status/auto-expire",
+        "status/auto-bump",
+        "priority/normal",
+        "area/ssf"
+      ],
+      "created_at": "2026-12-09T06:45:24Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "AuthZEN subject properties create an identity for a missing subject",
+      "url": "https://github.com/keycloak/keycloak/issues/55976",
+      "labels": [
+        "area/authorization-services",
+        "kind/bug",
+        "help wanted",
+        "team/core-iam",
+        "status/auto-expire",
+        "status/auto-bump",
+        "priority/normal"
+      ],
+      "created_at": "2026-12-09T06:38:58Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "Workflows: event-based activation and restart are silently skipped on non-primary clusters with the `stateless` feature (multi-cluster)",
+      "url": "https://github.com/keycloak/keycloak/issues/55855",
+      "labels": [
+        "kind/bug",
+        "area/core",
+        "help wanted",
+        "team/core-iam",
+        "team/core-shared",
+        "status/auto-bump",
+        "priority/normal",
+        "area/workflows"
+      ],
+      "created_at": "2026-12-07T12:42:39Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
       "title": "Client registration rejected by a client policy returns 403 insufficient_scope without the reason",
       "url": "https://github.com/keycloak/keycloak/issues/55831",
       "labels": [
@@ -10610,18 +11078,19 @@
       "subcategory": "Security & Compliance",
       "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
       "ai_related": false,
-      "title": "SCIM PATCH with a filter on emails[type eq \"work\"] is rejected, so Microsoft Entra ID cannot change a user's email or disable them",
-      "url": "https://github.com/keycloak/keycloak/issues/55607",
+      "title": "RPT from UMA grant without subject token is inactive at introspection: its user session is never persisted (regression in 26.3.0)",
+      "url": "https://github.com/keycloak/keycloak/issues/55616",
       "labels": [
+        "area/authorization-services",
         "kind/bug",
         "help wanted",
         "team/core-iam",
         "status/auto-expire",
         "status/auto-bump",
         "priority/normal",
-        "area/scim"
+        "status/labeled-by-bot"
       ],
-      "created_at": "2026-11-27T07:38:43Z"
+      "created_at": "2026-11-27T11:49:03Z"
     },
     {
       "repo": "keycloak/keycloak",
@@ -24915,22 +25384,6 @@
       "subcategory": "Container Runtime",
       "description": "A container runtime written in Rust",
       "ai_related": false,
-      "title": "[Bug]: device rules with type 'u' or 'p' are rejected or accepted depending on the other rules",
-      "url": "https://github.com/youki-dev/youki/issues/3909",
-      "labels": [
-        "good first issue",
-        "kind/bug"
-      ],
-      "created_at": "2026-11-21T14:44:00Z"
-    },
-    {
-      "repo": "youki-dev/youki",
-      "tier": "Sandbox",
-      "lang": "Rust",
-      "category": "Runtime",
-      "subcategory": "Container Runtime",
-      "description": "A container runtime written in Rust",
-      "ai_related": false,
       "title": "refactor(test): move checkpoint-only tests out of ContainerLifecycle into a dedicated checkpoint test group",
       "url": "https://github.com/youki-dev/youki/issues/3641",
       "labels": [
@@ -25192,6 +25645,39 @@
         "area/multi-cluster"
       ],
       "created_at": "2024-03-26T22:45:52Z"
+    },
+    {
+      "repo": "cilium/cilium",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Cloud Native Network",
+      "description": "eBPF-based Networking, Observability, and Security",
+      "ai_related": false,
+      "title": "redirectpolicy: restrict address matchers to link-local IP addresses by default",
+      "url": "https://github.com/cilium/cilium/issues/50585",
+      "labels": [
+        "good-first-issue",
+        "area/lrp"
+      ],
+      "created_at": "2026-12-09T12:10:39Z"
+    },
+    {
+      "repo": "cilium/cilium",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Cloud Native Network",
+      "description": "eBPF-based Networking, Observability, and Security",
+      "ai_related": false,
+      "title": "hubble/resolver: consolidate LocalNodeGetter and NodeLabelsGetter into a single StateDB node watcher",
+      "url": "https://github.com/cilium/cilium/issues/50576",
+      "labels": [
+        "good-first-issue",
+        "kind/cleanup",
+        "area/hubble"
+      ],
+      "created_at": "2026-12-09T08:15:47Z"
     },
     {
       "repo": "cilium/cilium",
@@ -25577,8 +26063,7 @@
         "kind/feature",
         "help wanted",
         "good first issue",
-        "area/examples",
-        "awaiting-maintainer"
+        "area/examples"
       ],
       "created_at": "2021-12-21T06:18:25Z"
     },
@@ -55421,6 +55906,7 @@
       "labels": [
         "Area: Envoy",
         "Good First Issue",
+        "stale",
         "help wanted"
       ],
       "created_at": "2025-08-09T15:25:09Z"
@@ -67886,6 +68372,23 @@
       "created_at": "2026-12-08T18:31:17Z"
     },
     {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "feat: allow configuring TLS key exchanges (ML-KEM-1024 / CNSA 2.0)",
+      "url": "https://github.com/oras-project/oras/issues/2481",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "go"
+      ],
+      "created_at": "2026-12-03T21:00:29Z"
+    },
+    {
       "repo": "podman-desktop/podman-desktop",
       "tier": "Sandbox",
       "lang": "TypeScript",
@@ -68191,23 +68694,6 @@
         "github-copilot"
       ],
       "created_at": "2026-08-27T15:38:06Z"
-    },
-    {
-      "repo": "radius-project/radius",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Radius is a cloud-native application platform that enables developers and the platform engineers that support them to collaborate on delivering and managing cloud-native applications that follow organizational best practices for cost, operations and security, by default.",
-      "ai_related": false,
-      "title": "Terraform Debug Logging Workaround: OS-Restricted Environment Variables in terraform-exec",
-      "url": "https://github.com/radius-project/radius/issues/10028",
-      "labels": [
-        "good first issue",
-        "triaged",
-        "feature"
-      ],
-      "created_at": "2025-07-21T16:59:48Z"
     },
     {
       "repo": "radius-project/radius",
@@ -69538,6 +70024,57 @@
         "help wanted"
       ],
       "created_at": "2022-03-02T19:40:51Z"
+    },
+    {
+      "repo": "openchoreo/openchoreo",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Continuous Integration & Delivery",
+      "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+      "ai_related": true,
+      "title": "Allow extra listeners on the control-plane and data-plane Gateways",
+      "url": "https://github.com/openchoreo/openchoreo/issues/5811",
+      "labels": [
+        "good first issue",
+        "Type/Improvement",
+        "reportedBy/community"
+      ],
+      "created_at": "2026-12-09T13:10:45Z"
+    },
+    {
+      "repo": "openchoreo/openchoreo",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Continuous Integration & Delivery",
+      "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+      "ai_related": true,
+      "title": "SRE agent: whole RCA report is dropped when one log line has an unrecognized level",
+      "url": "https://github.com/openchoreo/openchoreo/issues/5809",
+      "labels": [
+        "good first issue",
+        "Type/Improvement",
+        "reportedBy/community"
+      ],
+      "created_at": "2026-12-09T10:02:07Z"
+    },
+    {
+      "repo": "openchoreo/openchoreo",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Continuous Integration & Delivery",
+      "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+      "ai_related": true,
+      "title": "OpenObserve module: span identity columns don't match logs and metrics",
+      "url": "https://github.com/openchoreo/openchoreo/issues/5800",
+      "labels": [
+        "good first issue",
+        "Type/Improvement",
+        "reportedBy/community"
+      ],
+      "created_at": "2026-12-08T16:56:39Z"
     },
     {
       "repo": "openchoreo/openchoreo",
@@ -74846,21 +75383,6 @@
       "subcategory": "Observability",
       "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
       "ai_related": false,
-      "title": "[Bug]: Elasticsearch/OpenSearch config accepts non-positive max_doc_count and max_span_age",
-      "url": "https://github.com/jaegertracing/jaeger/issues/10339",
-      "labels": [
-        "help wanted"
-      ],
-      "created_at": "2026-12-03T20:02:45Z"
-    },
-    {
-      "repo": "jaegertracing/jaeger",
-      "tier": "Graduated",
-      "lang": "Go",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-      "ai_related": false,
       "title": "[Bug]: Adaptive sampling PostAggregator resets persisted probabilities after restart or leader failover",
       "url": "https://github.com/jaegertracing/jaeger/issues/10299",
       "labels": [
@@ -74958,23 +75480,6 @@
         "help wanted"
       ],
       "created_at": "2026-11-04T12:34:30Z"
-    },
-    {
-      "repo": "jaegertracing/jaeger",
-      "tier": "Graduated",
-      "lang": "Go",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-      "ai_related": false,
-      "title": "Send a Content-Security-Policy with base-uri 'self' from the UI static handler",
-      "url": "https://github.com/jaegertracing/jaeger/issues/10011",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "security"
-      ],
-      "created_at": "2026-11-01T19:35:22Z"
     },
     {
       "repo": "jaegertracing/jaeger",
@@ -75728,22 +76233,6 @@
         "pinned"
       ],
       "created_at": "2020-12-18T17:28:29Z"
-    },
-    {
-      "repo": "perses/perses",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Perses is a dashboard tool to visualize observability data from Prometheus/Thanos/Jaeger.",
-      "ai_related": false,
-      "title": "Enforce unique sibling folder names",
-      "url": "https://github.com/perses/perses/issues/4829",
-      "labels": [
-        "good first issue",
-        "priority/P2"
-      ],
-      "created_at": "2026-12-08T13:46:04Z"
     },
     {
       "repo": "perses/perses",
@@ -80102,32 +80591,15 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "Inbox: API to mark an item complete and link it to an issue created outside the hive",
-      "url": "https://github.com/hivecommons/hive/issues/22555",
+      "title": "[strategist] hivecommons/vexa carries 73 unsubmitted commits (200 files) despite quorum's 'contributes upstream' claim",
+      "url": "https://github.com/hivecommons/hive/issues/22755",
       "labels": [
         "help wanted",
-        "needs-triage",
-        "stage/015-triage-needed"
-      ],
-      "created_at": "2026-12-09T04:36:35Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[shared-ci] NOTICE matches the module graph failing across hivecommons/hive",
-      "url": "https://github.com/hivecommons/hive/issues/22543",
-      "labels": [
-        "help wanted",
-        "agent/scanner",
-        "ci",
+        "agent/strategist",
+        "roadmap",
         "stage/045-needs-decision"
       ],
-      "created_at": "2026-12-09T02:51:01Z"
+      "created_at": "2026-12-10T01:28:48Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80137,14 +80609,34 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ feature: Add OpenViking as a Hive knowledge source",
-      "url": "https://github.com/hivecommons/hive/issues/22539",
+      "title": "🐛 [v6] scanner and a contributor relay both took the same issue during a rate-limit window, so ten repos got duplicate PRs",
+      "url": "https://github.com/hivecommons/hive/issues/22749",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-10T00:11:02Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 bug: a requeued fix-pr task reaches the relay with no PR title, URL or head SHA",
+      "url": "https://github.com/hivecommons/hive/issues/22742",
       "labels": [
         "help wanted",
         "needs-triage",
         "stage/015-triage-needed"
       ],
-      "created_at": "2026-12-09T02:05:45Z"
+      "created_at": "2026-12-09T23:19:43Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80154,14 +80646,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[scanner] sandbox jobs: capture the agent log and container log tails into the kick archive on every terminal path",
-      "url": "https://github.com/hivecommons/hive/issues/22528",
+      "title": "🐛 bug: claim ledger posts a normal no_work_needed completion as \"released (lease revoked)\"",
+      "url": "https://github.com/hivecommons/hive/issues/22741",
       "labels": [
         "help wanted",
-        "agent/scanner",
-        "stage/010-actionable"
+        "needs-triage",
+        "stage/015-triage-needed"
       ],
-      "created_at": "2026-12-09T00:32:50Z"
+      "created_at": "2026-12-09T23:15:33Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80171,36 +80663,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[sec-check] Workflow applier approval check ignores edits to the diff made after /hive approve (docs, quorum, quorum-companion)",
-      "url": "https://github.com/hivecommons/hive/issues/22519",
+      "title": "[scanner] /api/ci-cost: open-to-merge and last-green-to-merge p50/p90, main red share",
+      "url": "https://github.com/hivecommons/hive/issues/22735",
       "labels": [
         "help wanted",
-        "agent/sec-check",
-        "security",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed",
-        "hive/workflows-lane"
-      ],
-      "created_at": "2026-12-08T23:57:51Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[scanner] 🐛 kubejob: retry a job_never_started kick on another node, with a per-node circuit breaker",
-      "url": "https://github.com/hivecommons/hive/issues/22510",
-      "labels": [
-        "help wanted",
-        "kind/bug",
+        "kind/feature",
         "agent/scanner",
         "stage/040-covered-by-pr",
         "hive/claimed-by-human"
       ],
-      "created_at": "2026-12-08T23:34:17Z"
+      "created_at": "2026-12-09T22:44:17Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80210,16 +80682,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[scanner] 🐛 v4: bump OpenTelemetry to v1.47.0+ for GO-2026-6974 (govulncheck red on every v4 PR)",
-      "url": "https://github.com/hivecommons/hive/issues/22495",
+      "title": "🐛 bug: hub tells an idle contributor to \"park\" and \"resume\" its current work when it pushes a fix-pr task",
+      "url": "https://github.com/hivecommons/hive/issues/22732",
       "labels": [
         "help wanted",
-        "kind/bug",
-        "agent/scanner",
-        "security",
-        "stage/010-actionable"
+        "needs-triage",
+        "stage/015-triage-needed"
       ],
-      "created_at": "2026-12-08T22:23:01Z"
+      "created_at": "2026-12-09T22:41:29Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80229,15 +80699,83 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[scanner] ✨ Drain mode backend: producer hold/release API, exact restore, audit",
-      "url": "https://github.com/hivecommons/hive/issues/22463",
+      "title": "🐛 bug: relay refutes a fix-pr task's own target PR as \"not this task's work\", so a fix pushed without a verdict fails as idle_timeout",
+      "url": "https://github.com/hivecommons/hive/issues/22731",
       "labels": [
         "help wanted",
-        "agent/scanner",
-        "needs-human",
+        "needs-triage",
+        "stage/015-triage-needed"
+      ],
+      "created_at": "2026-12-09T22:41:28Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 bug: quota guard holds a local contributor forever on a dead publisher's leftover \"stale\" reading",
+      "url": "https://github.com/hivecommons/hive/issues/22729",
+      "labels": [
+        "help wanted",
+        "needs-triage",
+        "stage/015-triage-needed"
+      ],
+      "created_at": "2026-12-09T22:26:59Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 bug: local-mode contributors get no git identity, so each task's first commit fails and the agent improvises author and sign-off",
+      "url": "https://github.com/hivecommons/hive/issues/22728",
+      "labels": [
+        "help wanted",
+        "needs-triage",
+        "stage/015-triage-needed"
+      ],
+      "created_at": "2026-12-09T22:22:01Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 bug: claude contributor stalls silently on Claude Code's fullscreen-renderer upsell dialog",
+      "url": "https://github.com/hivecommons/hive/issues/22725",
+      "labels": [
+        "help wanted",
+        "needs-triage",
+        "stage/015-triage-needed"
+      ],
+      "created_at": "2026-12-09T22:18:40Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[guide] Gate proposal: forward-merges duplicate docs blocks (60 repeated api-reference rows; 3rd instance after #22427)",
+      "url": "https://github.com/hivecommons/hive/issues/22720",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "agent/guide",
         "stage/045-needs-decision"
       ],
-      "created_at": "2026-12-08T21:02:11Z"
+      "created_at": "2026-12-09T21:54:17Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80247,19 +80785,56 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[sec-check] High-severity CI configuration weakness held for private reporting (SECURITY.md)",
-      "url": "https://github.com/hivecommons/hive/issues/22433",
+      "title": "[sec-check] vexa workflow applier accepts a /hive approve older than the diff comment's last edit (missed port of #22521)",
+      "url": "https://github.com/hivecommons/hive/issues/22702",
       "labels": [
         "help wanted",
         "triage/accepted",
         "agent/sec-check",
         "security",
         "approved-direction",
-        "stage/010-actionable",
-        "hive/partially-addressed",
-        "has-open-pr"
+        "hive/claimed-by-scanner",
+        "stage/040-covered-by-pr",
+        "hive/workflows-lane"
       ],
-      "created_at": "2026-12-08T19:13:53Z"
+      "created_at": "2026-12-09T20:39:37Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "✨ CI cost metrics per repo: CI-minutes per merged PR, head-kind mix, runner wait and green-to-merge latency",
+      "url": "https://github.com/hivecommons/hive/issues/22642",
+      "labels": [
+        "help wanted",
+        "kind/feature",
+        "hive/verified-open",
+        "stage/010-actionable",
+        "hive/partially-addressed"
+      ],
+      "created_at": "2026-12-09T17:34:23Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "📝 RFC: CI-load-aware scheduling and merge velocity",
+      "url": "https://github.com/hivecommons/hive/issues/22638",
+      "labels": [
+        "help wanted",
+        "hold",
+        "kind/design",
+        "proposal"
+      ],
+      "created_at": "2026-12-09T17:31:25Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80532,6 +81107,21 @@
         "help wanted"
       ],
       "created_at": "2026-11-30T22:19:48Z"
+    },
+    {
+      "repo": "llm-d/llm-d",
+      "tier": "Sandbox",
+      "lang": "Python",
+      "category": "Inference",
+      "subcategory": "Framework",
+      "description": "llm-d is a Kubernetes-native, high-performance distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension, providing intelligent inference scheduling, prefix-cache-aware routing, prefill/decode disaggregation, hierarchical KV offloading, and traffic- and hardware-aware autoscaling across NVIDIA, AMD, Intel, and Google TPU accelerators.",
+      "ai_related": true,
+      "title": "[SGLang] GLM-5.2 WideEP: host and shared-storage KV cache tiers on prefill, with benchmark results",
+      "url": "https://github.com/llm-d/llm-d/issues/2923",
+      "labels": [
+        "help wanted"
+      ],
+      "created_at": "2026-10-25T22:17:33Z"
     },
     {
       "repo": "llm-d/llm-d",
