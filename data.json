@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T11:34:07.224988+00:00",
+  "last_updated": "2026-12-20T16:42:44.037080+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3888,6 +3888,41 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
+      "title": "[Docs] modelscustominfo steps in the docs contributing guide break the build",
+      "url": "https://github.com/meshery/meshery/issues/26208",
+      "labels": [
+        "help wanted",
+        "area/docs",
+        "language/markdown",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-20T15:33:59Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[UI] Third-click sort reset does not clear sort order in resources table",
+      "url": "https://github.com/meshery/meshery/issues/26203",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "component/ui"
+      ],
+      "created_at": "2026-12-20T14:42:43Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
       "title": "[CI] Add a single local command that reproduces the required Go checks (`make verify`)",
       "url": "https://github.com/meshery/meshery/issues/26147",
       "labels": [
@@ -5250,24 +5285,6 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Docs] mesheryctl system token not displayed properly in reference page",
-      "url": "https://github.com/meshery/meshery/issues/18545",
-      "labels": [
-        "help wanted",
-        "area/docs",
-        "language/markdown",
-        "framework/hugo"
-      ],
-      "created_at": "2026-04-07T01:37:02Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[UI] Use Sistent Modal for session expiring / expired flows while keeping refactored session timer logic",
       "url": "https://github.com/meshery/meshery/issues/18462",
       "labels": [
@@ -5441,6 +5458,40 @@
         "area/models"
       ],
       "created_at": "2026-03-12T19:40:16Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[mesheryctl]mesheryctl model export resolves incorrect model when multiple models partially match name",
+      "url": "https://github.com/meshery/meshery/issues/17699",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "component/mesheryctl",
+        "language/go"
+      ],
+      "created_at": "2026-02-28T14:07:06Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "UI: Fix invalid DOM properties in React SVG icon components",
+      "url": "https://github.com/meshery/meshery/issues/17625",
+      "labels": [
+        "help wanted",
+        "issue/remind"
+      ],
+      "created_at": "2026-02-24T20:12:23Z"
     },
     {
       "repo": "meshery/meshery",
@@ -63127,6 +63178,7 @@
       "title": "Snyk vulnerability [SNYK-JS-POSTCSSSELECTORPARSER-20510276]",
       "url": "https://github.com/backstage/backstage/issues/35975",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -67293,7 +67345,6 @@
       "labels": [
         "kind/enhancement",
         "good-first-issue",
-        "lifecycle/rotten",
         "kind/cleanup"
       ],
       "created_at": "2026-06-28T07:34:01Z"
@@ -74677,6 +74728,22 @@
       "subcategory": "Observability",
       "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
       "ai_related": false,
+      "title": "[Bug]: Elasticsearch SPM pools metrics across requested services instead of grouping by service",
+      "url": "https://github.com/jaegertracing/jaeger/issues/10593",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "created_at": "2026-12-20T07:28:44Z"
+    },
+    {
+      "repo": "jaegertracing/jaeger",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+      "ai_related": false,
       "title": "[Bug]: tracegen gives each attribute key fewer values than -attr-values when the two counts share a factor",
       "url": "https://github.com/jaegertracing/jaeger/issues/10558",
       "labels": [
@@ -80232,117 +80299,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[selfreport] unclassified_error_repeated: sentinel sweep: PR skipped",
-      "url": "https://github.com/hivecommons/hive/issues/25641",
-      "labels": [
-        "help wanted",
-        "hive/selfreport"
-      ],
-      "created_at": "2026-12-20T11:24:04Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A PR waiting for a reviewer's re-review drops back to reviewed when the hive's own label write re-runs its checks",
-      "url": "https://github.com/hivecommons/hive/issues/25639",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-20T11:19:50Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A review verdict accepted across a head move keeps the old description's digest, so one head gets two verdict records and the PR stays at review pending",
-      "url": "https://github.com/hivecommons/hive/issues/25637",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-20T11:07:51Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 bug: queue-merge applies lgtm without Prow's approved label, so Tide never merges and the stage/080 fall-back is silent",
-      "url": "https://github.com/hivecommons/hive/issues/25635",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-20T10:46:49Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[selfreport] proxy_tls_handshake_failed: proxy client TLS handshake failed",
-      "url": "https://github.com/hivecommons/hive/issues/25620",
-      "labels": [
-        "help wanted",
-        "hive/verified-open",
-        "stage/010-actionable",
-        "hive/partially-addressed"
-      ],
-      "created_at": "2026-12-20T06:29:02Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Spoke tunnel: dashboard link and hub sign-in for tunnelled hives, each on its own host",
-      "url": "https://github.com/hivecommons/hive/issues/25544",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "hive/verified-open",
-        "stage/010-actionable",
-        "hive/partially-addressed",
-        "v6"
-      ],
-      "created_at": "2026-12-19T21:40:23Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "✨ Inbox: let the owner find and recover items and folders hidden from them",
       "url": "https://github.com/hivecommons/hive/issues/25430",
       "labels": [
@@ -80350,7 +80306,6 @@
         "help wanted",
         "kind/feature",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
         "v6"
       ],
       "created_at": "2026-12-19T13:52:13Z"
@@ -80387,7 +80342,7 @@
       "labels": [
         "enhancement",
         "help wanted",
-        "stage/010-actionable"
+        "decision-needed"
       ],
       "created_at": "2026-12-18T22:57:27Z"
     },
@@ -80442,9 +80397,7 @@
         "help wanted",
         "triage/accepted",
         "hive/verified-open",
-        "hive/claimed-by-scanner",
-        "stage/020-claimed",
-        "stage/stalled",
+        "stage/010-actionable",
         "hive/partially-addressed"
       ],
       "created_at": "2026-12-18T18:48:36Z"
