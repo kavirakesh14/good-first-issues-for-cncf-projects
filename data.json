@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:42:44.037080+00:00",
+  "last_updated": "2026-12-20T21:04:46.501669+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -6678,24 +6678,6 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Models] Support for DigitalOcean's Kubernetes Operator",
-      "url": "https://github.com/meshery/meshery/issues/13949",
-      "labels": [
-        "help wanted",
-        "issue/willfix",
-        "area/devops",
-        "area/models"
-      ],
-      "created_at": "2025-03-10T16:59:34Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[Docs] REST API: Better doc format needed",
       "url": "https://github.com/meshery/meshery/issues/13409",
       "labels": [
@@ -7119,26 +7101,6 @@
         "GSoC"
       ],
       "created_at": "2024-06-24T15:47:39Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[UI] Connections: Assigning Environments",
-      "url": "https://github.com/meshery/meshery/issues/11223",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "language/javascript",
-        "component/ui",
-        "issue/willfix",
-        "framework/react"
-      ],
-      "created_at": "2024-06-20T23:21:31Z"
     },
     {
       "repo": "meshery/meshery",
@@ -80290,6 +80252,63 @@
         "help wanted"
       ],
       "created_at": "2024-09-18T19:24:38Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 dashboard: a status read or hold can deadlock the hive, and the liveness probe then restarts it in a loop",
+      "url": "https://github.com/hivecommons/hive/issues/25703",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-20T20:22:08Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[selfreport] unclassified_error_repeated: issue stage labels: no-PR park held by writeback gate",
+      "url": "https://github.com/hivecommons/hive/issues/25698",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-20T19:13:23Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[redteam] ioscan does not block defense-lowering cases R01-R06",
+      "url": "https://github.com/hivecommons/hive/issues/25694",
+      "labels": [
+        "help wanted",
+        "security",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "agent/redteam",
+        "agent/unknown"
+      ],
+      "created_at": "2026-12-20T17:52:10Z"
     },
     {
       "repo": "hivecommons/hive",
