@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T21:04:46.501669+00:00",
+  "last_updated": "2026-12-21T03:30:12.931883+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -1036,6 +1036,25 @@
         "kind/feature"
       ],
       "created_at": "2025-08-20T23:35:37Z"
+    },
+    {
+      "repo": "cadence-workflow/cadence",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Cadence is a distributed, scalable, durable, and highly available fault-oblivious stateful code platform.",
+      "ai_related": false,
+      "title": "refactor(matching): stop reverse-engineering rate-limit wait time in getDispatchTimeout",
+      "url": "https://github.com/cadence-workflow/cadence/issues/8935",
+      "labels": [
+        "small",
+        "good-first-issue",
+        "help-wanted",
+        "kind/cleanup",
+        "area/matching"
+      ],
+      "created_at": "2026-12-20T21:07:20Z"
     },
     {
       "repo": "cadence-workflow/cadence",
@@ -3897,23 +3916,6 @@
         "framework/hugo"
       ],
       "created_at": "2026-12-20T15:33:59Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[UI] Third-click sort reset does not clear sort order in resources table",
-      "url": "https://github.com/meshery/meshery/issues/26203",
-      "labels": [
-        "kind/bug",
-        "help wanted",
-        "component/ui"
-      ],
-      "created_at": "2026-12-20T14:42:43Z"
     },
     {
       "repo": "meshery/meshery",
@@ -12837,27 +12839,6 @@
         "team/core-protocols"
       ],
       "created_at": "2026-08-26T15:18:39Z"
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "tier": "Incubating",
-      "lang": "Java",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-      "ai_related": false,
-      "title": "Protocol mapper name is not updated",
-      "url": "https://github.com/keycloak/keycloak/issues/52049",
-      "labels": [
-        "kind/bug",
-        "area/account/api",
-        "help wanted",
-        "priority/low",
-        "status/auto-expire",
-        "status/auto-bump",
-        "team/core-protocols"
-      ],
-      "created_at": "2026-08-26T04:31:01Z"
     },
     {
       "repo": "keycloak/keycloak",
@@ -57222,7 +57203,7 @@
     {
       "repo": "openeverest/openeverest",
       "tier": "Sandbox",
-      "lang": "TypeScript",
+      "lang": "Go",
       "category": "App Definition and Development",
       "subcategory": "Database",
       "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -57241,7 +57222,7 @@
     {
       "repo": "openeverest/openeverest",
       "tier": "Sandbox",
-      "lang": "TypeScript",
+      "lang": "Go",
       "category": "App Definition and Development",
       "subcategory": "Database",
       "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -57260,7 +57241,7 @@
     {
       "repo": "openeverest/openeverest",
       "tier": "Sandbox",
-      "lang": "TypeScript",
+      "lang": "Go",
       "category": "App Definition and Development",
       "subcategory": "Database",
       "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -57279,7 +57260,7 @@
     {
       "repo": "openeverest/openeverest",
       "tier": "Sandbox",
-      "lang": "TypeScript",
+      "lang": "Go",
       "category": "App Definition and Development",
       "subcategory": "Database",
       "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -57298,7 +57279,7 @@
     {
       "repo": "openeverest/openeverest",
       "tier": "Sandbox",
-      "lang": "TypeScript",
+      "lang": "Go",
       "category": "App Definition and Development",
       "subcategory": "Database",
       "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -62636,6 +62617,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825498]",
       "url": "https://github.com/backstage/backstage/issues/36128",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62652,6 +62634,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825497]",
       "url": "https://github.com/backstage/backstage/issues/36127",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62668,6 +62651,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825495]",
       "url": "https://github.com/backstage/backstage/issues/36126",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62684,6 +62668,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825488]",
       "url": "https://github.com/backstage/backstage/issues/36125",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62700,6 +62685,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825467]",
       "url": "https://github.com/backstage/backstage/issues/36124",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62716,6 +62702,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825409]",
       "url": "https://github.com/backstage/backstage/issues/36123",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63303,6 +63290,7 @@
       "title": "Snyk vulnerability [SNYK-JS-FILETYPE-15456217]",
       "url": "https://github.com/backstage/backstage/issues/35503",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63319,6 +63307,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-15166605]",
       "url": "https://github.com/backstage/backstage/issues/35501",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63335,6 +63324,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-15166604]",
       "url": "https://github.com/backstage/backstage/issues/35500",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63417,6 +63407,7 @@
       "title": "Snyk vulnerability [SNYK-JS-OCTOKITREQUESTERROR-8730854]",
       "url": "https://github.com/backstage/backstage/issues/35437",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -68052,24 +68043,6 @@
         "docs"
       ],
       "created_at": "2022-08-10T20:09:19Z"
-    },
-    {
-      "repo": "getporter/porter",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Porter enables you to package your application artifact, client tools, configuration and deployment logic together as a versioned bundle that you can distribute, and install with a single command",
-      "ai_related": false,
-      "title": "Documentation - Kubernetes mixin & internal paths",
-      "url": "https://github.com/getporter/porter/issues/1801",
-      "labels": [
-        "help wanted",
-        "gap",
-        "docs",
-        "2 - 🍕"
-      ],
-      "created_at": "2021-10-15T22:40:48Z"
     },
     {
       "repo": "getporter/porter",
@@ -74706,6 +74679,21 @@
       "subcategory": "Observability",
       "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
       "ai_related": false,
+      "title": "[SPM] Filter metrics by configured dimensions on Elasticsearch/OpenSearch",
+      "url": "https://github.com/jaegertracing/jaeger/issues/10579",
+      "labels": [
+        "help wanted"
+      ],
+      "created_at": "2026-12-19T21:35:49Z"
+    },
+    {
+      "repo": "jaegertracing/jaeger",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+      "ai_related": false,
       "title": "[Bug]: tracegen gives each attribute key fewer values than -attr-values when the two counts share a factor",
       "url": "https://github.com/jaegertracing/jaeger/issues/10558",
       "labels": [
@@ -80261,8 +80249,66 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 dashboard: a status read or hold can deadlock the hive, and the liveness probe then restarts it in a loop",
-      "url": "https://github.com/hivecommons/hive/issues/25703",
+      "title": "✨ dashboard: let every Operations card collapse to its header, remembered per browser",
+      "url": "https://github.com/hivecommons/hive/issues/25743",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "kind/feature",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-21T02:20:46Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "✨ dashboard: let the Live Activity log move like a card on narrow screens (phones)",
+      "url": "https://github.com/hivecommons/hive/issues/25741",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "kind/feature",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-21T02:15:37Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "✨ Tell a non-maintainer that their /assign does not reserve the issue, instead of advising /assign",
+      "url": "https://github.com/hivecommons/hive/issues/25734",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "kind/feature",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-21T01:43:24Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Hold guard re-holds a PR whose current commit a trusted merger already approved on GitHub",
+      "url": "https://github.com/hivecommons/hive/issues/25725",
       "labels": [
         "bug",
         "help wanted",
@@ -80271,7 +80317,7 @@
         "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-20T20:22:08Z"
+      "created_at": "2026-12-21T01:05:37Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80281,14 +80327,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[selfreport] unclassified_error_repeated: issue stage labels: no-PR park held by writeback gate",
-      "url": "https://github.com/hivecommons/hive/issues/25698",
+      "title": "📝 RFC: A consistent, predictable issue-to-merge stage ladder",
+      "url": "https://github.com/hivecommons/hive/issues/25721",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "proposal",
+        "stage/040-covered-by-pr"
       ],
-      "created_at": "2026-12-20T19:13:23Z"
+      "created_at": "2026-12-21T00:34:11Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80298,36 +80344,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[redteam] ioscan does not block defense-lowering cases R01-R06",
-      "url": "https://github.com/hivecommons/hive/issues/25694",
+      "title": "🐛 Activity monitor calls a dead-lane adopt offer a maintainer ask under maintainer_policy ask",
+      "url": "https://github.com/hivecommons/hive/issues/25710",
       "labels": [
+        "bug",
         "help wanted",
-        "security",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "agent/redteam",
-        "agent/unknown"
-      ],
-      "created_at": "2026-12-20T17:52:10Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Inbox: let the owner find and recover items and folders hidden from them",
-      "url": "https://github.com/hivecommons/hive/issues/25430",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
+        "kind/bug",
         "stage/040-covered-by-pr",
         "v6"
       ],
-      "created_at": "2026-12-19T13:52:13Z"
+      "created_at": "2026-12-20T22:26:14Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80378,68 +80404,11 @@
       "labels": [
         "help wanted",
         "hive/verified-open",
+        "stage/010-actionable",
         "hive/partially-addressed",
-        "stage/018-open-for-discussion"
+        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
       ],
       "created_at": "2026-12-18T22:51:05Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ feature: point :latest image tags at v6 :stable instead of v5",
-      "url": "https://github.com/hivecommons/hive/issues/25245",
-      "labels": [
-        "help wanted",
-        "triage/accepted",
-        "hive/verified-open",
-        "stage/010-actionable",
-        "hive/partially-addressed"
-      ],
-      "created_at": "2026-12-18T18:54:44Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 bug: [v5 backport] hive-contributor:latest still lacks #23422 Claude token refresh fix (#23391)",
-      "url": "https://github.com/hivecommons/hive/issues/25244",
-      "labels": [
-        "help wanted",
-        "triage/accepted",
-        "hive/verified-open",
-        "stage/010-actionable",
-        "hive/partially-addressed"
-      ],
-      "created_at": "2026-12-18T18:48:36Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Let an owner assign a connected contributor relay to review PRs from the dashboard",
-      "url": "https://github.com/hivecommons/hive/issues/25133",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "hive/re-authored",
-        "v6"
-      ],
-      "created_at": "2026-12-18T12:46:26Z"
     },
     {
       "repo": "hivecommons/hive",
