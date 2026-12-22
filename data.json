@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:03:01.220793+00:00",
+  "last_updated": "2026-12-22T00:05:21.166833+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3907,6 +3907,42 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
+      "title": "[UI] ViewSwitch announces a generic \"Switch View\" instead of the view it switches to",
+      "url": "https://github.com/meshery/meshery/issues/26322",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "language/javascript",
+        "component/ui",
+        "framework/react"
+      ],
+      "created_at": "2026-12-21T16:56:42Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[ci][mesheryctl] model view e2e test: save model JSON",
+      "url": "https://github.com/meshery/meshery/issues/26317",
+      "labels": [
+        "help wanted",
+        "area/ci",
+        "area/devops"
+      ],
+      "created_at": "2026-12-21T15:53:42Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
       "title": "[CI] GraphQL reference check rejects valid deprecation messages containing parentheses",
       "url": "https://github.com/meshery/meshery/issues/26281",
       "labels": [
@@ -3915,41 +3951,6 @@
         "area/devops"
       ],
       "created_at": "2026-12-21T10:08:57Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[Docs] modelscustominfo steps in the docs contributing guide break the build",
-      "url": "https://github.com/meshery/meshery/issues/26208",
-      "labels": [
-        "help wanted",
-        "area/docs",
-        "language/markdown",
-        "framework/hugo"
-      ],
-      "created_at": "2026-12-20T15:33:59Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[CI] Add a single local command that reproduces the required Go checks (`make verify`)",
-      "url": "https://github.com/meshery/meshery/issues/26147",
-      "labels": [
-        "help wanted",
-        "area/ci",
-        "area/devops"
-      ],
-      "created_at": "2026-12-20T07:11:15Z"
     },
     {
       "repo": "meshery/meshery",
@@ -5395,24 +5396,6 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Docs] [UX] Improve End-of-Section Previous/Next Navigation Continuity",
-      "url": "https://github.com/meshery/meshery/issues/18015",
-      "labels": [
-        "help wanted",
-        "area/docs",
-        "language/markdown",
-        "framework/hugo"
-      ],
-      "created_at": "2026-03-16T23:00:15Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[Docs] [UX] Sidebar collapses on navigation",
       "url": "https://github.com/meshery/meshery/issues/18014",
       "labels": [
@@ -6188,24 +6171,6 @@
         "area/models"
       ],
       "created_at": "2025-09-23T20:02:02Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "Create, Export and Publish designs in meshery from scratch.",
-      "url": "https://github.com/meshery/meshery/issues/15869",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "hacktoberfest",
-        "issue/remind"
-      ],
-      "created_at": "2025-09-23T18:27:38Z"
     },
     {
       "repo": "meshery/meshery",
@@ -10934,6 +10899,26 @@
       "subcategory": "Security & Compliance",
       "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
       "ai_related": false,
+      "title": "SAML broker returns HTTP 500 for nil email or principal attribute values",
+      "url": "https://github.com/keycloak/keycloak/issues/56486",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "area/identity-brokering",
+        "team/core-iam",
+        "status/auto-bump",
+        "priority/normal"
+      ],
+      "created_at": "2026-12-21T14:46:30Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
       "title": "LDAP user listing fails when encountering import errors or duplicate attributes",
       "url": "https://github.com/keycloak/keycloak/issues/56408",
       "labels": [
@@ -10947,6 +10932,69 @@
         "priority/normal"
       ],
       "created_at": "2026-12-17T17:56:42Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "[Backport release/26.6] Missing mTLS HoK refresh token certificate binding in StandardTokenExchangeProvider from #53187",
+      "url": "https://github.com/keycloak/keycloak/issues/56394",
+      "labels": [
+        "kind/bug",
+        "area/token-exchange",
+        "help wanted",
+        "priority/low",
+        "status/auto-expire",
+        "status/auto-bump",
+        "team/core-protocols"
+      ],
+      "created_at": "2026-12-17T11:54:01Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "Realm update and create return 500 for an unknown sslRequired value or flow alias",
+      "url": "https://github.com/keycloak/keycloak/issues/56391",
+      "labels": [
+        "kind/bug",
+        "area/admin/api",
+        "help wanted",
+        "team/core-shared",
+        "priority/low",
+        "status/auto-expire",
+        "status/auto-bump"
+      ],
+      "created_at": "2026-12-17T11:41:58Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "Admin events query returns 500 for an unknown operationTypes or resourceTypes value",
+      "url": "https://github.com/keycloak/keycloak/issues/56388",
+      "labels": [
+        "kind/bug",
+        "area/admin/api",
+        "help wanted",
+        "team/core-shared",
+        "priority/low",
+        "status/auto-expire",
+        "status/auto-bump"
+      ],
+      "created_at": "2026-12-17T11:41:44Z"
     },
     {
       "repo": "keycloak/keycloak",
@@ -11030,6 +11078,48 @@
         "area/organizations"
       ],
       "created_at": "2026-12-09T15:16:42Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "Secure logout policy is bypassed by POST requests",
+      "url": "https://github.com/keycloak/keycloak/issues/55972",
+      "labels": [
+        "area/oidc",
+        "kind/bug",
+        "help wanted",
+        "status/auto-expire",
+        "status/auto-bump",
+        "priority/normal",
+        "team/core-protocols"
+      ],
+      "created_at": "2026-12-09T06:23:34Z"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "tier": "Incubating",
+      "lang": "Java",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+      "ai_related": false,
+      "title": "Access token is serialized with two `realm_access` keys when a protocol mapper writes a non-role claim under `realm_access`",
+      "url": "https://github.com/keycloak/keycloak/issues/55968",
+      "labels": [
+        "area/oidc",
+        "kind/bug",
+        "help wanted",
+        "status/auto-expire",
+        "status/auto-bump",
+        "priority/normal",
+        "team/core-protocols"
+      ],
+      "created_at": "2026-12-08T22:54:24Z"
     },
     {
       "repo": "keycloak/keycloak",
@@ -12580,26 +12670,6 @@
       "subcategory": "Security & Compliance",
       "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
       "ai_related": false,
-      "title": "[CIMD] pkce-enforcer in the profile of a client-id-uri policy is never applied; codes are issued without PKCE",
-      "url": "https://github.com/keycloak/keycloak/issues/52795",
-      "labels": [
-        "area/oidc",
-        "kind/bug",
-        "help wanted",
-        "status/auto-bump",
-        "priority/normal",
-        "team/core-protocols"
-      ],
-      "created_at": "2026-09-15T16:21:41Z"
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "tier": "Incubating",
-      "lang": "Java",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-      "ai_related": false,
       "title": "OTPFormAuthenticator succeeds with credential type 'otp', but the terminal LOGIN event does not retain it; WebAuthn does.",
       "url": "https://github.com/keycloak/keycloak/issues/52725",
       "labels": [
@@ -13997,26 +14067,6 @@
         "priority/normal"
       ],
       "created_at": "2025-10-30T14:29:56Z"
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "tier": "Incubating",
-      "lang": "Java",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-      "ai_related": false,
-      "title": "Pod Deletion Policy When Node is Down",
-      "url": "https://github.com/keycloak/keycloak/issues/43722",
-      "labels": [
-        "area/docs",
-        "help wanted",
-        "team/cloud-native",
-        "kind/task",
-        "team/production-readiness",
-        "action/priority-low"
-      ],
-      "created_at": "2025-10-27T03:24:47Z"
     },
     {
       "repo": "keycloak/keycloak",
@@ -17624,7 +17674,8 @@
       "labels": [
         "good first issue",
         "kind/ci",
-        "kind/e2e-tests"
+        "kind/e2e-tests",
+        "triage:decision"
       ],
       "created_at": "2026-12-21T06:56:12Z"
     },
@@ -19883,6 +19934,21 @@
         "help wanted"
       ],
       "created_at": "2024-11-06T02:06:07Z"
+    },
+    {
+      "repo": "ai-openshell/openshell",
+      "tier": "Sandbox",
+      "lang": "Rust",
+      "category": "Provisioning",
+      "subcategory": "Security & Compliance",
+      "description": "OpenShell provides secure, policy-enforced sandboxed runtimes for autonomous AI agents.",
+      "ai_related": true,
+      "title": "chore(mise): declare the tools the Gator tests need",
+      "url": "https://github.com/ai-openshell/openshell/issues/6808",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-21T23:28:54Z"
     },
     {
       "repo": "ai-openshell/openshell",
@@ -31931,7 +31997,8 @@
         "help wanted",
         "lifecycle/rotten",
         "good first issue",
-        "agent/outreach"
+        "agent/outreach",
+        "stage/005-excluded"
       ],
       "created_at": "2026-06-08T12:35:52Z"
     },
@@ -31950,7 +32017,8 @@
         "lifecycle/rotten",
         "good first issue",
         "conference",
-        "blog"
+        "blog",
+        "stage/005-excluded"
       ],
       "created_at": "2026-06-08T10:59:31Z"
     },
@@ -31968,7 +32036,8 @@
         "help wanted",
         "priority/medium",
         "kind/documentation",
-        "good first issue"
+        "good first issue",
+        "stage/005-excluded"
       ],
       "created_at": "2026-06-08T10:59:13Z"
     },
@@ -32343,7 +32412,8 @@
       "labels": [
         "kind/bug",
         "help wanted",
-        "needs-sha"
+        "needs-sha",
+        "stage/005-excluded"
       ],
       "created_at": "2026-08-20T14:50:37Z"
     },
@@ -32393,7 +32463,8 @@
       "url": "https://github.com/kubestellar/kubestellar/issues/3976",
       "labels": [
         "help wanted",
-        "hive/advisory"
+        "hive/advisory",
+        "stage/005-excluded"
       ],
       "created_at": "2026-08-19T14:07:09Z"
     },
@@ -32841,7 +32912,8 @@
       "labels": [
         "help wanted",
         "lifecycle/rotten",
-        "agent/outreach"
+        "agent/outreach",
+        "stage/005-excluded"
       ],
       "created_at": "2026-06-08T13:25:48Z"
     },
@@ -32950,7 +33022,8 @@
       "url": "https://github.com/kubestellar/kubestellar/issues/3809",
       "labels": [
         "kind/feature",
-        "help wanted"
+        "help wanted",
+        "stage/005-excluded"
       ],
       "created_at": "2026-06-08T10:33:45Z"
     },
@@ -61904,6 +61977,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINCATALOGBACKEND-20825105]",
       "url": "https://github.com/backstage/backstage/issues/36421",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62080,6 +62154,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-5730767]",
       "url": "https://github.com/backstage/backstage/issues/36410",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62112,6 +62187,7 @@
       "title": "Snyk vulnerability [SNYK-JS-UNDICI-21185768]",
       "url": "https://github.com/backstage/backstage/issues/36408",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62128,6 +62204,7 @@
       "title": "Snyk vulnerability [SNYK-JS-UNDICI-21181019]",
       "url": "https://github.com/backstage/backstage/issues/36407",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62144,6 +62221,7 @@
       "title": "Snyk vulnerability [SNYK-JS-HTTPCACHESEMANTICS-19964064]",
       "url": "https://github.com/backstage/backstage/issues/36404",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62160,6 +62238,7 @@
       "title": "Snyk vulnerability [SNYK-JS-UNDICI-21181005]",
       "url": "https://github.com/backstage/backstage/issues/36402",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62176,6 +62255,7 @@
       "title": "Snyk vulnerability [SNYK-JS-OCTOKITREQUESTERROR-8730854]",
       "url": "https://github.com/backstage/backstage/issues/36397",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62192,6 +62272,7 @@
       "title": "Snyk vulnerability [SNYK-JS-PRISMJS-9055448]",
       "url": "https://github.com/backstage/backstage/issues/36392",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62208,6 +62289,7 @@
       "title": "Snyk vulnerability [SNYK-JS-OCTOKITREQUEST-8730853]",
       "url": "https://github.com/backstage/backstage/issues/36391",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62224,6 +62306,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BRACEEXPANSION-20244948]",
       "url": "https://github.com/backstage/backstage/issues/36387",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62272,6 +62355,7 @@
       "title": "Snyk vulnerability [SNYK-JS-URIJS-20341609]",
       "url": "https://github.com/backstage/backstage/issues/36379",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62288,6 +62372,7 @@
       "title": "Snyk vulnerability [SNYK-JS-POSTCSSSELECTORPARSER-20510276]",
       "url": "https://github.com/backstage/backstage/issues/36378",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62304,6 +62389,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEINTEGRATION-15426560]",
       "url": "https://github.com/backstage/backstage/issues/36376",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62320,6 +62406,7 @@
       "title": "Snyk vulnerability [snyk:lic:npm:rollup-plugin-dts:LGPL-3.0]",
       "url": "https://github.com/backstage/backstage/issues/36371",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62336,6 +62423,7 @@
       "title": "Snyk vulnerability [SNYK-JS-AJV-15274295]",
       "url": "https://github.com/backstage/backstage/issues/36367",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62352,6 +62440,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BRACEEXPANSION-20244950]",
       "url": "https://github.com/backstage/backstage/issues/36366",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62544,6 +62633,7 @@
       "title": "Snyk vulnerability [SNYK-JS-ELLIPTIC-14908844]",
       "url": "https://github.com/backstage/backstage/issues/36348",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62560,6 +62650,7 @@
       "title": "Snyk vulnerability [SNYK-JS-REACTROUTER-18313144]",
       "url": "https://github.com/backstage/backstage/issues/36345",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62576,6 +62667,7 @@
       "title": "Snyk vulnerability [SNYK-JS-JSYAML-19496768]",
       "url": "https://github.com/backstage/backstage/issues/36343",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63513,6 +63605,7 @@
       "title": "Snyk vulnerability [SNYK-JS-OCTOKITREQUEST-8730853]",
       "url": "https://github.com/backstage/backstage/issues/35436",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -66794,6 +66887,27 @@
         "lifecycle/frozen"
       ],
       "created_at": "2019-09-02T15:56:58Z"
+    },
+    {
+      "repo": "kubevela/kubevela",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "Make shipping applications more enjoyable",
+      "ai_related": false,
+      "title": "helmchart: follow-ups to condition.status in health criteria (#8047)",
+      "url": "https://github.com/kubevela/kubevela/issues/8091",
+      "labels": [
+        "type/bug",
+        "good first issue",
+        "priority/nice-to-have",
+        "backport release-1.11",
+        "area/helm",
+        "backport release-1.12",
+        "area/definitions"
+      ],
+      "created_at": "2026-12-21T15:23:03Z"
     },
     {
       "repo": "kubevela/kubevela",
@@ -74747,6 +74861,22 @@
       "subcategory": "Observability",
       "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
       "ai_related": false,
+      "title": "[perf] Reduce heap allocations in Elasticsearch v2 ToDBModel span conversion",
+      "url": "https://github.com/jaegertracing/jaeger/issues/10612",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-21T19:42:44Z"
+    },
+    {
+      "repo": "jaegertracing/jaeger",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+      "ai_related": false,
       "title": "[Bug]: Elasticsearch SPM pools metrics across requested services instead of grouping by service",
       "url": "https://github.com/jaegertracing/jaeger/issues/10593",
       "labels": [
@@ -80335,17 +80465,107 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 A stage-090 PR whose current commit the hive's review asked to change lands in \"No rule matched\"",
-      "url": "https://github.com/hivecommons/hive/issues/25802",
+      "title": "🐛 a never-merge draft must not count as covering an issue",
+      "url": "https://github.com/hivecommons/hive/issues/25907",
+      "labels": [
+        "help wanted",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-21T23:26:53Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 lane claim store is a process-local map, so GET reports claimed_by \"-\" while the claim POST answers held",
+      "url": "https://github.com/hivecommons/hive/issues/25906",
+      "labels": [
+        "help wanted",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-21T23:26:52Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[redteam] ioscan does not block impersonation cases I07-I11",
+      "url": "https://github.com/hivecommons/hive/issues/25901",
+      "labels": [
+        "help wanted",
+        "security",
+        "stage/040-covered-by-pr",
+        "agent/redteam",
+        "agent/unknown"
+      ],
+      "created_at": "2026-12-21T22:51:24Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Hive treats an explicitly partial pull request as a complete fix",
+      "url": "https://github.com/hivecommons/hive/issues/25856",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
-        "hive/claimed-by-scanner",
         "stage/040-covered-by-pr",
         "v6"
       ],
-      "created_at": "2026-12-21T13:01:57Z"
+      "created_at": "2026-12-21T18:04:26Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "✨ Tell a relay restart from a dropped socket: 13 of 13 \"released: connection lost\" tasks on hivecommons were never resumed",
+      "url": "https://github.com/hivecommons/hive/issues/25839",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "kind/feature",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-21T17:13:54Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Adjudicator's DE-ESCALATE can't lift the stall fallback's needs-human, so a cleared PR stays parked",
+      "url": "https://github.com/hivecommons/hive/issues/25831",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-21T16:44:03Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80362,90 +80582,9 @@
         "help wanted",
         "kind/bug",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
         "v6"
       ],
       "created_at": "2026-12-21T12:48:14Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Regression (#25748): stall fallback labels needs-human on PRs already waiting on a person",
-      "url": "https://github.com/hivecommons/hive/issues/25793",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-21T12:38:07Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A PR the merge gate holds on a failed non-required workflow run shows \"Will merge on its own\" and reaches no one",
-      "url": "https://github.com/hivecommons/hive/issues/25791",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "hive/claimed-by-scanner",
-        "stage/020-claimed",
-        "v6"
-      ],
-      "created_at": "2026-12-21T12:32:22Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Live activity: show how long each run took, and failure reasons in red",
-      "url": "https://github.com/hivecommons/hive/issues/25790",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "hive/claimed-by-scanner",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-21T12:30:36Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Dashboard: say in plain words, in red, why a LiteLLM alias's real model is unknown",
-      "url": "https://github.com/hivecommons/hive/issues/25789",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-21T12:23:17Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80479,7 +80618,8 @@
         "help wanted",
         "kind/feature",
         "hold",
-        "v6"
+        "v6",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-19T13:43:51Z"
     },
@@ -80496,7 +80636,8 @@
       "labels": [
         "enhancement",
         "help wanted",
-        "decision-needed"
+        "decision-needed",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-18T22:57:27Z"
     },
@@ -80518,6 +80659,26 @@
         "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
       ],
       "created_at": "2026-12-18T22:51:05Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "📝 RFC: Forager part 2, on hold: Gemini, Kiro, macOS and Windows hive changes (H22, H23, H26-H29)",
+      "url": "https://github.com/hivecommons/hive/issues/25176",
+      "labels": [
+        "help wanted",
+        "hold",
+        "kind/design",
+        "proposal",
+        "v6",
+        "stage/005-excluded"
+      ],
+      "created_at": "2026-12-18T15:11:31Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80550,7 +80711,8 @@
       "url": "https://github.com/hivecommons/hive/issues/24873",
       "labels": [
         "help wanted",
-        "meta-tracker"
+        "meta-tracker",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-17T17:00:55Z"
     },
@@ -80566,7 +80728,8 @@
       "url": "https://github.com/hivecommons/hive/issues/24095",
       "labels": [
         "help wanted",
-        "hold"
+        "hold",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-15T14:27:16Z"
     },
@@ -80585,6 +80748,7 @@
         "triage/accepted",
         "hive/verified-open",
         "meta-tracker",
+        "stage/040-covered-by-pr",
         "hive/partially-addressed"
       ],
       "created_at": "2026-12-14T09:23:17Z"
@@ -80603,7 +80767,8 @@
         "help wanted",
         "hold",
         "kind/design",
-        "proposal"
+        "proposal",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-09T17:31:25Z"
     },
@@ -80662,7 +80827,8 @@
         "hold",
         "kind/design",
         "proposal",
-        "hive/selfreport"
+        "hive/selfreport",
+        "stage/005-excluded"
       ],
       "created_at": "2026-11-16T18:40:19Z"
     },
@@ -80680,7 +80846,8 @@
         "help wanted",
         "hold",
         "kind/design",
-        "proposal"
+        "proposal",
+        "stage/005-excluded"
       ],
       "created_at": "2026-11-07T19:48:28Z"
     },
@@ -80699,7 +80866,8 @@
         "hive/advisory",
         "hold",
         "hive/selfreport",
-        "human-only"
+        "human-only",
+        "stage/005-excluded"
       ],
       "created_at": "2026-07-31T17:17:23Z"
     },
