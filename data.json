@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:07:24.690658+00:00",
+  "last_updated": "2026-12-24T22:30:45.833182+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3860,6 +3860,24 @@
         "component/catalog"
       ],
       "created_at": "2023-11-01T20:10:44Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Docs] Use shell-safe quotes in the DCO sign-off example",
+      "url": "https://github.com/meshery/meshery/issues/26783",
+      "labels": [
+        "help wanted",
+        "area/docs",
+        "language/markdown",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-24T17:21:31Z"
     },
     {
       "repo": "meshery/meshery",
@@ -10123,21 +10141,6 @@
         "help wanted"
       ],
       "created_at": "2025-03-03T14:19:50Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
-      "title": "Dex doesn't retry when database not available during start",
-      "url": "https://github.com/dexidp/dex/issues/3602",
-      "labels": [
-        "help wanted"
-      ],
-      "created_at": "2024-07-03T05:52:26Z"
     },
     {
       "repo": "dexidp/dex",
@@ -25387,22 +25390,6 @@
       "subcategory": "Container Runtime",
       "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
       "ai_related": false,
-      "title": "feat: Enable profiling + improve available statistics (--enable-all-statistics) in WasmEdge CLI",
-      "url": "https://github.com/WasmEdge/WasmEdge/issues/4076",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2025-04-04T16:10:32Z"
-    },
-    {
-      "repo": "WasmEdge/WasmEdge",
-      "tier": "Sandbox",
-      "lang": "C++",
-      "category": "Runtime",
-      "subcategory": "Container Runtime",
-      "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
-      "ai_related": false,
       "title": "fd_fdstat_set_rights difference? ",
       "url": "https://github.com/WasmEdge/WasmEdge/issues/3477",
       "labels": [
@@ -26907,22 +26894,6 @@
         "question"
       ],
       "created_at": "2020-09-11T05:56:46Z"
-    },
-    {
-      "repo": "Project-HAMi/HAMi",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Orchestration & Management",
-      "subcategory": "Scheduling & Orchestration",
-      "description": "Heterogeneous AI Computing Virtualization Middleware",
-      "ai_related": false,
-      "title": "util: PatchNodeStatusCapacityWithContext panics when node is nil",
-      "url": "https://github.com/Project-HAMi/HAMi/issues/3936",
-      "labels": [
-        "kind/bug",
-        "good first issue"
-      ],
-      "created_at": "2026-12-23T21:58:43Z"
     },
     {
       "repo": "Project-HAMi/HAMi",
@@ -61526,24 +61497,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "🚀 Feature: Write a guide to upgrading Backstage",
-      "url": "https://github.com/backstage/backstage/issues/21921",
-      "labels": [
-        "area:documentation",
-        "type:suggestion",
-        "good first issue",
-        "no stale"
-      ],
-      "created_at": "2023-12-18T21:06:20Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "🚀 Feature: Write instructions for installing and configuring plugins",
       "url": "https://github.com/backstage/backstage/issues/21920",
       "labels": [
@@ -63012,23 +62965,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINCATALOGBACKENDMODULEGITLAB-20826430]",
-      "url": "https://github.com/backstage/backstage/issues/36129",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:29Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSNODE-20825498]",
       "url": "https://github.com/backstage/backstage/issues/36128",
       "labels": [
@@ -63131,295 +63067,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSBACKEND-20825500]",
-      "url": "https://github.com/backstage/backstage/issues/36122",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:15Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINTECHDOCSBACKEND-20825499]",
-      "url": "https://github.com/backstage/backstage/issues/36121",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:15Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSEARCHBACKENDMODULEELASTICSEARCH-20826422]",
-      "url": "https://github.com/backstage/backstage/issues/36120",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:14Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSEARCHBACKEND-20826423]",
-      "url": "https://github.com/backstage/backstage/issues/36119",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:14Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKENDMODULEGITHUB-20825385]",
-      "url": "https://github.com/backstage/backstage/issues/36118",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:12Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825392]",
-      "url": "https://github.com/backstage/backstage/issues/36117",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:11Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825387]",
-      "url": "https://github.com/backstage/backstage/issues/36116",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:11Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825381]",
-      "url": "https://github.com/backstage/backstage/issues/36115",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:11Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825380]",
-      "url": "https://github.com/backstage/backstage/issues/36114",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:10Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825379]",
-      "url": "https://github.com/backstage/backstage/issues/36113",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:10Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825378]",
-      "url": "https://github.com/backstage/backstage/issues/36112",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:09Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825377]",
-      "url": "https://github.com/backstage/backstage/issues/36111",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:09Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINSCAFFOLDERBACKEND-20825376]",
-      "url": "https://github.com/backstage/backstage/issues/36110",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:08Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINPROXYBACKEND-20826431]",
-      "url": "https://github.com/backstage/backstage/issues/36109",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:06Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINKUBERNETESBACKEND-20826427]",
-      "url": "https://github.com/backstage/backstage/issues/36108",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:05Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINKUBERNETESBACKEND-20826149]",
-      "url": "https://github.com/backstage/backstage/issues/36107",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:05Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINKUBERNETESBACKEND-20825509]",
-      "url": "https://github.com/backstage/backstage/issues/36106",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-11T16:07:04Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "Snyk vulnerability [SNYK-JS-GRAPHQLTOOLSUTILS-20537055]",
       "url": "https://github.com/backstage/backstage/issues/36027",
       "labels": [
@@ -63457,6 +63104,7 @@
       "title": "Snyk vulnerability [SNYK-JS-URIJS-20341609]",
       "url": "https://github.com/backstage/backstage/issues/35952",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63521,6 +63169,7 @@
       "title": "Snyk vulnerability [SNYK-JS-URIJS-19963963]",
       "url": "https://github.com/backstage/backstage/issues/35828",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63537,6 +63186,7 @@
       "title": "Snyk vulnerability [SNYK-JS-URIJS-19963961]",
       "url": "https://github.com/backstage/backstage/issues/35827",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63754,6 +63404,7 @@
       "title": "Snyk vulnerability [SNYK-JS-OCTOKITPLUGINPAGINATEREST-8730855]",
       "url": "https://github.com/backstage/backstage/issues/35435",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -63787,6 +63438,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEINTEGRATION-15426560]",
       "url": "https://github.com/backstage/backstage/issues/35412",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -68119,6 +67771,21 @@
         "lifecycle/frozen"
       ],
       "created_at": "2021-02-02T20:05:09Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "Stale comment in oras restore says rules targets are on one registry",
+      "url": "https://github.com/oras-project/oras/issues/2711",
+      "labels": [
+        "good first issue"
+      ],
+      "created_at": "2026-12-24T20:54:37Z"
     },
     {
       "repo": "oras-project/oras",
@@ -72553,22 +72220,6 @@
         "help wanted"
       ],
       "created_at": "2025-09-09T05:38:21Z"
-    },
-    {
-      "repo": "chaos-mesh/chaos-mesh",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Observability and Analysis",
-      "subcategory": "Chaos Engineering",
-      "description": "A Chaos Engineering Platform for Kubernetes",
-      "ai_related": false,
-      "title": "Will network chaos support src/dsc ports specified recently?  Our service has different ports which need to do network chaos independently.",
-      "url": "https://github.com/chaos-mesh/chaos-mesh/issues/4026",
-      "labels": [
-        "type/enhancement",
-        "help wanted"
-      ],
-      "created_at": "2023-04-24T09:01:48Z"
     },
     {
       "repo": "chaos-mesh/chaos-mesh",
@@ -80597,16 +80248,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 hivectl: stopping or removing a relay copy leaves login files or a running container behind",
-      "url": "https://github.com/hivecommons/hive/issues/26802",
+      "title": "🐛 Do not close an issue when the worker says work is left",
+      "url": "https://github.com/hivecommons/hive/issues/26846",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
-        "stage/010-actionable",
+        "stage/040-covered-by-pr",
         "v6"
       ],
-      "created_at": "2026-12-24T13:04:45Z"
+      "created_at": "2026-12-24T18:17:07Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80616,14 +80267,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[selfreport] unclassified_error_repeated: caveman plugin is not registered after install",
-      "url": "https://github.com/hivecommons/hive/issues/26800",
+      "title": "🐛 Do not park an issue whose pull request is open",
+      "url": "https://github.com/hivecommons/hive/issues/26843",
       "labels": [
+        "bug",
         "help wanted",
+        "kind/bug",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "v6"
       ],
-      "created_at": "2026-12-24T12:58:48Z"
+      "created_at": "2026-12-24T18:13:09Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80633,8 +80286,8 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Read `/hive decision` on a pull request the simple workflow parked",
-      "url": "https://github.com/hivecommons/hive/issues/26795",
+      "title": "🐛 The loop guard asks a person about a pull request while a relay is still fixing it",
+      "url": "https://github.com/hivecommons/hive/issues/26835",
       "labels": [
         "bug",
         "help wanted",
@@ -80642,7 +80295,7 @@
         "stage/040-covered-by-pr",
         "v6"
       ],
-      "created_at": "2026-12-24T12:23:34Z"
+      "created_at": "2026-12-24T17:51:40Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80652,17 +80305,111 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Agents of a self-hosted hive get the hub address for the hive-task MCP, which answers 503, so their task tools never connect",
-      "url": "https://github.com/hivecommons/hive/issues/26788",
+      "title": "🐛 Contributor pull requests soak for 44 minutes because slow runs after a merge count as CI time",
+      "url": "https://github.com/hivecommons/hive/issues/26833",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "needs-human",
+        "stage/045-needs-decision",
+        "v6"
+      ],
+      "created_at": "2026-12-24T17:48:43Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A reworded review finding is filed a second time when an older, unrelated finding is still open",
+      "url": "https://github.com/hivecommons/hive/issues/26831",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
         "stage/040-covered-by-pr",
-        "has-open-pr",
         "v6"
       ],
-      "created_at": "2026-12-24T11:53:44Z"
+      "created_at": "2026-12-24T17:45:15Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Activity Monitor: the pause icon on a chevron has one bar wider than the other",
+      "url": "https://github.com/hivecommons/hive/issues/26823",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-24T15:09:05Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "📖 docs: say how much memory several copies of a relay need, and point new contributors to them",
+      "url": "https://github.com/hivecommons/hive/issues/26819",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "kind/documentation",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-24T14:53:41Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[Tests] v6 test failure on 102b8eb",
+      "url": "https://github.com/hivecommons/hive/issues/26816",
+      "labels": [
+        "help wanted",
+        "kind/bug",
+        "ci-failure",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-24T14:38:54Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 hivectl bootstrap: a v6 checkout newer than the last release refuses to run, even when the candidate image matches",
+      "url": "https://github.com/hivecommons/hive/issues/26811",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-24T14:01:33Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80727,26 +80474,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Stage moves the flap guard refuses still count against the stall budget, so a person is asked about a loop that never happened",
-      "url": "https://github.com/hivecommons/hive/issues/26769",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "has-open-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-24T10:39:13Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "🐛 Let the adjudicator's all-clear take needs-human off a pull request the simple workflow parked",
       "url": "https://github.com/hivecommons/hive/issues/26768",
       "labels": [
@@ -80770,9 +80497,13 @@
       "url": "https://github.com/hivecommons/hive/issues/26745",
       "labels": [
         "help wanted",
+        "agent/scanner",
         "agent/sec-check",
         "security",
-        "stage/045-needs-decision"
+        "needs-human",
+        "approved-direction",
+        "agent/unknown",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-24T07:14:00Z"
     },
@@ -80800,44 +80531,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ The unverified already-done note names the references the hive checked and why it refused them",
-      "url": "https://github.com/hivecommons/hive/issues/26636",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-24T01:04:25Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Fleet work: add an \"Acting as agent\" chip and keep relays acting as hive agents out of Contributor",
-      "url": "https://github.com/hivecommons/hive/issues/26590",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-23T20:42:10Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "v5 feature freeze: enforce the 2026-12-23 freeze on the v5 branch (v5-freeze-gate)",
       "url": "https://github.com/hivecommons/hive/issues/26399",
       "labels": [
@@ -80854,6 +80547,24 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
+      "title": "🌱 ClankeR isolation: live validation, host-name egress policy, non-Kubernetes paths",
+      "url": "https://github.com/hivecommons/hive/issues/26332",
+      "labels": [
+        "help wanted",
+        "agent/scanner",
+        "hold",
+        "stage/005-excluded"
+      ],
+      "created_at": "2026-12-23T00:37:20Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
       "title": "✨ ClankeR isolation: keep relay and producer credentials outside the task sandbox",
       "url": "https://github.com/hivecommons/hive/issues/26330",
       "labels": [
@@ -80861,45 +80572,6 @@
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-12-23T00:36:46Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[scanner] Proven upstream candidates from the hive-lite fork — the single tracker",
-      "url": "https://github.com/hivecommons/hive/issues/26175",
-      "labels": [
-        "help wanted",
-        "triage/accepted",
-        "stage/010-actionable",
-        "hive/partially-addressed",
-        "agent/unknown"
-      ],
-      "created_at": "2026-12-22T13:51:07Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[architect] Constellation follow-ups tracker: the remaining RFC #5691 slices (charters, fleet headroom, App budget, shared credentials, router)",
-      "url": "https://github.com/hivecommons/hive/issues/26148",
-      "labels": [
-        "help wanted",
-        "agent/architect",
-        "roadmap",
-        "architecture",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed"
-      ],
-      "created_at": "2026-12-22T13:39:43Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80959,6 +80631,7 @@
         "help wanted",
         "triage/accepted",
         "agent/strategist",
+        "hold",
         "needs-human",
         "roadmap",
         "hive/verified-open",
