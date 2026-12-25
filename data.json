@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T04:08:01.729353+00:00",
+  "last_updated": "2026-12-25T13:00:29.825462+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -5285,6 +5285,22 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
+      "title": "Bug: Sidebar navigation text has low contrast in light mode",
+      "url": "https://github.com/meshery/meshery/issues/18834",
+      "labels": [
+        "kind/bug",
+        "help wanted"
+      ],
+      "created_at": "2026-04-20T18:44:05Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
       "title": "[Docs] Bug(UI): Pagination links disappear on hover in light mode",
       "url": "https://github.com/meshery/meshery/issues/18806",
       "labels": [
@@ -10105,21 +10121,6 @@
       "subcategory": "Security & Compliance",
       "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
       "ai_related": false,
-      "title": "Support ES256 or EdDSA key for signing tokens",
-      "url": "https://github.com/dexidp/dex/issues/4442",
-      "labels": [
-        "help wanted"
-      ],
-      "created_at": "2025-12-10T23:15:36Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
       "title": "Add support for POST method in UserInfo requests",
       "url": "https://github.com/dexidp/dex/issues/4367",
       "labels": [
@@ -10141,22 +10142,6 @@
         "help wanted"
       ],
       "created_at": "2025-03-03T14:19:50Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
-      "title": "Offline sessions stored although not requested",
-      "url": "https://github.com/dexidp/dex/issues/3124",
-      "labels": [
-        "kind/bug",
-        "help wanted"
-      ],
-      "created_at": "2023-09-26T14:20:59Z"
     },
     {
       "repo": "dexidp/dex",
@@ -10230,23 +10215,6 @@
       "subcategory": "Security & Compliance",
       "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
       "ai_related": false,
-      "title": "GC frequency not configurable",
-      "url": "https://github.com/dexidp/dex/issues/1384",
-      "labels": [
-        "help wanted",
-        "kind/enhancement",
-        "area/storage"
-      ],
-      "created_at": "2019-01-14T02:31:47Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
       "title": "Configure Dex with CRDs",
       "url": "https://github.com/dexidp/dex/issues/1381",
       "labels": [
@@ -10287,37 +10255,6 @@
         "help wanted"
       ],
       "created_at": "2018-05-03T14:12:01Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
-      "title": "question: a way to save approval/grant?",
-      "url": "https://github.com/dexidp/dex/issues/1197",
-      "labels": [
-        "help wanted"
-      ],
-      "created_at": "2018-02-27T21:59:59Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
-      "title": "Kubernetes cli tokens",
-      "url": "https://github.com/dexidp/dex/issues/1089",
-      "labels": [
-        "help wanted",
-        "kind/documentation"
-      ],
-      "created_at": "2017-09-27T18:56:29Z"
     },
     {
       "repo": "dexidp/dex",
@@ -24900,24 +24837,6 @@
         "triaged"
       ],
       "created_at": "2025-11-20T21:23:50Z"
-    },
-    {
-      "repo": "podman-container-tools/podman",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Runtime",
-      "subcategory": "Container Runtime",
-      "description": "A set of tools providing full management of container lifecycle, including Podman, Buildah, and Skopeo, which manage containers and images without requiring a daemon or root privileges.",
-      "ai_related": false,
-      "title": "Bootc disk build fails on a rootful Podman machine when the host's root user container storage is mounted.",
-      "url": "https://github.com/podman-container-tools/podman/issues/27183",
-      "labels": [
-        "Good First Issue",
-        "kind/bug",
-        "stale-issue",
-        "triaged"
-      ],
-      "created_at": "2025-09-28T13:29:03Z"
     },
     {
       "repo": "podman-container-tools/podman",
@@ -67781,21 +67700,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "Stale comment in oras restore says rules targets are on one registry",
-      "url": "https://github.com/oras-project/oras/issues/2711",
-      "labels": [
-        "good first issue"
-      ],
-      "created_at": "2026-12-24T20:54:37Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
       "title": "Add `oras manifest update` to set and remove annotations on an image manifest",
       "url": "https://github.com/oras-project/oras/issues/2618",
       "labels": [
@@ -80249,8 +80153,8 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Do not close a review follow-up issue when only one of its findings was fixed",
-      "url": "https://github.com/hivecommons/hive/issues/26893",
+      "title": "🐛 Operations page lists contributor models that do not exist yet, such as claude-sonnet-9",
+      "url": "https://github.com/hivecommons/hive/issues/26957",
       "labels": [
         "bug",
         "help wanted",
@@ -80259,7 +80163,7 @@
         "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-25T03:43:02Z"
+      "created_at": "2026-12-25T12:27:57Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80269,15 +80173,94 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[Tests] v6 test failure on caad24a",
-      "url": "https://github.com/hivecommons/hive/issues/26892",
+      "title": "🐛 /hive approve never takes needs-human off a hive pull request, because the sweep only answers the command",
+      "url": "https://github.com/hivecommons/hive/issues/26954",
       "labels": [
+        "bug",
         "help wanted",
         "kind/bug",
-        "ci-failure",
+        "stage/010-actionable",
+        "v6"
+      ],
+      "created_at": "2026-12-25T12:17:28Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A relay loses its issue minutes after pushing the fix, because its commits count as the hive's and not as its work",
+      "url": "https://github.com/hivecommons/hive/issues/26946",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "needs-human",
+        "stage/045-needs-decision",
+        "v6"
+      ],
+      "created_at": "2026-12-25T11:38:46Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[strategist] benchmarks export never produces issue-fix or task size, so the authored leaderboard has almost no rankable records",
+      "url": "https://github.com/hivecommons/hive/issues/26944",
+      "labels": [
+        "help wanted",
+        "agent/strategist",
+        "roadmap",
         "stage/040-covered-by-pr"
       ],
-      "created_at": "2026-12-25T03:39:23Z"
+      "created_at": "2026-12-25T11:33:46Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 auto_merge.ci_rerun never re-runs an optional job that hit its own time limit, because GitHub calls it cancelled",
+      "url": "https://github.com/hivecommons/hive/issues/26943",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-25T11:21:46Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Regression: claim escalation parks issues whose finished fix only waits for another open pull request",
+      "url": "https://github.com/hivecommons/hive/issues/26940",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "has-open-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-25T10:59:58Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80323,25 +80306,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ hivectl relay status: report the progress of the contributor image pull while a relay starts",
-      "url": "https://github.com/hivecommons/hive/issues/26885",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/010-actionable",
-        "v6"
-      ],
-      "created_at": "2026-12-25T02:24:13Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "🐛 A lane worker that names its blocker still sends the issue to the owner, even after the blocker merges",
       "url": "https://github.com/hivecommons/hive/issues/26879",
       "labels": [
@@ -80367,7 +80331,6 @@
         "enhancement",
         "help wanted",
         "kind/feature",
-        "needs-human",
         "stage/045-needs-decision",
         "v6"
       ],
@@ -80406,7 +80369,6 @@
         "bug",
         "help wanted",
         "kind/bug",
-        "needs-human",
         "stage/045-needs-decision",
         "v6"
       ],
@@ -80427,7 +80389,6 @@
         "help wanted",
         "kind/bug",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
         "v6"
       ],
       "created_at": "2026-12-25T01:02:42Z"
@@ -80449,25 +80410,6 @@
         "stage/045-needs-decision"
       ],
       "created_at": "2026-12-25T00:25:13Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 The Claude model job does not re-pin TRUSTED_SCRIPTS_TREE, so every PR it opens to add a model fails runtime-tests",
-      "url": "https://github.com/hivecommons/hive/issues/26774",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-24T11:07:20Z"
     },
     {
       "repo": "hivecommons/hive",
