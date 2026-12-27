@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T03:50:37.487916+00:00",
+  "last_updated": "2026-12-27T12:33:02.262919+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3443,7 +3443,9 @@
         "good first issue",
         "issue/willfix",
         "component/extensions",
-        "type/visual-design"
+        "component/catalog",
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2024-10-28T14:47:23Z"
     },
@@ -3463,7 +3465,9 @@
         "good first issue",
         "issue/willfix",
         "component/extensions",
-        "type/visual-design"
+        "component/catalog",
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2024-10-28T14:41:25Z"
     },
@@ -3583,7 +3587,9 @@
         "good first issue",
         "issue/willfix",
         "component/extensions",
-        "type/visual-design"
+        "component/catalog",
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2024-10-22T14:57:50Z"
     },
@@ -3603,7 +3609,9 @@
         "good first issue",
         "issue/willfix",
         "component/extensions",
-        "type/visual-design"
+        "component/catalog",
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2024-10-22T14:51:07Z"
     },
@@ -3623,7 +3631,9 @@
         "good first issue",
         "issue/willfix",
         "component/extensions",
-        "type/visual-design"
+        "component/catalog",
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2024-10-22T14:30:55Z"
     },
@@ -3666,6 +3676,7 @@
         "issue/willfix",
         "issue/remind",
         "kubernetes",
+        "area/models",
         "component/catalog"
       ],
       "created_at": "2024-09-24T11:19:52Z"
@@ -3688,7 +3699,8 @@
         "component/mesheryctl",
         "language/go",
         "issue/willfix",
-        "component/adapters"
+        "component/adapters",
+        "area/mesheryctl"
       ],
       "created_at": "2024-02-21T18:41:16Z"
     },
@@ -3854,12 +3866,50 @@
         "kind/enhancement",
         "help wanted",
         "good first issue",
+        "area/docs",
         "kind/epic",
         "issue/willfix",
         "kubernetes",
         "component/catalog"
       ],
       "created_at": "2023-11-01T20:10:44Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Docs] Fix grammar typo in DownloadDockerComposeFile comment",
+      "url": "https://github.com/meshery/meshery/issues/27109",
+      "labels": [
+        "help wanted",
+        "area/docs",
+        "kind/chore",
+        "language/markdown",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-27T09:24:45Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Docs] README stargazer links show a 404 \"Page not found\" error",
+      "url": "https://github.com/meshery/meshery/issues/27071",
+      "labels": [
+        "help wanted",
+        "area/docs",
+        "language/markdown",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-27T05:23:17Z"
     },
     {
       "repo": "meshery/meshery",
@@ -4768,6 +4818,7 @@
       "title": "Broken Tutorials link in archived v0.9 documentation redirects to a 404 page",
       "url": "https://github.com/meshery/meshery/issues/20781",
       "labels": [
+        "kind/bug",
         "help wanted",
         "area/docs",
         "language/markdown",
@@ -4788,6 +4839,8 @@
       "labels": [
         "help wanted",
         "area/ci",
+        "security",
+        "dependencies",
         "area/devops"
       ],
       "created_at": "2026-07-18T07:33:07Z"
@@ -5115,7 +5168,8 @@
         "help wanted",
         "language/javascript",
         "component/ui",
-        "framework/react"
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2026-05-08T21:40:21Z"
     },
@@ -5226,7 +5280,11 @@
       "title": "[Performance] Ignore whitespace-only request bodies in LoadTestHandler",
       "url": "https://github.com/meshery/meshery/issues/18980",
       "labels": [
-        "help wanted"
+        "kind/bug",
+        "help wanted",
+        "area/performance",
+        "language/go",
+        "component/server"
       ],
       "created_at": "2026-04-29T03:30:52Z"
     },
@@ -5271,7 +5329,10 @@
       "title": "[Server] CreateK8sResource returns an error after a successful force recreate",
       "url": "https://github.com/meshery/meshery/issues/18976",
       "labels": [
-        "help wanted"
+        "kind/bug",
+        "help wanted",
+        "language/go",
+        "component/server"
       ],
       "created_at": "2026-04-29T03:30:45Z"
     },
@@ -5317,11 +5378,33 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
+      "title": "[UI] MyDesigns widget shows untitled designs for users with no designs",
+      "url": "https://github.com/meshery/meshery/issues/18842",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "language/javascript",
+        "component/ui",
+        "framework/react"
+      ],
+      "created_at": "2026-04-21T14:39:13Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
       "title": "Bug: Sidebar navigation text has low contrast in light mode",
       "url": "https://github.com/meshery/meshery/issues/18834",
       "labels": [
         "kind/bug",
-        "help wanted"
+        "help wanted",
+        "area/docs",
+        "area/ux",
+        "language/css"
       ],
       "created_at": "2026-04-20T18:44:05Z"
     },
@@ -5351,50 +5434,16 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[UI] Restructure Phase 5.b.3 - Migrate design modals to shared modal primitives",
-      "url": "https://github.com/meshery/meshery/issues/18756",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "language/javascript",
-        "component/ui",
-        "framework/react"
-      ],
-      "created_at": "2026-04-15T20:49:25Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[mesheryctl] Add registry audit subcommand for drift detection between spreadsheet and server/meshmodel",
       "url": "https://github.com/meshery/meshery/issues/18691",
       "labels": [
         "kind/enhancement",
         "help wanted",
         "component/mesheryctl",
-        "language/go"
+        "language/go",
+        "area/models"
       ],
       "created_at": "2026-04-13T12:52:53Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "Replace `any` types with Strict TypeScript Interfaces in Pattern Grid Components",
-      "url": "https://github.com/meshery/meshery/issues/18683",
-      "labels": [
-        "kind/bug",
-        "help wanted"
-      ],
-      "created_at": "2026-04-12T15:33:41Z"
     },
     {
       "repo": "meshery/meshery",
@@ -5426,7 +5475,8 @@
         "help wanted",
         "language/javascript",
         "component/ui",
-        "framework/react"
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2026-04-09T11:16:46Z"
     },
@@ -5441,6 +5491,7 @@
       "title": "[CI] Enhance the e2e test results reporter to include hyperlinks",
       "url": "https://github.com/meshery/meshery/issues/18602",
       "labels": [
+        "kind/enhancement",
         "help wanted",
         "area/ci",
         "area/tests",
@@ -5480,6 +5531,9 @@
       "labels": [
         "help wanted",
         "kind/chore",
+        "language/javascript",
+        "component/ui",
+        "framework/react",
         "area/meshery-ui"
       ],
       "created_at": "2026-04-06T23:26:26Z"
@@ -5497,6 +5551,9 @@
       "labels": [
         "help wanted",
         "kind/chore",
+        "language/javascript",
+        "component/ui",
+        "framework/react",
         "area/meshery-ui"
       ],
       "created_at": "2026-04-06T23:26:11Z"
@@ -5514,6 +5571,9 @@
       "labels": [
         "help wanted",
         "kind/chore",
+        "language/javascript",
+        "component/ui",
+        "framework/react",
         "area/meshery-ui"
       ],
       "created_at": "2026-04-06T23:26:05Z"
@@ -5625,8 +5685,10 @@
       "labels": [
         "kind/enhancement",
         "help wanted",
+        "area/docs",
         "component/mesheryctl",
-        "language/go"
+        "language/go",
+        "area/mesheryctl"
       ],
       "created_at": "2026-03-17T02:39:27Z"
     },
@@ -5766,8 +5828,13 @@
       "title": "UI: Fix invalid DOM properties in React SVG icon components",
       "url": "https://github.com/meshery/meshery/issues/17625",
       "labels": [
+        "kind/bug",
         "help wanted",
-        "issue/remind"
+        "language/javascript",
+        "component/ui",
+        "framework/react",
+        "issue/remind",
+        "area/meshery-ui"
       ],
       "created_at": "2026-02-24T20:12:23Z"
     },
@@ -5786,7 +5853,8 @@
         "help wanted",
         "language/javascript",
         "component/ui",
-        "framework/react"
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2026-02-23T02:08:39Z"
     },
@@ -5819,25 +5887,14 @@
       "title": "[UI] Replace hardcoded honeycomb background colors with Sistent design tokens",
       "url": "https://github.com/meshery/meshery/issues/17474",
       "labels": [
-        "help wanted"
+        "kind/enhancement",
+        "help wanted",
+        "language/javascript",
+        "component/ui",
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2026-02-17T09:07:30Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[Bug] Multiple 404 errors in Meshery Playground Dashboard – Cluster Resource Overview not loading properly",
-      "url": "https://github.com/meshery/meshery/issues/17463",
-      "labels": [
-        "kind/bug",
-        "help wanted"
-      ],
-      "created_at": "2026-02-16T11:08:38Z"
     },
     {
       "repo": "meshery/meshery",
@@ -5870,6 +5927,7 @@
       "labels": [
         "help wanted",
         "issue/design required",
+        "area/performance",
         "component/meshsync",
         "language/go",
         "kind/epic",
@@ -5928,7 +5986,9 @@
       "url": "https://github.com/meshery/meshery/issues/17011",
       "labels": [
         "kind/bug",
-        "help wanted"
+        "help wanted",
+        "language/go",
+        "component/server"
       ],
       "created_at": "2026-01-18T09:54:47Z"
     },
@@ -6018,7 +6078,10 @@
       "labels": [
         "kind/enhancement",
         "help wanted",
-        "component/mesheryctl"
+        "component/mesheryctl",
+        "language/go",
+        "tech-debt",
+        "area/mesheryctl"
       ],
       "created_at": "2026-01-04T14:36:20Z"
     },
@@ -6033,6 +6096,7 @@
       "title": "[Docs] Relationship designs pointing to wrong or corrupted designs",
       "url": "https://github.com/meshery/meshery/issues/16745",
       "labels": [
+        "kind/bug",
         "help wanted",
         "area/docs",
         "language/markdown",
@@ -6052,7 +6116,11 @@
       "url": "https://github.com/meshery/meshery/issues/16741",
       "labels": [
         "kind/enhancement",
-        "help wanted"
+        "help wanted",
+        "language/javascript",
+        "component/ui",
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2025-12-23T18:49:37Z"
     },
@@ -6067,7 +6135,9 @@
       "title": "[CI] Fix broken `discuss.meshery.io` links in workflows and documentation",
       "url": "https://github.com/meshery/meshery/issues/16669",
       "labels": [
+        "kind/bug",
         "help wanted",
+        "area/docs",
         "area/ci",
         "area/devops",
         "github-actions"
@@ -6106,7 +6176,11 @@
         "kind/bug",
         "help wanted",
         "hacktoberfest",
-        "issue/remind"
+        "language/javascript",
+        "component/ui",
+        "framework/react",
+        "issue/remind",
+        "area/meshery-ui"
       ],
       "created_at": "2025-10-17T13:45:28Z"
     },
@@ -6125,7 +6199,9 @@
         "help wanted",
         "hacktoberfest",
         "language/javascript",
-        "component/ui"
+        "component/ui",
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2025-10-17T13:30:39Z"
     },
@@ -6193,9 +6269,11 @@
       "url": "https://github.com/meshery/meshery/issues/15977",
       "labels": [
         "help wanted",
+        "kind/chore",
         "hacktoberfest",
         "issue/remind",
-        "area/models"
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2025-10-01T09:53:35Z"
     },
@@ -6211,9 +6289,11 @@
       "url": "https://github.com/meshery/meshery/issues/15975",
       "labels": [
         "help wanted",
+        "kind/chore",
         "hacktoberfest",
         "issue/remind",
-        "area/models"
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2025-10-01T09:44:49Z"
     },
@@ -6229,9 +6309,11 @@
       "url": "https://github.com/meshery/meshery/issues/15970",
       "labels": [
         "help wanted",
+        "kind/chore",
         "hacktoberfest",
         "issue/remind",
-        "area/models"
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2025-10-01T09:22:23Z"
     },
@@ -6247,9 +6329,11 @@
       "url": "https://github.com/meshery/meshery/issues/15969",
       "labels": [
         "help wanted",
+        "kind/chore",
         "hacktoberfest",
         "issue/remind",
-        "area/models"
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2025-10-01T09:12:34Z"
     },
@@ -6265,9 +6349,12 @@
       "url": "https://github.com/meshery/meshery/issues/15952",
       "labels": [
         "help wanted",
+        "kind/chore",
         "hacktoberfest",
         "issue/remind",
-        "area/models"
+        "area/models",
+        "component/catalog",
+        "aws"
       ],
       "created_at": "2025-09-30T19:27:18Z"
     },
@@ -6390,10 +6477,12 @@
       "url": "https://github.com/meshery/meshery/issues/15904",
       "labels": [
         "help wanted",
+        "kind/chore",
         "hacktoberfest",
         "area/devops",
         "issue/remind",
-        "area/models"
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2025-09-28T17:28:57Z"
     },
@@ -6515,7 +6604,9 @@
       "title": "[Models] Relationships for AWS services",
       "url": "https://github.com/meshery/meshery/issues/15518",
       "labels": [
+        "kind/enhancement",
         "help wanted",
+        "kind/epic",
         "area/devops",
         "kubernetes",
         "area/models",
@@ -6611,6 +6702,7 @@
       "title": "[Models] Support for F5 BIG IP",
       "url": "https://github.com/meshery/meshery/issues/15078",
       "labels": [
+        "kind/enhancement",
         "help wanted",
         "issue/willfix",
         "area/devops",
@@ -6649,13 +6741,15 @@
       "url": "https://github.com/meshery/meshery/issues/14742",
       "labels": [
         "help wanted",
+        "kind/chore",
         "area/ci",
         "issue/willfix",
         "area/tests",
         "area/devops",
         "kubernetes",
         "docker",
-        "bash"
+        "bash",
+        "automated-testing"
       ],
       "created_at": "2025-05-18T16:40:46Z"
     },
@@ -6708,6 +6802,7 @@
       "labels": [
         "help wanted",
         "area/docs",
+        "kind/chore",
         "language/markdown",
         "framework/jekyll"
       ],
@@ -6727,6 +6822,8 @@
         "kind/bug",
         "help wanted",
         "language/go",
+        "component/server",
+        "kubernetes",
         "area/models",
         "issue/valid"
       ],
@@ -6804,6 +6901,7 @@
         "help wanted",
         "issue/stale",
         "area/docs",
+        "kind/chore",
         "language/markdown",
         "framework/jekyll",
         "area/devops",
@@ -6845,6 +6943,9 @@
       "labels": [
         "help wanted",
         "issue/stale",
+        "issue/blocked",
+        "kind/chore",
+        "area/ci",
         "security",
         "event/security-slam"
       ],
@@ -6864,8 +6965,10 @@
         "help wanted",
         "issue/design required",
         "kind/chore",
+        "language/go",
         "component/api",
         "issue/willfix",
+        "component/extensions",
         "component/server",
         "go"
       ],
@@ -6905,7 +7008,9 @@
         "issue/design required",
         "language/go",
         "issue/willfix",
-        "component/server"
+        "component/server",
+        "framework/helm",
+        "area/models"
       ],
       "created_at": "2025-04-01T12:19:02Z"
     },
@@ -6924,9 +7029,11 @@
         "help wanted",
         "component/mesheryctl",
         "language/go",
+        "kind/epic",
         "area/tests",
         "framework/bats",
-        "bash"
+        "bash",
+        "automated-testing"
       ],
       "created_at": "2025-03-15T18:51:01Z"
     },
@@ -6943,10 +7050,12 @@
       "labels": [
         "help wanted",
         "area/docs",
+        "component/api",
         "language/html",
         "framework/jekyll",
         "language/css",
-        "javascript"
+        "javascript",
+        "area/meshery-ui"
       ],
       "created_at": "2025-01-29T22:21:07Z"
     },
@@ -6961,12 +7070,14 @@
       "title": "[DevOps] New Relationship definitions needed for Kubernetes Nodes as a Meshery Component",
       "url": "https://github.com/meshery/meshery/issues/13378",
       "labels": [
+        "kind/enhancement",
         "help wanted",
         "area/ci",
         "issue/willfix",
         "area/devops",
         "kubernetes",
-        "area/models"
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2025-01-28T07:01:50Z"
     },
@@ -7046,26 +7157,11 @@
         "area/performance",
         "language/go",
         "issue/willfix",
+        "component/server",
+        "component/policy",
         "opa"
       ],
       "created_at": "2024-12-03T19:36:04Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": ":warning: Action Required: Replace Deprecated gcr.io/kubebuilder/kube-rbac-proxy",
-      "url": "https://github.com/meshery/meshery/issues/12805",
-      "labels": [
-        "help wanted",
-        "language/go",
-        "issue/willfix"
-      ],
-      "created_at": "2024-11-30T23:38:17Z"
     },
     {
       "repo": "meshery/meshery",
@@ -7083,7 +7179,8 @@
         "component/mesheryctl",
         "component/ui",
         "language/go",
-        "issue/willfix"
+        "issue/willfix",
+        "kubernetes"
       ],
       "created_at": "2024-11-21T00:06:40Z"
     },
@@ -7103,7 +7200,9 @@
         "component/ui",
         "component/meshsync",
         "issue/willfix",
-        "framework/graphql"
+        "framework/graphql",
+        "kubernetes",
+        "area/meshery-ui"
       ],
       "created_at": "2024-11-20T23:33:17Z"
     },
@@ -7122,7 +7221,8 @@
         "help wanted",
         "component/mesheryctl",
         "language/go",
-        "issue/willfix"
+        "issue/willfix",
+        "area/mesheryctl"
       ],
       "created_at": "2024-11-20T22:21:54Z"
     },
@@ -7139,6 +7239,7 @@
       "labels": [
         "kind/bug",
         "help wanted",
+        "language/go",
         "priority/high",
         "issue/willfix",
         "component/server"
@@ -7160,7 +7261,9 @@
         "help wanted",
         "issue/willfix",
         "component/extensions",
-        "type/visual-design"
+        "component/catalog",
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2024-10-29T14:12:26Z"
     },
@@ -7201,6 +7304,7 @@
         "component/mesheryctl",
         "language/go",
         "issue/willfix",
+        "kubernetes",
         "GSoC"
       ],
       "created_at": "2024-09-14T18:51:22Z"
@@ -7218,8 +7322,11 @@
       "labels": [
         "kind/enhancement",
         "help wanted",
+        "language/go",
         "issue/willfix",
         "component/server",
+        "area/models",
+        "component/catalog",
         "go"
       ],
       "created_at": "2024-09-04T22:33:04Z"
@@ -7237,11 +7344,14 @@
       "labels": [
         "help wanted",
         "issue/design required",
+        "component/meshsync",
         "language/go",
         "issue/willfix",
         "kind/feature",
         "component/extensions",
-        "GSoC"
+        "kubernetes",
+        "GSoC",
+        "area/mesheryctl"
       ],
       "created_at": "2024-08-30T23:54:32Z"
     },
@@ -7357,8 +7467,10 @@
       "labels": [
         "help wanted",
         "area/devops",
+        "kubernetes",
         "area/models",
-        "GSoC"
+        "GSoC",
+        "azure"
       ],
       "created_at": "2024-06-24T15:47:39Z"
     },
@@ -7378,7 +7490,9 @@
         "language/javascript",
         "component/ui",
         "issue/willfix",
-        "framework/react"
+        "framework/react",
+        "area/ux",
+        "area/meshery-ui"
       ],
       "created_at": "2024-06-15T15:57:34Z"
     },
@@ -7400,7 +7514,9 @@
         "component/ui",
         "issue/willfix",
         "framework/react",
-        "javascript"
+        "javascript",
+        "area/meshery-ui",
+        "automated-testing"
       ],
       "created_at": "2024-05-23T18:39:30Z"
     },
@@ -7419,7 +7535,9 @@
         "area/docs",
         "issue/willfix",
         "language/markdown",
-        "framework/jekyll"
+        "framework/jekyll",
+        "language/en",
+        "kubernetes"
       ],
       "created_at": "2024-05-22T00:00:22Z"
     },
@@ -7439,7 +7557,8 @@
         "language/javascript",
         "component/ui",
         "issue/willfix",
-        "framework/react"
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2024-05-13T22:09:03Z"
     },
@@ -7457,6 +7576,8 @@
         "kind/enhancement",
         "help wanted",
         "component/ui",
+        "language/go",
+        "kind/epic",
         "issue/willfix",
         "component/server"
       ],
@@ -7476,31 +7597,13 @@
         "help wanted",
         "area/docs",
         "issue/willfix",
-        "framework/jekyll",
-        "area/models"
-      ],
-      "created_at": "2024-05-07T11:03:00Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[Docs] Mention use of Cloud Provider KIND or other networking solution for Meshery deployments on KinD",
-      "url": "https://github.com/meshery/meshery/issues/10880",
-      "labels": [
-        "help wanted",
-        "area/docs",
-        "issue/willfix",
         "language/markdown",
         "framework/jekyll",
-        "area/devops",
-        "kubernetes"
+        "language/en",
+        "area/models",
+        "docs-overhaul"
       ],
-      "created_at": "2024-05-06T19:47:58Z"
+      "created_at": "2024-05-07T11:03:00Z"
     },
     {
       "repo": "meshery/meshery",
@@ -7519,6 +7622,7 @@
         "issue/willfix",
         "area/devops",
         "kubernetes",
+        "area/models",
         "component/catalog"
       ],
       "created_at": "2024-05-06T19:13:37Z"
@@ -7537,7 +7641,9 @@
         "help wanted",
         "issue/willfix",
         "area/devops",
-        "area/models"
+        "kubernetes",
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2024-05-03T21:18:56Z"
     },
@@ -7552,9 +7658,12 @@
       "title": "[Models] Enhance CertManager model with Components ",
       "url": "https://github.com/meshery/meshery/issues/10862",
       "labels": [
+        "kind/enhancement",
         "help wanted",
         "issue/willfix",
-        "area/models"
+        "kubernetes",
+        "area/models",
+        "component/catalog"
       ],
       "created_at": "2024-05-03T20:30:49Z"
     },
@@ -7573,7 +7682,9 @@
         "area/docs",
         "issue/willfix",
         "language/markdown",
-        "framework/jekyll"
+        "framework/jekyll",
+        "language/en",
+        "area/meshery-ui"
       ],
       "created_at": "2024-04-24T13:34:59Z"
     },
@@ -7610,6 +7721,7 @@
         "language/go",
         "component/api",
         "issue/willfix",
+        "kind/feature",
         "component/server"
       ],
       "created_at": "2024-03-13T22:51:53Z"
@@ -7664,31 +7776,13 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Models] New AWS Controllers for Kubernetes:  efs, ecs, documented, cloud front",
-      "url": "https://github.com/meshery/meshery/issues/10507",
-      "labels": [
-        "help wanted",
-        "issue/willfix",
-        "area/devops",
-        "kubernetes",
-        "area/models"
-      ],
-      "created_at": "2024-03-06T02:25:34Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[Server] Write permissions in Docker deployments",
       "url": "https://github.com/meshery/meshery/issues/10501",
       "labels": [
         "kind/bug",
         "help wanted",
         "issue/willfix",
+        "area/devops",
         "component/server",
         "docker"
       ],
@@ -7707,7 +7801,9 @@
       "labels": [
         "kind/enhancement",
         "help wanted",
+        "area/docs",
         "component/ui",
+        "kind/epic",
         "issue/willfix",
         "kubernetes",
         "component/catalog"
@@ -7808,7 +7904,8 @@
         "kind/chore",
         "language/go",
         "kind/epic",
-        "issue/willfix"
+        "issue/willfix",
+        "component/adapters"
       ],
       "created_at": "2024-01-14T22:25:14Z"
     },
@@ -7828,6 +7925,7 @@
         "kind/epic",
         "issue/willfix",
         "kind/feature",
+        "language/markdown",
         "area/devops",
         "kubernetes",
         "playground",
@@ -7843,29 +7941,12 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Models] Relationships for Kubernetes ConfigMap using Volume Mounts",
-      "url": "https://github.com/meshery/meshery/issues/9821",
-      "labels": [
-        "help wanted",
-        "issue/willfix",
-        "kubernetes",
-        "area/models"
-      ],
-      "created_at": "2024-01-02T23:04:48Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[UI] Visual Design: Icon for Bubblesets",
       "url": "https://github.com/meshery/meshery/issues/9448",
       "labels": [
         "kind/enhancement",
         "help wanted",
+        "issue/design required",
         "language/javascript",
         "issue/willfix",
         "framework/react",
@@ -7889,7 +7970,9 @@
         "kind/enhancement",
         "help wanted",
         "issue/willfix",
-        "component/extensions"
+        "component/extensions",
+        "area/ux",
+        "area/meshery-ui"
       ],
       "created_at": "2023-11-22T21:38:37Z"
     },
@@ -7926,7 +8009,8 @@
         "help wanted",
         "component/ui",
         "issue/willfix",
-        "framework/react"
+        "framework/react",
+        "area/meshery-ui"
       ],
       "created_at": "2023-11-14T22:59:24Z"
     },
@@ -7950,7 +8034,9 @@
         "issue/willfix",
         "language/html",
         "component/extensions",
-        "language/css"
+        "area/ux",
+        "language/css",
+        "area/meshery-ui"
       ],
       "created_at": "2023-10-27T16:17:01Z"
     },
@@ -7968,8 +8054,10 @@
         "help wanted",
         "hacktoberfest",
         "issue/willfix",
+        "area/ux",
         "framework/figma",
-        "area/models"
+        "area/models",
+        "type/visual-design"
       ],
       "created_at": "2023-09-13T09:50:30Z"
     },
@@ -7987,6 +8075,7 @@
         "help wanted",
         "hacktoberfest",
         "issue/willfix",
+        "area/ux",
         "framework/figma",
         "area/models",
         "type/visual-design"
@@ -8007,8 +8096,10 @@
         "help wanted",
         "hacktoberfest",
         "issue/willfix",
+        "area/ux",
         "framework/figma",
-        "area/models"
+        "area/models",
+        "type/visual-design"
       ],
       "created_at": "2023-09-13T09:48:35Z"
     },
@@ -8030,30 +8121,10 @@
         "hacktoberfest-accepted",
         "framework/figma",
         "area/models",
-        "type/visual-design"
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2023-09-13T09:45:14Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[MeshModel] [UX]: Icon for Kubernetes Component - HTTP Route",
-      "url": "https://github.com/meshery/meshery/issues/8744",
-      "labels": [
-        "help wanted",
-        "hacktoberfest",
-        "issue/willfix",
-        "area/ux",
-        "framework/figma",
-        "area/models",
-        "type/visual-design"
-      ],
-      "created_at": "2023-09-13T09:39:56Z"
     },
     {
       "repo": "meshery/meshery",
@@ -8072,30 +8143,10 @@
         "area/ux",
         "framework/figma",
         "area/models",
-        "type/visual-design"
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2023-09-13T09:38:26Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[MeshModel] [UX]: Icon for Kubernetes Component - Certificate Signing Request",
-      "url": "https://github.com/meshery/meshery/issues/8741",
-      "labels": [
-        "help wanted",
-        "hacktoberfest",
-        "issue/willfix",
-        "area/ux",
-        "framework/figma",
-        "area/models",
-        "type/visual-design"
-      ],
-      "created_at": "2023-09-13T09:36:43Z"
     },
     {
       "repo": "meshery/meshery",
@@ -8114,7 +8165,8 @@
         "area/ux",
         "framework/figma",
         "area/models",
-        "type/visual-design"
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2023-09-13T09:33:56Z"
     },
@@ -8135,7 +8187,8 @@
         "area/ux",
         "framework/figma",
         "area/models",
-        "type/visual-design"
+        "type/visual-design",
+        "area/meshery-ui"
       ],
       "created_at": "2023-09-13T09:28:46Z"
     },
@@ -8171,6 +8224,7 @@
         "help wanted",
         "area/docs",
         "issue/willfix",
+        "kubernetes",
         "area/models"
       ],
       "created_at": "2023-09-01T19:01:18Z"
@@ -8192,6 +8246,8 @@
         "language/go",
         "area/lifecycle",
         "issue/willfix",
+        "component/providers",
+        "framework/helm",
         "area/models"
       ],
       "created_at": "2023-08-29T22:57:57Z"
@@ -8211,7 +8267,9 @@
         "help wanted",
         "component/ui",
         "language/go",
-        "issue/willfix"
+        "issue/willfix",
+        "area/ux",
+        "area/meshery-ui"
       ],
       "created_at": "2023-04-05T16:11:32Z"
     },
@@ -8232,31 +8290,10 @@
         "priority/high",
         "issue/willfix",
         "issue/remind",
-        "kubernetes"
+        "kubernetes",
+        "area/mesheryctl"
       ],
       "created_at": "2023-02-23T07:42:35Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "Reduce footprint of Meshery Docker Extension",
-      "url": "https://github.com/meshery/meshery/issues/6989",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "area/lifecycle",
-        "issue/willfix",
-        "component/extensions",
-        "area/devops",
-        "issue/remind",
-        "docker"
-      ],
-      "created_at": "2023-02-02T20:27:24Z"
     },
     {
       "repo": "meshery/meshery",
@@ -8290,7 +8327,8 @@
       "labels": [
         "help wanted",
         "area/ci",
-        "issue/willfix"
+        "issue/willfix",
+        "area/mesheryctl"
       ],
       "created_at": "2022-11-02T21:41:16Z"
     },
@@ -8307,7 +8345,8 @@
       "labels": [
         "kind/enhancement",
         "help wanted",
-        "issue/willfix"
+        "issue/willfix",
+        "component/catalog"
       ],
       "created_at": "2022-10-17T20:56:24Z"
     },
@@ -8328,7 +8367,9 @@
         "issue/willfix",
         "component/extensions",
         "framework/react",
-        "issue/remind"
+        "issue/remind",
+        "component/catalog",
+        "docker-extension"
       ],
       "created_at": "2022-10-05T16:55:02Z"
     },
@@ -8368,6 +8409,7 @@
         "language/go",
         "issue/willfix",
         "component/patterns",
+        "component/server",
         "component/filters"
       ],
       "created_at": "2022-01-20T00:12:17Z"
@@ -8386,6 +8428,7 @@
         "kind/enhancement",
         "help wanted",
         "component/mesheryctl",
+        "area/performance",
         "language/go",
         "area/lifecycle",
         "issue/willfix",
@@ -8409,7 +8452,9 @@
         "help wanted",
         "component/mesheryctl",
         "language/go",
-        "issue/willfix"
+        "issue/willfix",
+        "framework/helm",
+        "kubernetes"
       ],
       "created_at": "2021-12-16T17:01:57Z"
     },
@@ -8430,7 +8475,8 @@
         "language/go",
         "issue/willfix",
         "area/ux",
-        "issue/remind"
+        "issue/remind",
+        "area/mesheryctl"
       ],
       "created_at": "2021-11-11T20:36:21Z"
     },
@@ -8448,6 +8494,7 @@
         "help wanted",
         "area/lifecycle",
         "kind/feature",
+        "area/devops",
         "terraform"
       ],
       "created_at": "2021-09-01T16:36:05Z"
@@ -8466,7 +8513,9 @@
         "help wanted",
         "issue/design required",
         "component/mesheryctl",
-        "issue/willfix"
+        "issue/willfix",
+        "area/ux",
+        "area/mesheryctl"
       ],
       "created_at": "2021-05-16T18:03:03Z"
     },
@@ -8484,8 +8533,10 @@
         "help wanted",
         "area/ci",
         "issue/willfix",
+        "area/tests",
         "issue/remind",
-        "framework/playwright"
+        "framework/playwright",
+        "area/meshery-ui"
       ],
       "created_at": "2021-02-28T19:30:40Z"
     },
@@ -26728,6 +26779,22 @@
         "question"
       ],
       "created_at": "2020-09-11T05:56:46Z"
+    },
+    {
+      "repo": "Project-HAMi/HAMi",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "Heterogeneous AI Computing Virtualization Middleware",
+      "ai_related": false,
+      "title": "Webhook does not guard MetaX, Mthreads, and AWS Neuron allocation annotations",
+      "url": "https://github.com/Project-HAMi/HAMi/issues/4040",
+      "labels": [
+        "kind/bug",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T04:43:05Z"
     },
     {
       "repo": "Project-HAMi/HAMi",
@@ -80159,16 +80226,17 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[Tests] v6 test failure on e84b751",
-      "url": "https://github.com/hivecommons/hive/issues/27331",
+      "title": "🐛 Let a contributor relay on Pi take work: it is held for a quota reading the hive cannot get",
+      "url": "https://github.com/hivecommons/hive/issues/27409",
       "labels": [
+        "bug",
         "help wanted",
         "kind/bug",
-        "ci-failure",
-        "hive/already-done",
-        "stage/010-actionable"
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
       ],
-      "created_at": "2026-12-27T02:40:44Z"
+      "created_at": "2026-12-27T12:26:42Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80178,15 +80246,166 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[shared-ci] test (rest 4/4) failing across hivecommons/hive",
-      "url": "https://github.com/hivecommons/hive/issues/27327",
+      "title": "Follow-ups to #27349: bot re-run author check, a wait setting for the adoption question, tests and docs",
+      "url": "https://github.com/hivecommons/hive/issues/27407",
+      "labels": [
+        "help wanted",
+        "kind/bug"
+      ],
+      "created_at": "2026-12-27T12:21:20Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[telemetry] Unusable UID map is logged as 'no UID map found'",
+      "url": "https://github.com/hivecommons/hive/issues/27405",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-telemetry"
+      ],
+      "created_at": "2026-12-27T12:19:20Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Treat a changes-requested review as the answer when the hive parked the pull request",
+      "url": "https://github.com/hivecommons/hive/issues/27396",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-27T11:23:03Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Do not offer Send back on a pull request the hive will not take a direction for",
+      "url": "https://github.com/hivecommons/hive/issues/27395",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-27T11:23:00Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Settings text boxes: keep line breaks, so a saved list is not shown and saved as one entry",
+      "url": "https://github.com/hivecommons/hive/issues/27389",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "approved-direction",
+        "stage/040-covered-by-pr",
+        "has-open-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-27T10:56:49Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Offer a parked pull request again when it starts to conflict after its worker turns were spent",
+      "url": "https://github.com/hivecommons/hive/issues/27386",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-27T10:33:34Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[scanner] v7 Sync has not succeeded since 2026-12-25: v6 -> v7 forward-merge conflicts",
+      "url": "https://github.com/hivecommons/hive/issues/27380",
       "labels": [
         "help wanted",
         "agent/scanner",
-        "stage/010-actionable",
-        "agent/unknown"
+        "approved-direction",
+        "hive/partially-addressed",
+        "stage/045-needs-decision",
+        "hive/claimed-by-human"
       ],
-      "created_at": "2026-12-27T02:32:27Z"
+      "created_at": "2026-12-27T08:58:21Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[architect] Contributor MCP layers merged but never wired: no endpoint, no Store, no Authorize caller",
+      "url": "https://github.com/hivecommons/hive/issues/27370",
+      "labels": [
+        "help wanted",
+        "agent/architect",
+        "architecture",
+        "tech-debt",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-27T07:46:59Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[strategist] hivecommons/vexa: upstream 1.0 restructure ends the daily sync; choose which line the fork follows",
+      "url": "https://github.com/hivecommons/hive/issues/27368",
+      "labels": [
+        "help wanted",
+        "agent/strategist",
+        "roadmap",
+        "stage/045-needs-decision"
+      ],
+      "created_at": "2026-12-27T07:24:59Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80201,29 +80420,9 @@
       "labels": [
         "help wanted",
         "ci-dco",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "stage/040-covered-by-pr"
       ],
       "created_at": "2026-12-27T02:19:21Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Keep the whole reason of a blocked verdict when the terminal wraps it",
-      "url": "https://github.com/hivecommons/hive/issues/27306",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T01:56:39Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80240,7 +80439,6 @@
         "help wanted",
         "kind/bug",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
         "v6"
       ],
       "created_at": "2026-12-27T01:56:35Z"
@@ -80259,51 +80457,11 @@
         "bug",
         "help wanted",
         "kind/bug",
-        "needs-human",
-        "stage/045-needs-decision",
+        "approved-direction",
+        "stage/040-covered-by-pr",
         "v6"
       ],
       "created_at": "2026-12-27T01:38:32Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[architect] Benchmarks schema golden test uses a stale copy and misses unaccepted harness ids",
-      "url": "https://github.com/hivecommons/hive/issues/27292",
-      "labels": [
-        "help wanted",
-        "agent/architect",
-        "architecture",
-        "tech-debt",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-27T01:08:40Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Keep the latest merged reference as an issue's claim, so partial merges count",
-      "url": "https://github.com/hivecommons/hive/issues/27290",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "approved-direction",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-27T01:04:21Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80332,36 +80490,17 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Take the hive's own needs-human off a pull request once the reason for it is gone",
-      "url": "https://github.com/hivecommons/hive/issues/27272",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-26T23:29:44Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "🐛 Two pull requests keep taking turns with the only refresh slot, and the ones behind them never get it",
       "url": "https://github.com/hivecommons/hive/issues/27268",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
-        "needs-human",
         "approved-direction",
+        "stage/040-covered-by-pr",
+        "has-open-pr",
         "v6",
-        "agent/unknown",
-        "stage/005-excluded"
+        "agent/unknown"
       ],
       "created_at": "2026-12-26T23:11:44Z"
     },
@@ -80396,9 +80535,8 @@
       "url": "https://github.com/hivecommons/hive/issues/27251",
       "labels": [
         "help wanted",
-        "stage/020-claimed",
-        "hive/partially-addressed",
-        "hive/claimed-by-human"
+        "stage/040-covered-by-pr",
+        "hive/partially-addressed"
       ],
       "created_at": "2026-12-26T19:40:31Z"
     },
@@ -80417,63 +80555,6 @@
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-12-26T19:26:03Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Goose contributor runs its own model while the hub is told AGENT_MODEL",
-      "url": "https://github.com/hivecommons/hive/issues/27229",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-26T18:00:03Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 The relay refuses a child issue as a duplicate of a child in another repository",
-      "url": "https://github.com/hivecommons/hive/issues/27224",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-26T17:31:26Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Contributor card: opening a panel on one relay opens it on every relay of that person",
-      "url": "https://github.com/hivecommons/hive/issues/27220",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-26T17:16:39Z"
     },
     {
       "repo": "hivecommons/hive",
