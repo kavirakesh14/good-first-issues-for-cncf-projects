@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T04:12:11.626105+00:00",
+  "last_updated": "2026-12-28T15:22:50.954745+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3902,15 +3902,14 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Docs] First `make site` downloads the full layer5io/docs history (~2.3 GB) and looks stuck",
-      "url": "https://github.com/meshery/meshery/issues/27262",
+      "title": "[Models] Kubernetes v1.35.x CustomResourceDefinition schemas still do not load: unresolved $ref entries",
+      "url": "https://github.com/meshery/meshery/issues/27338",
       "labels": [
+        "kind/bug",
         "help wanted",
-        "area/docs",
-        "language/markdown",
-        "framework/hugo"
+        "area/models"
       ],
-      "created_at": "2026-12-28T03:42:06Z"
+      "created_at": "2026-12-28T11:44:59Z"
     },
     {
       "repo": "meshery/meshery",
@@ -8298,24 +8297,6 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Server] Connection name nullified on update (PUT)",
-      "url": "https://github.com/meshery/meshery/issues/8716",
-      "labels": [
-        "help wanted",
-        "language/go",
-        "issue/willfix",
-        "component/server"
-      ],
-      "created_at": "2023-09-11T17:57:15Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[MeshModel] Add examples for different Kubernetes resources",
       "url": "https://github.com/meshery/meshery/issues/8636",
       "labels": [
@@ -10384,23 +10365,6 @@
       "subcategory": "Security & Compliance",
       "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
       "ai_related": false,
-      "title": "Implicit flow: id_token_hint, prompt=none",
-      "url": "https://github.com/dexidp/dex/issues/990",
-      "labels": [
-        "help wanted",
-        "kind/enhancement",
-        "area/usability"
-      ],
-      "created_at": "2017-07-12T11:24:33Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
       "title": "examples: add examples with other client frameworks",
       "url": "https://github.com/dexidp/dex/issues/320",
       "labels": [
@@ -10712,24 +10676,6 @@
         "size/s"
       ],
       "created_at": "2026-07-18T10:00:23Z"
-    },
-    {
-      "repo": "external-secrets/external-secrets",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
-      "ai_related": false,
-      "title": "Oracle: GetSecret does not return NoSecretErr on a missing secret, so ExternalSecret deletionPolicy never triggers",
-      "url": "https://github.com/external-secrets/external-secrets/issues/6572",
-      "labels": [
-        "help wanted",
-        "kind/bug",
-        "area/oracle",
-        "size/s"
-      ],
-      "created_at": "2026-06-30T12:50:52Z"
     },
     {
       "repo": "external-secrets/external-secrets",
@@ -22326,28 +22272,6 @@
       "subcategory": "Cloud Native Storage",
       "description": "Cloud-native distributed storage for Kubernetes",
       "ai_related": false,
-      "title": "[BUG] Unlimited retry for a permanently dead v1 backing image",
-      "url": "https://github.com/longhorn/longhorn/issues/14105",
-      "labels": [
-        "kind/bug",
-        "good first issue",
-        "component/longhorn-manager",
-        "priority/1",
-        "require/auto-e2e-test",
-        "severity/4",
-        "area/backing-image",
-        "component/backing-image-manager"
-      ],
-      "created_at": "2026-09-24T06:02:39Z"
-    },
-    {
-      "repo": "longhorn/longhorn",
-      "tier": "Incubating",
-      "lang": "Shell",
-      "category": "Runtime",
-      "subcategory": "Cloud Native Storage",
-      "description": "Cloud-native distributed storage for Kubernetes",
-      "ai_related": false,
       "title": "[IMPROVEMENT] pre-pull-share-manager-image container ignores longhornManager.resources, preventing pod-level memory limits on longhorn-manager",
       "url": "https://github.com/longhorn/longhorn/issues/13820",
       "labels": [
@@ -25373,23 +25297,6 @@
       "subcategory": "Container Runtime",
       "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
       "ai_related": false,
-      "title": "fd_fdstat_set_rights difference? ",
-      "url": "https://github.com/WasmEdge/WasmEdge/issues/3477",
-      "labels": [
-        "bug",
-        "help wanted",
-        "fuzz-different-behavior"
-      ],
-      "created_at": "2024-06-16T08:09:21Z"
-    },
-    {
-      "repo": "WasmEdge/WasmEdge",
-      "tier": "Sandbox",
-      "lang": "C++",
-      "category": "Runtime",
-      "subcategory": "Container Runtime",
-      "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
-      "ai_related": false,
       "title": "bug: AOT compiler inconsistent memory side-effect with traps",
       "url": "https://github.com/WasmEdge/WasmEdge/issues/3347",
       "labels": [
@@ -26892,22 +26799,6 @@
         "question"
       ],
       "created_at": "2020-09-11T05:56:46Z"
-    },
-    {
-      "repo": "Project-HAMi/HAMi",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Orchestration & Management",
-      "subcategory": "Scheduling & Orchestration",
-      "description": "Heterogeneous AI Computing Virtualization Middleware",
-      "ai_related": false,
-      "title": "An empty nvidia.com/vgpu-mode annotation makes every NVIDIA GPU refuse the pod",
-      "url": "https://github.com/Project-HAMi/HAMi/issues/4087",
-      "labels": [
-        "kind/bug",
-        "good first issue"
-      ],
-      "created_at": "2026-12-28T02:56:39Z"
     },
     {
       "repo": "karmada-io/karmada",
@@ -32617,8 +32508,8 @@
       "labels": [
         "kind/bug",
         "help wanted",
-        "stage/040-covered-by-pr",
-        "needs-sha"
+        "needs-sha",
+        "stage/005-excluded"
       ],
       "created_at": "2026-08-20T14:50:37Z"
     },
@@ -62129,6 +62020,7 @@
       "title": "Snyk vulnerability [SNYK-JS-ADMZIP-21707815]",
       "url": "https://github.com/backstage/backstage/issues/36459",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -67242,25 +67134,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Kubernetes Virtualization API and runtime in order to define and manage virtual machines",
       "ai_related": false,
-      "title": "KubeVirt CR spec gets validated on update but not on creation",
-      "url": "https://github.com/kubevirt/kubevirt/issues/16401",
-      "labels": [
-        "kind/bug",
-        "good-first-issue",
-        "lifecycle/rotten",
-        "area/operator",
-        "sig/control-plane"
-      ],
-      "created_at": "2025-12-23T16:18:33Z"
-    },
-    {
-      "repo": "kubevirt/kubevirt",
-      "tier": "Graduated",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Kubernetes Virtualization API and runtime in order to define and manage virtual machines",
-      "ai_related": false,
       "title": "\"Enhance\" failure message",
       "url": "https://github.com/kubevirt/kubevirt/issues/10347",
       "labels": [
@@ -67745,14 +67618,14 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "feat: fall back to plain HTTP when --insecure is set and the registry does not speak TLS",
-      "url": "https://github.com/oras-project/oras/issues/2740",
+      "title": "feat: include the registry in repo tags --format json output",
+      "url": "https://github.com/oras-project/oras/issues/2788",
       "labels": [
         "enhancement",
-        "help wanted",
-        "ux"
+        "good first issue",
+        "format output"
       ],
-      "created_at": "2026-12-27T17:21:59Z"
+      "created_at": "2026-12-28T15:18:50Z"
     },
     {
       "repo": "oras-project/oras",
@@ -67762,13 +67635,373 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "Add `oras manifest update` to set and remove annotations on an image manifest",
-      "url": "https://github.com/oras-project/oras/issues/2618",
+      "title": "docs: document the field order that option.Parse and ApplyFlags rely on",
+      "url": "https://github.com/oras-project/oras/issues/2781",
+      "labels": [
+        "good first issue",
+        "documentation"
+      ],
+      "created_at": "2026-12-28T15:18:39Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: unexport pullOptions fields",
+      "url": "https://github.com/oras-project/oras/issues/2778",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "created_at": "2026-12-28T15:18:34Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "test: add unit tests for cmd/oras/root/manifest/common",
+      "url": "https://github.com/oras-project/oras/issues/2776",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "test"
+      ],
+      "created_at": "2026-12-28T15:18:31Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: read push stdin from cmd.InOrStdin()",
+      "url": "https://github.com/oras-project/oras/issues/2775",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "created_at": "2026-12-28T15:18:29Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "test: add a fast local e2e path without Kubernetes",
+      "url": "https://github.com/oras-project/oras/issues/2795",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "E2E testing"
+      ],
+      "created_at": "2026-12-28T15:19:01Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: replace CLI helpers with oras-go v3 equivalents or move them upstream",
+      "url": "https://github.com/oras-project/oras/issues/2793",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "v3"
+      ],
+      "created_at": "2026-12-28T15:18:57Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: decorate errors centrally and match oras-go v3 typed errors",
+      "url": "https://github.com/oras-project/oras/issues/2790",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "v3"
+      ],
+      "created_at": "2026-12-28T15:18:53Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: make display handler factories table-testable",
+      "url": "https://github.com/oras-project/oras/issues/2789",
       "labels": [
         "enhancement",
         "help wanted"
       ],
-      "created_at": "2026-12-17T19:39:37Z"
+      "created_at": "2026-12-28T15:18:51Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: return named types from metadata model constructors and add golden JSON tests",
+      "url": "https://github.com/oras-project/oras/issues/2787",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "format output"
+      ],
+      "created_at": "2026-12-28T15:18:48Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: route --descriptor output through the display layer",
+      "url": "https://github.com/oras-project/oras/issues/2786",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "format output"
+      ],
+      "created_at": "2026-12-28T15:18:47Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: merge the json and template metadata handlers behind an encoder",
+      "url": "https://github.com/oras-project/oras/issues/2784",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "format output"
+      ],
+      "created_at": "2026-12-28T15:18:44Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: give DiscardHandler a no-op base and split the status interfaces",
+      "url": "https://github.com/oras-project/oras/issues/2783",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T15:18:42Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: merge the copy-style text and TTY status handlers",
+      "url": "https://github.com/oras-project/oras/issues/2782",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T15:18:40Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "feat: mark experimental and preview flags with annotations",
+      "url": "https://github.com/oras-project/oras/issues/2780",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "experimental"
+      ],
+      "created_at": "2026-12-28T15:18:37Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: wire the deprecated --verbose flag in one place",
+      "url": "https://github.com/oras-project/oras/issues/2779",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T15:18:36Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: extract a shared packer for push and attach with a testable Validate()",
+      "url": "https://github.com/oras-project/oras/issues/2774",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T15:18:27Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: build registry clients with oras-go v3 remote.ClientBuilder",
+      "url": "https://github.com/oras-project/oras/issues/2773",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "v3"
+      ],
+      "created_at": "2026-12-28T15:18:26Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: build backup and restore on option.Target",
+      "url": "https://github.com/oras-project/oras/issues/2772",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T15:18:24Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: share one tagged-reference parser across cp, push and backup",
+      "url": "https://github.com/oras-project/oras/issues/2771",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T15:18:23Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "Refuse --header values after an --insecure fallback to plain HTTP",
+      "url": "https://github.com/oras-project/oras/issues/2767",
+      "labels": [
+        "help wanted"
+      ],
+      "created_at": "2026-12-28T12:42:23Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: slim cp.go down to flags, parsing and orchestration",
+      "url": "https://github.com/oras-project/oras/issues/2753",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-27T23:47:40Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: move referrer copy out of cp.go into internal/copyutil",
+      "url": "https://github.com/oras-project/oras/issues/2750",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-27T23:47:35Z"
+    },
+    {
+      "repo": "oras-project/oras",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "ORAS is the tool for working with OCI Artifacts",
+      "ai_related": false,
+      "title": "refactor: adopt oras-go v3 ClientBuilder.Logger (slog) and drop logrus and internal/trace",
+      "url": "https://github.com/oras-project/oras/issues/2748",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "created_at": "2026-12-27T23:38:14Z"
     },
     {
       "repo": "oras-project/oras",
@@ -73613,23 +73846,6 @@
       "subcategory": "Observability",
       "description": "Fluentd is an open source data collector for unified logging layer",
       "ai_related": false,
-      "title": "in_tail: `emit_unmatched_lines false` still emits `unmatched_line` records with the multiline parser",
-      "url": "https://github.com/fluent/fluentd/issues/5856",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "created_at": "2026-12-27T21:59:51Z"
-    },
-    {
-      "repo": "fluent/fluentd",
-      "tier": "Graduated",
-      "lang": "Ruby",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Fluentd is an open source data collector for unified logging layer",
-      "ai_related": false,
       "title": "time_format: `%3L`, `%6L` and `%-N` repeat the subseconds of the previous event in the same second",
       "url": "https://github.com/fluent/fluentd/issues/5855",
       "labels": [
@@ -73664,23 +73880,6 @@
       "subcategory": "Observability",
       "description": "Fluentd is an open source data collector for unified logging layer",
       "ai_related": false,
-      "title": "config: `true` and `false` in a hash or array parameter with `value_type: :string` fail with FrozenError",
-      "url": "https://github.com/fluent/fluentd/issues/5853",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "created_at": "2026-12-27T21:59:40Z"
-    },
-    {
-      "repo": "fluent/fluentd",
-      "tier": "Graduated",
-      "lang": "Ruby",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Fluentd is an open source data collector for unified logging layer",
-      "ai_related": false,
       "title": "config: an empty item in a comma-separated hash value fails with ArgumentError instead of a config error",
       "url": "https://github.com/fluent/fluentd/issues/5852",
       "labels": [
@@ -73689,23 +73888,6 @@
         "good first issue"
       ],
       "created_at": "2026-12-27T21:59:36Z"
-    },
-    {
-      "repo": "fluent/fluentd",
-      "tier": "Graduated",
-      "lang": "Ruby",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Fluentd is an open source data collector for unified logging layer",
-      "ai_related": false,
-      "title": "fluent-ctl: show the usage instead of a backtrace for an unknown option",
-      "url": "https://github.com/fluent/fluentd/issues/5851",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "created_at": "2026-12-27T21:59:33Z"
     },
     {
       "repo": "fluent/fluentd",
@@ -80426,16 +80608,37 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ hivectl: set the quota guard of a relay with `relay start --quota-guard`, also from an AI client",
-      "url": "https://github.com/hivecommons/hive/issues/27566",
+      "title": "🐛 Take the hive's own needs-human off a pull request that only has a sentinel notice",
+      "url": "https://github.com/hivecommons/hive/issues/27626",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/020-claimed",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-28T14:44:40Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "✨ Ask a quiet worker what it is doing before its task is taken away",
+      "url": "https://github.com/hivecommons/hive/issues/27624",
       "labels": [
         "enhancement",
         "help wanted",
         "kind/feature",
-        "stage/010-actionable",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-28T03:06:17Z"
+      "created_at": "2026-12-28T14:15:55Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80445,17 +80648,17 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Let hive decide leaves an option that creates a token to the owner",
-      "url": "https://github.com/hivecommons/hive/issues/27549",
+      "title": "🐛 A complete draft pull request waits for a person, because a worker that may not push cannot mark it ready",
+      "url": "https://github.com/hivecommons/hive/issues/27621",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
-        "needs-human",
-        "stage/045-needs-decision",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-28T01:37:27Z"
+      "created_at": "2026-12-28T14:03:21Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80465,8 +80668,48 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Do not ask the owner about an issue that waits on an outside event",
-      "url": "https://github.com/hivecommons/hive/issues/27548",
+      "title": "🐛 One worker at a time on a draft pull request from a fork and its issue",
+      "url": "https://github.com/hivecommons/hive/issues/27620",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-28T14:02:24Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 hivectl relay intake --resume does nothing while the relay has not applied an earlier --stop",
+      "url": "https://github.com/hivecommons/hive/issues/27610",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-28T12:22:30Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 An abandoned draft for the same issue keeps a ready pull request out of the merge queue",
+      "url": "https://github.com/hivecommons/hive/issues/27607",
       "labels": [
         "bug",
         "help wanted",
@@ -80474,7 +80717,7 @@
         "stage/040-covered-by-pr",
         "v6"
       ],
-      "created_at": "2026-12-28T01:34:54Z"
+      "created_at": "2026-12-28T11:50:54Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80484,16 +80727,17 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Keep the base-refresh line while a release is being cut",
-      "url": "https://github.com/hivecommons/hive/issues/27534",
+      "title": "🐛 \"Waiting on you\" leaves out a parked issue that has a draft, and a pull request the adjudicator handed over",
+      "url": "https://github.com/hivecommons/hive/issues/27602",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
         "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-28T00:14:53Z"
+      "created_at": "2026-12-28T11:36:56Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80503,17 +80747,17 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 A pull request that only needs a CI re-run goes back to the hive's fixer again and again when GitHub forbids the hive to re-run it",
-      "url": "https://github.com/hivecommons/hive/issues/27529",
+      "title": "🐛 A fix task tells a contributor's agent to re-run CI, which its own gh wrapper refuses both ways",
+      "url": "https://github.com/hivecommons/hive/issues/27581",
       "labels": [
         "bug",
         "help wanted",
         "kind/bug",
+        "approved-direction",
         "stage/040-covered-by-pr",
-        "has-open-pr",
         "v6"
       ],
-      "created_at": "2026-12-27T23:53:22Z"
+      "created_at": "2026-12-28T06:10:38Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80523,95 +80767,15 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Stall fallback parks an approved PR for a person while it only waits out its soak or its turn in the merge train",
-      "url": "https://github.com/hivecommons/hive/issues/27527",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T23:47:05Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Do not block a partly done issue on an issue that already waits for it",
-      "url": "https://github.com/hivecommons/hive/issues/27503",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T20:37:28Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[strategist] Set QUORUM_JOIN_NOTICE=off before the quorum 0.8.0 bump, or meetings get two consent notices",
-      "url": "https://github.com/hivecommons/hive/issues/27499",
+      "title": "[strategist] v7 auto-port applies the whole src/crux window as one patch, so partial hand ports stall v6 to v7 sync",
+      "url": "https://github.com/hivecommons/hive/issues/27573",
       "labels": [
         "help wanted",
         "agent/strategist",
         "roadmap",
         "stage/040-covered-by-pr"
       ],
-      "created_at": "2026-12-27T20:00:17Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A repair pushed to a relay while it works starts below the quota reserve",
-      "url": "https://github.com/hivecommons/hive/issues/27495",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T19:37:57Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[selfreport] selfreport_cleared_comment_failed: fleet report: cleared comment failed; giving up",
-      "url": "https://github.com/hivecommons/hive/issues/27489",
-      "labels": [
-        "help wanted",
-        "kind/bug",
-        "fleet-report",
-        "hive/selfreport",
-        "severity:medium",
-        "trigger:runtime-error",
-        "stage/040-covered-by-pr",
-        "origin/selfreport",
-        "class:selfreport-cleared-comment-failed"
-      ],
-      "created_at": "2026-12-27T18:55:41Z"
+      "created_at": "2026-12-28T04:17:48Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80644,128 +80808,15 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ Let an agent open a pull request that names its own issue when a held issue mentions the same file",
-      "url": "https://github.com/hivecommons/hive/issues/27472",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T17:47:22Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A worker that finishes another contributor's draft PR is recorded as having produced no PR",
-      "url": "https://github.com/hivecommons/hive/issues/27436",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T14:30:40Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A running task is failed after the host refreshes its Claude login, although the new login is already in the container",
-      "url": "https://github.com/hivecommons/hive/issues/27429",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T14:05:52Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Contributor card: wrapped pills touch the row above",
-      "url": "https://github.com/hivecommons/hive/issues/27424",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T13:36:49Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Let a contributor relay on Pi take work: it is held for a quota reading the hive cannot get",
-      "url": "https://github.com/hivecommons/hive/issues/27409",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T12:26:42Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "Follow-ups to #27349: bot re-run author check, a wait setting for the adoption question, tests and docs",
       "url": "https://github.com/hivecommons/hive/issues/27407",
       "labels": [
         "help wanted",
         "kind/bug",
-        "stage/040-covered-by-pr"
+        "hive/partially-addressed",
+        "stage/045-needs-decision"
       ],
       "created_at": "2026-12-27T12:21:20Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Do not offer Send back on a pull request the hive will not take a direction for",
-      "url": "https://github.com/hivecommons/hive/issues/27395",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T11:23:00Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80794,25 +80845,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[architect] Contributor MCP layers merged but never wired: no endpoint, no Store, no Authorize caller",
-      "url": "https://github.com/hivecommons/hive/issues/27370",
-      "labels": [
-        "help wanted",
-        "agent/architect",
-        "architecture",
-        "tech-debt",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-27T07:46:59Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "[DCO] post-merge trailer failures on v6",
       "url": "https://github.com/hivecommons/hive/issues/27322",
       "labels": [
@@ -80830,31 +80862,12 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 The merge relay merges hive and trusted-author pull requests that are behind the current base",
-      "url": "https://github.com/hivecommons/hive/issues/27298",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T01:34:50Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "📝 RFC: Run Quorum in its own pod on Kubernetes spokes that run agents as Jobs",
       "url": "https://github.com/hivecommons/hive/issues/27251",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed"
+        "hive/partially-addressed",
+        "stage/045-needs-decision"
       ],
       "created_at": "2026-12-26T19:40:31Z"
     },
@@ -81817,7 +81830,9 @@
       "title": "Remove legacy DeletionPolicy / OnSuccess / OnFailure fields from RayJob API",
       "url": "https://github.com/kuberay-project/kuberay/issues/4696",
       "labels": [
-        "good-first-issue"
+        "good-first-issue",
+        "1.9.0",
+        "1.10.0"
       ],
       "created_at": "2026-04-11T02:26:26Z"
     },
