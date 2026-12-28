@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:52:14.029407+00:00",
+  "last_updated": "2026-12-28T04:12:11.626105+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3893,6 +3893,44 @@
         "component/catalog"
       ],
       "created_at": "2023-11-01T20:10:44Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Docs] First `make site` downloads the full layer5io/docs history (~2.3 GB) and looks stuck",
+      "url": "https://github.com/meshery/meshery/issues/27262",
+      "labels": [
+        "help wanted",
+        "area/docs",
+        "language/markdown",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-28T03:42:06Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Docs] Improve guidance for locating saved designs and publishing from Kanvas",
+      "url": "https://github.com/meshery/meshery/issues/27242",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "area/docs",
+        "language/markdown",
+        "area/ux",
+        "framework/hugo"
+      ],
+      "created_at": "2026-12-27T22:14:16Z"
     },
     {
       "repo": "meshery/meshery",
@@ -26856,6 +26894,22 @@
       "created_at": "2020-09-11T05:56:46Z"
     },
     {
+      "repo": "Project-HAMi/HAMi",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "Heterogeneous AI Computing Virtualization Middleware",
+      "ai_related": false,
+      "title": "An empty nvidia.com/vgpu-mode annotation makes every NVIDIA GPU refuse the pod",
+      "url": "https://github.com/Project-HAMi/HAMi/issues/4087",
+      "labels": [
+        "kind/bug",
+        "good first issue"
+      ],
+      "created_at": "2026-12-28T02:56:39Z"
+    },
+    {
       "repo": "karmada-io/karmada",
       "tier": "Graduated",
       "lang": "Go",
@@ -32563,8 +32617,8 @@
       "labels": [
         "kind/bug",
         "help wanted",
-        "needs-sha",
-        "stage/005-excluded"
+        "stage/040-covered-by-pr",
+        "needs-sha"
       ],
       "created_at": "2026-08-20T14:50:37Z"
     },
@@ -66436,23 +66490,6 @@
       "created_at": "2018-06-21T17:50:58Z"
     },
     {
-      "repo": "helm/helm",
-      "tier": "Graduated",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "The Kubernetes Package Manager",
-      "ai_related": false,
-      "title": "Proposal: Allow dynamic dependency override",
-      "url": "https://github.com/helm/helm/issues/2205",
-      "labels": [
-        "help wanted",
-        "proposal",
-        "Stale"
-      ],
-      "created_at": "2017-03-30T19:06:14Z"
-    },
-    {
       "repo": "ko-build/ko",
       "tier": "Sandbox",
       "lang": "Go",
@@ -73576,13 +73613,150 @@
       "subcategory": "Observability",
       "description": "Fluentd is an open source data collector for unified logging layer",
       "ai_related": false,
-      "title": "emit warning along with unmatched line",
-      "url": "https://github.com/fluent/fluentd/issues/3501",
+      "title": "in_tail: `emit_unmatched_lines false` still emits `unmatched_line` records with the multiline parser",
+      "url": "https://github.com/fluent/fluentd/issues/5856",
       "labels": [
-        "enhancement",
+        "bug",
+        "help wanted",
         "good first issue"
       ],
-      "created_at": "2021-09-09T15:11:21Z"
+      "created_at": "2026-12-27T21:59:51Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "time_format: `%3L`, `%6L` and `%-N` repeat the subseconds of the previous event in the same second",
+      "url": "https://github.com/fluent/fluentd/issues/5855",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:48Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "in_http: `Expect: 100-continue` gets 413 when the body size is exactly `body_size_limit`",
+      "url": "https://github.com/fluent/fluentd/issues/5854",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:44Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "config: `true` and `false` in a hash or array parameter with `value_type: :string` fail with FrozenError",
+      "url": "https://github.com/fluent/fluentd/issues/5853",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:40Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "config: an empty item in a comma-separated hash value fails with ArgumentError instead of a config error",
+      "url": "https://github.com/fluent/fluentd/issues/5852",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:36Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "fluent-ctl: show the usage instead of a backtrace for an unknown option",
+      "url": "https://github.com/fluent/fluentd/issues/5851",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:33Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "fluent-ctl: show an error message instead of a backtrace when the signal cannot be sent",
+      "url": "https://github.com/fluent/fluentd/issues/5850",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:29Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "fluentd command: `--dry-run` is ignored with `--no-supervisor`, and Fluentd starts to process events",
+      "url": "https://github.com/fluent/fluentd/issues/5849",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:25Z"
+    },
+    {
+      "repo": "fluent/fluentd",
+      "tier": "Graduated",
+      "lang": "Ruby",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Fluentd is an open source data collector for unified logging layer",
+      "ai_related": false,
+      "title": "fluentd command: `--no-supervisor` with `-d PIDFILE` fails with NoMethodError",
+      "url": "https://github.com/fluent/fluentd/issues/5848",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "created_at": "2026-12-27T21:59:21Z"
     },
     {
       "repo": "kubernetes-sigs/headlamp",
@@ -80252,13 +80426,113 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[selfreport] ioscan_classifier_unavailable: ioscan classifier failed closed; text withheld",
-      "url": "https://github.com/hivecommons/hive/issues/27514",
+      "title": "✨ hivectl: set the quota guard of a relay with `relay start --quota-guard`, also from an AI client",
+      "url": "https://github.com/hivecommons/hive/issues/27566",
       "labels": [
+        "enhancement",
         "help wanted",
-        "stage/040-covered-by-pr"
+        "kind/feature",
+        "stage/010-actionable",
+        "v6"
       ],
-      "created_at": "2026-12-27T21:15:52Z"
+      "created_at": "2026-12-28T03:06:17Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Let hive decide leaves an option that creates a token to the owner",
+      "url": "https://github.com/hivecommons/hive/issues/27549",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "needs-human",
+        "stage/045-needs-decision",
+        "v6"
+      ],
+      "created_at": "2026-12-28T01:37:27Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Do not ask the owner about an issue that waits on an outside event",
+      "url": "https://github.com/hivecommons/hive/issues/27548",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-28T01:34:54Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Keep the base-refresh line while a release is being cut",
+      "url": "https://github.com/hivecommons/hive/issues/27534",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-28T00:14:53Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A pull request that only needs a CI re-run goes back to the hive's fixer again and again when GitHub forbids the hive to re-run it",
+      "url": "https://github.com/hivecommons/hive/issues/27529",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "has-open-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-27T23:53:22Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Stall fallback parks an approved PR for a person while it only waits out its soak or its turn in the merge train",
+      "url": "https://github.com/hivecommons/hive/issues/27527",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-27T23:47:05Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80389,44 +80663,6 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 PRs by model compares each model partly with itself, so a model with most of the PRs is hardly ever Good or Poor",
-      "url": "https://github.com/hivecommons/hive/issues/27459",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T15:29:44Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ PRs by model: show on the page why each model is Good, Mixed or Poor",
-      "url": "https://github.com/hivecommons/hive/issues/27455",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-27T15:22:34Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "🐛 A worker that finishes another contributor's draft PR is recorded as having produced no PR",
       "url": "https://github.com/hivecommons/hive/issues/27436",
       "labels": [
@@ -80437,26 +80673,6 @@
         "v6"
       ],
       "created_at": "2026-12-27T14:30:40Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Admin MCP: set and clear the router aliases of the model rankings",
-      "url": "https://github.com/hivecommons/hive/issues/27433",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "needs-human",
-        "stage/045-needs-decision",
-        "v6"
-      ],
-      "created_at": "2026-12-27T14:21:02Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80624,26 +80840,6 @@
         "v6"
       ],
       "created_at": "2026-12-27T01:34:50Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ An Activity Monitor row says what it wants from you, why, and when it waits for somebody else",
-      "url": "https://github.com/hivecommons/hive/issues/27276",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-26T23:29:56Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -81126,7 +81322,8 @@
       "url": "https://github.com/kserve/kserve/issues/5569",
       "labels": [
         "good first issue",
-        "stale-warning-1"
+        "stale-warning-1",
+        "stale-warning-2"
       ],
       "created_at": "2026-05-22T05:37:27Z"
     },
