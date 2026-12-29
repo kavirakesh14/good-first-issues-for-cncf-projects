@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T15:22:50.954745+00:00",
+  "last_updated": "2026-12-29T01:31:40.655497+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3902,14 +3902,18 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Models] Kubernetes v1.35.x CustomResourceDefinition schemas still do not load: unresolved $ref entries",
-      "url": "https://github.com/meshery/meshery/issues/27338",
+      "title": "[UI] Settings accepts load test durations the performance form cannot run (e.g. 1h30m)",
+      "url": "https://github.com/meshery/meshery/issues/27433",
       "labels": [
         "kind/bug",
         "help wanted",
-        "area/models"
+        "area/performance",
+        "language/javascript",
+        "component/ui",
+        "framework/react",
+        "area/meshery-ui"
       ],
-      "created_at": "2026-12-28T11:44:59Z"
+      "created_at": "2026-12-29T00:18:53Z"
     },
     {
       "repo": "meshery/meshery",
@@ -3919,17 +3923,33 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[Docs] Improve guidance for locating saved designs and publishing from Kanvas",
-      "url": "https://github.com/meshery/meshery/issues/27242",
+      "title": "[Docs] Add steps for adding Kubernetes components in Kanvas",
+      "url": "https://github.com/meshery/meshery/issues/27414",
       "labels": [
         "kind/enhancement",
         "help wanted",
         "area/docs",
         "language/markdown",
-        "area/ux",
         "framework/hugo"
       ],
-      "created_at": "2026-12-27T22:14:16Z"
+      "created_at": "2026-12-28T19:32:12Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
+      "title": "[Models] Kubernetes v1.35.x CustomResourceDefinition schemas still do not load: unresolved $ref entries",
+      "url": "https://github.com/meshery/meshery/issues/27338",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "area/models"
+      ],
+      "created_at": "2026-12-28T11:44:59Z"
     },
     {
       "repo": "meshery/meshery",
@@ -5485,25 +5505,6 @@
         "framework/react"
       ],
       "created_at": "2026-04-21T14:39:13Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "Bug: Sidebar navigation text has low contrast in light mode",
-      "url": "https://github.com/meshery/meshery/issues/18834",
-      "labels": [
-        "kind/bug",
-        "help wanted",
-        "area/docs",
-        "area/ux",
-        "language/css"
-      ],
-      "created_at": "2026-04-20T18:44:05Z"
     },
     {
       "repo": "meshery/meshery",
@@ -10223,21 +10224,6 @@
       "subcategory": "Security & Compliance",
       "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
       "ai_related": false,
-      "title": "Distroless container images unable to resolve `*.local` names",
-      "url": "https://github.com/dexidp/dex/issues/2469",
-      "labels": [
-        "good first issue"
-      ],
-      "created_at": "2022-04-11T18:38:13Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
       "title": "Stop copying unneccesary files/folders during the building stage",
       "url": "https://github.com/dexidp/dex/issues/1968",
       "labels": [
@@ -10323,23 +10309,6 @@
         "area/usability"
       ],
       "created_at": "2019-01-08T15:28:31Z"
-    },
-    {
-      "repo": "dexidp/dex",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
-      "ai_related": false,
-      "title": "SAML test scaffolding",
-      "url": "https://github.com/dexidp/dex/issues/1295",
-      "labels": [
-        "help wanted",
-        "area/testing",
-        "area/connector"
-      ],
-      "created_at": "2018-09-10T07:33:56Z"
     },
     {
       "repo": "dexidp/dex",
@@ -24761,6 +24730,22 @@
       "subcategory": "Container Runtime",
       "description": "A set of tools providing full management of container lifecycle, including Podman, Buildah, and Skopeo, which manage containers and images without requiring a daemon or root privileges.",
       "ai_related": false,
+      "title": "Support bind mount options `src-nofollow` & `dest-nofollow` from runc",
+      "url": "https://github.com/podman-container-tools/podman/issues/30615",
+      "labels": [
+        "Good First Issue",
+        "kind/feature"
+      ],
+      "created_at": "2026-12-28T18:06:06Z"
+    },
+    {
+      "repo": "podman-container-tools/podman",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "A set of tools providing full management of container lifecycle, including Podman, Buildah, and Skopeo, which manage containers and images without requiring a daemon or root privileges.",
+      "ai_related": false,
       "title": "journald log driver: support --log-opt labels to promote container labels as structured journal fields",
       "url": "https://github.com/podman-container-tools/podman/issues/28187",
       "labels": [
@@ -25470,22 +25455,6 @@
         "looking-for-help"
       ],
       "created_at": "2024-11-23T16:11:48Z"
-    },
-    {
-      "repo": "youki-dev/youki",
-      "tier": "Sandbox",
-      "lang": "Rust",
-      "category": "Runtime",
-      "subcategory": "Container Runtime",
-      "description": "A container runtime written in Rust",
-      "ai_related": false,
-      "title": "Create standard environment setups for testing",
-      "url": "https://github.com/youki-dev/youki/issues/2890",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "created_at": "2024-08-23T11:19:45Z"
     },
     {
       "repo": "youki-dev/youki",
@@ -32109,25 +32078,6 @@
       "subcategory": "Scheduling & Orchestration",
       "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
       "ai_related": false,
-      "title": "[outreach] contributor retention risk — 20 external PRs waiting, oldest 58 days with no merge path",
-      "url": "https://github.com/kubestellar/kubestellar/issues/3814",
-      "labels": [
-        "help wanted",
-        "priority/medium",
-        "kind/documentation",
-        "good first issue",
-        "stage/005-excluded"
-      ],
-      "created_at": "2026-06-08T10:59:13Z"
-    },
-    {
-      "repo": "kubestellar/kubestellar",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "Orchestration & Management",
-      "subcategory": "Scheduling & Orchestration",
-      "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-      "ai_related": false,
       "title": "bug: WorkStatus index key does not include source workload namespace",
       "url": "https://github.com/kubestellar/kubestellar/issues/4129",
       "labels": [
@@ -32508,8 +32458,8 @@
       "labels": [
         "kind/bug",
         "help wanted",
-        "needs-sha",
-        "stage/005-excluded"
+        "stage/040-covered-by-pr",
+        "needs-sha"
       ],
       "created_at": "2026-08-20T14:50:37Z"
     },
@@ -33087,6 +33037,24 @@
         "stage/040-covered-by-pr"
       ],
       "created_at": "2026-06-08T12:11:49Z"
+    },
+    {
+      "repo": "kubestellar/kubestellar",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
+      "ai_related": false,
+      "title": "[outreach] contributor retention risk — 20 external PRs waiting, oldest 58 days with no merge path",
+      "url": "https://github.com/kubestellar/kubestellar/issues/3814",
+      "labels": [
+        "help wanted",
+        "priority/medium",
+        "kind/documentation",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-06-08T10:59:13Z"
     },
     {
       "repo": "kubestellar/kubestellar",
@@ -62940,23 +62908,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-GRAPHQLTOOLSUTILS-20537055]",
-      "url": "https://github.com/backstage/backstage/issues/36027",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-10-06T20:17:05Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "Snyk vulnerability [SNYK-JS-POSTCSSSELECTORPARSER-20510276]",
       "url": "https://github.com/backstage/backstage/issues/35975",
       "labels": [
@@ -63089,40 +63040,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-ROLLUP-8073097]",
-      "url": "https://github.com/backstage/backstage/issues/35529",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-09-05T00:10:54Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-LODASH-15869619]",
-      "url": "https://github.com/backstage/backstage/issues/35519",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-09-05T00:10:49Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "Snyk vulnerability [SNYK-JS-FILETYPE-15456217]",
       "url": "https://github.com/backstage/backstage/issues/35503",
       "labels": [
@@ -63174,23 +63091,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINCATALOGBACKEND-8023177]",
-      "url": "https://github.com/backstage/backstage/issues/35489",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-09-05T00:10:37Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEBACKENDPLUGINAPI-15054291]",
       "url": "https://github.com/backstage/backstage/issues/35485",
       "labels": [
@@ -63198,23 +63098,6 @@
         "help wanted"
       ],
       "created_at": "2026-09-04T20:07:19Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-APIDEVTOOLSJSONSCHEMAREFPARSER-17937352]",
-      "url": "https://github.com/backstage/backstage/issues/35481",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-09-04T20:07:17Z"
     },
     {
       "repo": "backstage/backstage",
@@ -63291,23 +63174,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "Backstage is an open platform for building developer portals",
       "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-CODEMIRROR-10494092]",
-      "url": "https://github.com/backstage/backstage/issues/35419",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-09-04T20:06:43Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEINTEGRATION-15426560]",
       "url": "https://github.com/backstage/backstage/issues/35412",
       "labels": [
@@ -63316,23 +63182,6 @@
         "help wanted"
       ],
       "created_at": "2026-09-04T20:06:39Z"
-    },
-    {
-      "repo": "backstage/backstage",
-      "tier": "Incubating",
-      "lang": "TypeScript",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Backstage is an open platform for building developer portals",
-      "ai_related": false,
-      "title": "Snyk vulnerability [SNYK-JS-AJV-15274295]",
-      "url": "https://github.com/backstage/backstage/issues/35410",
-      "labels": [
-        "stale",
-        "snyk-vulnerability",
-        "help wanted"
-      ],
-      "created_at": "2026-09-04T20:06:38Z"
     },
     {
       "repo": "backstage/backstage",
@@ -66119,6 +65968,22 @@
       "subcategory": "Application Definition & Image Build",
       "description": "The Kubernetes Package Manager",
       "ai_related": false,
+      "title": "Support a system-wide plugins directory",
+      "url": "https://github.com/helm/helm/issues/30985",
+      "labels": [
+        "help wanted",
+        "feature"
+      ],
+      "created_at": "2025-06-16T08:28:42Z"
+    },
+    {
+      "repo": "helm/helm",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Application Definition & Image Build",
+      "description": "The Kubernetes Package Manager",
+      "ai_related": false,
       "title": "incorrect arg parsing with helm plugins",
       "url": "https://github.com/helm/helm/issues/13686",
       "labels": [
@@ -67618,55 +67483,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "feat: include the registry in repo tags --format json output",
-      "url": "https://github.com/oras-project/oras/issues/2788",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "format output"
-      ],
-      "created_at": "2026-12-28T15:18:50Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "docs: document the field order that option.Parse and ApplyFlags rely on",
-      "url": "https://github.com/oras-project/oras/issues/2781",
-      "labels": [
-        "good first issue",
-        "documentation"
-      ],
-      "created_at": "2026-12-28T15:18:39Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "refactor: unexport pullOptions fields",
-      "url": "https://github.com/oras-project/oras/issues/2778",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "created_at": "2026-12-28T15:18:34Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
       "title": "test: add unit tests for cmd/oras/root/manifest/common",
       "url": "https://github.com/oras-project/oras/issues/2776",
       "labels": [
@@ -67691,23 +67507,6 @@
         "good first issue"
       ],
       "created_at": "2026-12-28T15:18:29Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "test: add a fast local e2e path without Kubernetes",
-      "url": "https://github.com/oras-project/oras/issues/2795",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "E2E testing"
-      ],
-      "created_at": "2026-12-28T15:19:01Z"
     },
     {
       "repo": "oras-project/oras",
@@ -67751,22 +67550,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "refactor: make display handler factories table-testable",
-      "url": "https://github.com/oras-project/oras/issues/2789",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2026-12-28T15:18:51Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
       "title": "refactor: return named types from metadata model constructors and add golden JSON tests",
       "url": "https://github.com/oras-project/oras/issues/2787",
       "labels": [
@@ -67775,23 +67558,6 @@
         "format output"
       ],
       "created_at": "2026-12-28T15:18:48Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "refactor: route --descriptor output through the display layer",
-      "url": "https://github.com/oras-project/oras/issues/2786",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "format output"
-      ],
-      "created_at": "2026-12-28T15:18:47Z"
     },
     {
       "repo": "oras-project/oras",
@@ -67818,22 +67584,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "refactor: give DiscardHandler a no-op base and split the status interfaces",
-      "url": "https://github.com/oras-project/oras/issues/2783",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2026-12-28T15:18:42Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
       "title": "refactor: merge the copy-style text and TTY status handlers",
       "url": "https://github.com/oras-project/oras/issues/2782",
       "labels": [
@@ -67841,55 +67591,6 @@
         "help wanted"
       ],
       "created_at": "2026-12-28T15:18:40Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "feat: mark experimental and preview flags with annotations",
-      "url": "https://github.com/oras-project/oras/issues/2780",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "experimental"
-      ],
-      "created_at": "2026-12-28T15:18:37Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "refactor: wire the deprecated --verbose flag in one place",
-      "url": "https://github.com/oras-project/oras/issues/2779",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2026-12-28T15:18:36Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "refactor: extract a shared packer for push and attach with a testable Validate()",
-      "url": "https://github.com/oras-project/oras/issues/2774",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2026-12-28T15:18:27Z"
     },
     {
       "repo": "oras-project/oras",
@@ -67923,37 +67624,6 @@
         "help wanted"
       ],
       "created_at": "2026-12-28T15:18:24Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "refactor: share one tagged-reference parser across cp, push and backup",
-      "url": "https://github.com/oras-project/oras/issues/2771",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "created_at": "2026-12-28T15:18:23Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
-      "title": "Refuse --header values after an --insecure fallback to plain HTTP",
-      "url": "https://github.com/oras-project/oras/issues/2767",
-      "labels": [
-        "help wanted"
-      ],
-      "created_at": "2026-12-28T12:42:23Z"
     },
     {
       "repo": "oras-project/oras",
@@ -68124,22 +67794,6 @@
         "good first issue"
       ],
       "created_at": "2021-05-18T18:18:02Z"
-    },
-    {
-      "repo": "getporter/porter",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "Porter enables you to package your application artifact, client tools, configuration and deployment logic together as a versioned bundle that you can distribute, and install with a single command",
-      "ai_related": false,
-      "title": "Let bundles provide credential hints",
-      "url": "https://github.com/getporter/porter/issues/326",
-      "labels": [
-        "good first issue",
-        "cnab"
-      ],
-      "created_at": "2019-05-08T20:50:32Z"
     },
     {
       "repo": "getporter/porter",
@@ -73871,23 +73525,6 @@
         "good first issue"
       ],
       "created_at": "2026-12-27T21:59:44Z"
-    },
-    {
-      "repo": "fluent/fluentd",
-      "tier": "Graduated",
-      "lang": "Ruby",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Fluentd is an open source data collector for unified logging layer",
-      "ai_related": false,
-      "title": "config: an empty item in a comma-separated hash value fails with ArgumentError instead of a config error",
-      "url": "https://github.com/fluent/fluentd/issues/5852",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "created_at": "2026-12-27T21:59:36Z"
     },
     {
       "repo": "fluent/fluentd",
@@ -80608,8 +80245,24 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 Take the hive's own needs-human off a pull request that only has a sentinel notice",
-      "url": "https://github.com/hivecommons/hive/issues/27626",
+      "title": "🐛 Spek hub executor: process-group kill uses a form dash rejects, so the group may survive",
+      "url": "https://github.com/hivecommons/hive/issues/27833",
+      "labels": [
+        "help wanted",
+        "kind/bug"
+      ],
+      "created_at": "2026-12-29T01:25:27Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 One hand-out of a pull request uses up all five worker turns when several relays ask at once, and nobody is offered it again",
+      "url": "https://github.com/hivecommons/hive/issues/27831",
       "labels": [
         "bug",
         "help wanted",
@@ -80618,7 +80271,7 @@
         "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-28T14:44:40Z"
+      "created_at": "2026-12-29T01:20:44Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80628,17 +80281,192 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ Ask a quiet worker what it is doing before its task is taken away",
-      "url": "https://github.com/hivecommons/hive/issues/27624",
+      "title": "✨ Capacity follows demand: remaining worker kinds, the reverse direction, and the Clanker autoscaler's counts",
+      "url": "https://github.com/hivecommons/hive/issues/27827",
+      "labels": [
+        "help wanted",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-29T01:11:34Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A restart shortly after the hourly GitHub reset is paced with a nearly full budget, and no relay gets work for ten minutes",
+      "url": "https://github.com/hivecommons/hive/issues/27824",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/020-claimed",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "created_at": "2026-12-29T01:08:44Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 spoke decide-delegated plan persistently fails to read one item from GitHub (kubestellar/console#26441)",
+      "url": "https://github.com/hivecommons/hive/issues/27823",
+      "labels": [
+        "help wanted",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-29T01:03:25Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Relays of one account review the same open pull requests at the same time, fix them twice and take no work for an hour",
+      "url": "https://github.com/hivecommons/hive/issues/27812",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-29T00:22:20Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "Relay merge gate must run the linked-issue and decision gates for hive and trusted authors before linked-issue parks can be lifted at source",
+      "url": "https://github.com/hivecommons/hive/issues/27803",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-29T00:04:04Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A fix for a failed check is dropped when the reviewers approve the commit, and a second worker gets the same commit",
+      "url": "https://github.com/hivecommons/hive/issues/27794",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "v6"
+      ],
+      "created_at": "2026-12-28T23:49:46Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[scanner] Shared CI fix merged: re-run every waiting pull request, updating the base on hive pull requests for build-file fixes",
+      "url": "https://github.com/hivecommons/hive/issues/27773",
+      "labels": [
+        "help wanted",
+        "agent/scanner",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-28T22:59:02Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[scanner] Shared CI failure: hold every listed pull request on the one tracker, and name it in the wait",
+      "url": "https://github.com/hivecommons/hive/issues/27772",
+      "labels": [
+        "help wanted",
+        "agent/scanner",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-28T22:58:51Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[scanner] Shared CI failure: tell two errors in one check apart by error signature, in the tracker and in the wait",
+      "url": "https://github.com/hivecommons/hive/issues/27771",
+      "labels": [
+        "help wanted",
+        "agent/scanner",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-28T22:58:35Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Tide pool reset consumes lgtm label on fully-labelled green PRs (3rd occurrence)",
+      "url": "https://github.com/hivecommons/hive/issues/27770",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-28T22:55:59Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "✨ Keep a relay's \"blocked\" answer on a pull request, so the same commit is not handed out again",
+      "url": "https://github.com/hivecommons/hive/issues/27752",
       "labels": [
         "enhancement",
         "help wanted",
         "kind/feature",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
         "v6"
       ],
-      "created_at": "2026-12-28T14:15:55Z"
+      "created_at": "2026-12-28T22:20:52Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80648,175 +80476,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🐛 A complete draft pull request waits for a person, because a worker that may not push cannot mark it ready",
-      "url": "https://github.com/hivecommons/hive/issues/27621",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-28T14:03:21Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 One worker at a time on a draft pull request from a fork and its issue",
-      "url": "https://github.com/hivecommons/hive/issues/27620",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-28T14:02:24Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 hivectl relay intake --resume does nothing while the relay has not applied an earlier --stop",
-      "url": "https://github.com/hivecommons/hive/issues/27610",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-28T12:22:30Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 An abandoned draft for the same issue keeps a ready pull request out of the merge queue",
-      "url": "https://github.com/hivecommons/hive/issues/27607",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-28T11:50:54Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 \"Waiting on you\" leaves out a parked issue that has a draft, and a pull request the adjudicator handed over",
-      "url": "https://github.com/hivecommons/hive/issues/27602",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "created_at": "2026-12-28T11:36:56Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A fix task tells a contributor's agent to re-run CI, which its own gh wrapper refuses both ways",
-      "url": "https://github.com/hivecommons/hive/issues/27581",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "approved-direction",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-28T06:10:38Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[strategist] v7 auto-port applies the whole src/crux window as one patch, so partial hand ports stall v6 to v7 sync",
-      "url": "https://github.com/hivecommons/hive/issues/27573",
+      "title": "One rule for asking a person: wire the remaining merge kinds, lift the stuck record on a push or a comment, and two smaller gaps",
+      "url": "https://github.com/hivecommons/hive/issues/27747",
       "labels": [
         "help wanted",
-        "agent/strategist",
-        "roadmap",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-28T04:17:48Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[selfreport] unclassified_error_repeated: fleet report: recovery lookup failed",
-      "url": "https://github.com/hivecommons/hive/issues/27475",
-      "labels": [
-        "help wanted",
-        "kind/bug",
-        "fleet-report",
-        "hive/selfreport",
-        "trigger:runtime-error",
-        "stage/040-covered-by-pr",
-        "origin/selfreport",
-        "severity:low",
-        "class:unclassified-error-repeated"
-      ],
-      "created_at": "2026-12-27T17:51:57Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "Follow-ups to #27349: bot re-run author check, a wait setting for the adoption question, tests and docs",
-      "url": "https://github.com/hivecommons/hive/issues/27407",
-      "labels": [
-        "help wanted",
-        "kind/bug",
+        "triage/accepted",
+        "needs-human",
         "hive/partially-addressed",
         "stage/045-needs-decision"
       ],
-      "created_at": "2026-12-27T12:21:20Z"
+      "created_at": "2026-12-28T22:03:15Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80826,16 +80495,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[scanner] v7 Sync has not succeeded since 2026-12-25: v6 -> v7 forward-merge conflicts",
-      "url": "https://github.com/hivecommons/hive/issues/27380",
+      "title": "Activity monitor: nothing shown may be out of date (freshness limits per fact, a 'checking' state, closed items dropped at once)",
+      "url": "https://github.com/hivecommons/hive/issues/27710",
       "labels": [
         "help wanted",
-        "agent/scanner",
-        "approved-direction",
+        "triage/accepted",
+        "stage/040-covered-by-pr",
         "hive/partially-addressed",
-        "stage/045-needs-decision"
+        "hive/claimed-by-human"
       ],
-      "created_at": "2026-12-27T08:58:21Z"
+      "created_at": "2026-12-28T20:22:26Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80845,76 +80514,8 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[DCO] post-merge trailer failures on v6",
-      "url": "https://github.com/hivecommons/hive/issues/27322",
-      "labels": [
-        "help wanted",
-        "ci-dco",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-27T02:19:21Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "📝 RFC: Run Quorum in its own pod on Kubernetes spokes that run agents as Jobs",
-      "url": "https://github.com/hivecommons/hive/issues/27251",
-      "labels": [
-        "help wanted",
-        "hive/partially-addressed",
-        "stage/045-needs-decision"
-      ],
-      "created_at": "2026-12-26T19:40:31Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ feat: ship an admission policy that limits what sandbox Jobs the hive service account can create",
-      "url": "https://github.com/hivecommons/hive/issues/27248",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-26T19:26:03Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[dedupe] triage: duplicate and overlapping open issues/PRs to consolidate",
-      "url": "https://github.com/hivecommons/hive/issues/26990",
-      "labels": [
-        "help wanted",
-        "agent/dedupe",
-        "triage/advisory",
-        "stage/005-excluded"
-      ],
-      "created_at": "2026-12-25T15:53:29Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Publishing from an Inception session fails when its branch changes a workflow file, even when the App may push workflows",
-      "url": "https://github.com/hivecommons/hive/issues/26981",
+      "title": "🐛 Dropping a queued fix uses up the model preference, so the pull request's next fix goes to any relay for 10 minutes",
+      "url": "https://github.com/hivecommons/hive/issues/27684",
       "labels": [
         "bug",
         "help wanted",
@@ -80922,7 +80523,7 @@
         "stage/040-covered-by-pr",
         "v6"
       ],
-      "created_at": "2026-12-25T15:10:03Z"
+      "created_at": "2026-12-28T18:30:53Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80954,13 +80555,14 @@
       "url": "https://github.com/hivecommons/hive/issues/26111",
       "labels": [
         "help wanted",
+        "triage/accepted",
         "agent/scanner",
-        "needs-human",
         "hive/verified-open",
         "approved-direction",
+        "stage/020-claimed",
         "hive/partially-addressed",
-        "hive: churn-triaged",
-        "stage/005-excluded"
+        "hive/claimed-by-human",
+        "hive: churn-triaged"
       ],
       "created_at": "2026-12-22T12:59:04Z"
     },
@@ -81336,7 +80938,8 @@
       "labels": [
         "good first issue",
         "stale-warning-1",
-        "stale-warning-2"
+        "stale-warning-2",
+        "stale-warning-3"
       ],
       "created_at": "2026-05-22T05:37:27Z"
     },
