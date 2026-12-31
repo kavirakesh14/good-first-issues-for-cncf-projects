@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T04:41:32.103038+00:00",
+  "last_updated": "2026-12-31T13:50:38.547669+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3902,6 +3902,25 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
+      "title": "[CI] Preserve already-escaped brackets when publishing release notes",
+      "url": "https://github.com/meshery/meshery/issues/27808",
+      "labels": [
+        "kind/bug",
+        "help wanted",
+        "language/javascript",
+        "area/ci",
+        "area/devops"
+      ],
+      "created_at": "2026-12-31T06:17:47Z"
+    },
+    {
+      "repo": "meshery/meshery",
+      "tier": "Incubating",
+      "lang": "Go",
+      "category": "Provisioning",
+      "subcategory": "Automation & Configuration",
+      "description": "Infrastructure by Design",
+      "ai_related": false,
       "title": "[Docs] AGENTS.md points to nonexistent provider.go and GraphQL schema paths",
       "url": "https://github.com/meshery/meshery/issues/27766",
       "labels": [
@@ -4199,24 +4218,6 @@
         "area/meshery-ui"
       ],
       "created_at": "2026-12-27T13:13:47Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[Docs] README stargazer links show a 404 \"Page not found\" error",
-      "url": "https://github.com/meshery/meshery/issues/27071",
-      "labels": [
-        "help wanted",
-        "area/docs",
-        "language/markdown",
-        "framework/hugo"
-      ],
-      "created_at": "2026-12-27T05:23:17Z"
     },
     {
       "repo": "meshery/meshery",
@@ -9596,22 +9597,6 @@
         "good first issue"
       ],
       "created_at": "2023-03-09T18:37:48Z"
-    },
-    {
-      "repo": "goharbor/harbor",
-      "tier": "Graduated",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Container Registry",
-      "description": "An open source trusted cloud native registry project that stores, signs, and scans content",
-      "ai_related": false,
-      "title": "Feature Request: Add official support for PostgreSQL 16, 17, and 18 in Harbor Helm Chart",
-      "url": "https://github.com/goharbor/harbor/issues/23562",
-      "labels": [
-        "help wanted",
-        "Stale"
-      ],
-      "created_at": "2026-07-15T07:01:13Z"
     },
     {
       "repo": "goharbor/harbor",
@@ -17978,22 +17963,6 @@
         "help wanted"
       ],
       "created_at": "2026-12-08T20:14:07Z"
-    },
-    {
-      "repo": "kubescape/kubescape",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "Kubescape is an open source security and compliance platform that scans clusters, Kubernetes manifest files (YAML files, and Helm charts), code repositories, container registries and images. It detects misconfigurations according to frameworks such as the NSA-CISA,  MITRE ATT&CK® and CIS, as well as software vulnerabilities, and calculates risk scores.",
-      "ai_related": false,
-      "title": "Add `find_workloads_by_package` to the MCP server",
-      "url": "https://github.com/kubescape/kubescape/issues/6450",
-      "labels": [
-        "good first issue",
-        "help wanted"
-      ],
-      "created_at": "2026-12-08T20:14:01Z"
     },
     {
       "repo": "kyverno/kyverno",
@@ -32591,8 +32560,8 @@
       "labels": [
         "kind/bug",
         "help wanted",
-        "needs-sha",
-        "stage/005-excluded"
+        "stage/040-covered-by-pr",
+        "needs-sha"
       ],
       "created_at": "2026-08-20T14:50:37Z"
     },
@@ -33185,7 +33154,7 @@
         "help wanted",
         "priority/medium",
         "kind/documentation",
-        "stage/005-excluded"
+        "stage/040-covered-by-pr"
       ],
       "created_at": "2026-06-08T10:59:13Z"
     },
@@ -55715,6 +55684,7 @@
       "title": "Add helm JSON schema file",
       "url": "https://github.com/kgateway-dev/kgateway/issues/12488",
       "labels": [
+        "stale",
         "help wanted"
       ],
       "created_at": "2025-10-02T20:02:10Z"
@@ -67619,23 +67589,6 @@
       "subcategory": "Application Definition & Image Build",
       "description": "ORAS is the tool for working with OCI Artifacts",
       "ai_related": false,
-      "title": "refactor: decorate errors centrally and match oras-go v3 typed errors",
-      "url": "https://github.com/oras-project/oras/issues/2790",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "v3"
-      ],
-      "created_at": "2026-12-28T15:18:53Z"
-    },
-    {
-      "repo": "oras-project/oras",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "App Definition and Development",
-      "subcategory": "Application Definition & Image Build",
-      "description": "ORAS is the tool for working with OCI Artifacts",
-      "ai_related": false,
       "title": "refactor: build backup and restore on option.Target",
       "url": "https://github.com/oras-project/oras/issues/2772",
       "labels": [
@@ -69867,6 +69820,23 @@
         "pinned"
       ],
       "created_at": "2020-06-12T03:45:12Z"
+    },
+    {
+      "repo": "pipe-cd/pipecd",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "App Definition and Development",
+      "subcategory": "Continuous Integration & Delivery",
+      "description": "GitOps style continuous delivery platform that provides consistent deployment and operations experience for any applications",
+      "ai_related": false,
+      "title": "Add an AI usage disclosure to the pull request template",
+      "url": "https://github.com/pipe-cd/pipecd/issues/7977",
+      "labels": [
+        "kind/enhancement",
+        "good first issue",
+        "area/docs"
+      ],
+      "created_at": "2026-12-31T06:49:37Z"
     },
     {
       "repo": "pipe-cd/pipecd",
@@ -73482,23 +73452,6 @@
       "created_at": "2018-03-23T12:02:20Z"
     },
     {
-      "repo": "fluent/fluentd",
-      "tier": "Graduated",
-      "lang": "Ruby",
-      "category": "Observability and Analysis",
-      "subcategory": "Observability",
-      "description": "Fluentd is an open source data collector for unified logging layer",
-      "ai_related": false,
-      "title": "filter_parser: the original value is missing in `@ERROR` when only a part of the value matches",
-      "url": "https://github.com/fluent/fluentd/issues/5883",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "created_at": "2026-12-29T11:28:08Z"
-    },
-    {
       "repo": "kubernetes-sigs/headlamp",
       "tier": "Sandbox",
       "lang": "TypeScript",
@@ -75312,6 +75265,23 @@
         "storage/clickhouse"
       ],
       "created_at": "2026-08-01T17:28:29Z"
+    },
+    {
+      "repo": "jaegertracing/jaeger",
+      "tier": "Graduated",
+      "lang": "Go",
+      "category": "Observability and Analysis",
+      "subcategory": "Observability",
+      "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+      "ai_related": false,
+      "title": "[Bug]: v2 in-memory store accepts all-zero trace ID, hiding older traces and corrupting the ids map",
+      "url": "https://github.com/jaegertracing/jaeger/issues/9019",
+      "labels": [
+        "bug",
+        "help wanted",
+        "area/storage"
+      ],
+      "created_at": "2026-07-16T10:46:38Z"
     },
     {
       "repo": "jaegertracing/jaeger",
@@ -80186,14 +80156,282 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "Hive News: a Feed view next to the newspaper",
-      "url": "https://github.com/hivecommons/hive/issues/28914",
+      "title": "🌱 hive-default ships as a bundle file, loaded like every other workflow",
+      "url": "https://github.com/hivecommons/hive/issues/28654",
       "labels": [
         "good first issue",
-        "help wanted",
+        "blocked",
         "stage/005-excluded"
       ],
-      "created_at": "2026-12-30T21:37:37Z"
+      "created_at": "2026-12-30T14:51:21Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A security-flagged fork PR reads \"the hive takes it over\" for hours, and its comment names the wrong blocker",
+      "url": "https://github.com/hivecommons/hive/issues/29176",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "hold",
+        "v6"
+      ],
+      "created_at": "2026-12-31T13:34:14Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 A pull request with a DCO remediation commit never merges, although the DCO check passes",
+      "url": "https://github.com/hivecommons/hive/issues/29175",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "hold",
+        "v6"
+      ],
+      "created_at": "2026-12-31T13:34:11Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[strategist] CNCF Sandbox membership is load-bearing positioning with onboarding done, but the maturity path — whether to apply for Incubation — is decided and tracked nowhere",
+      "url": "https://github.com/hivecommons/hive/issues/29173",
+      "labels": [
+        "help wanted",
+        "agent/strategist",
+        "roadmap",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-31T13:32:02Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[architect] Secret env-var names are an ungated cross-module wire contract: the crux tmux strip list and hub/spoke key constants are hand copies",
+      "url": "https://github.com/hivecommons/hive/issues/29169",
+      "labels": [
+        "help wanted",
+        "agent/architect",
+        "architecture",
+        "tech-debt",
+        "stage/040-covered-by-pr",
+        "has-open-pr",
+        "agent/unknown"
+      ],
+      "created_at": "2026-12-31T13:08:56Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[architect] Terminal signing key is resolved by four hand-kept implementations; the hub/spoke copy already diverged from the terminalassert leaf",
+      "url": "https://github.com/hivecommons/hive/issues/29168",
+      "labels": [
+        "help wanted",
+        "agent/architect",
+        "architecture",
+        "tech-debt",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "agent/unknown"
+      ],
+      "created_at": "2026-12-31T13:08:50Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 One relay failing twice parks an issue as \"2 workers in a row\", and the owner is not told why",
+      "url": "https://github.com/hivecommons/hive/issues/29157",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "hold",
+        "v6",
+        "stage/005-excluded"
+      ],
+      "created_at": "2026-12-31T12:05:44Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[dedupe] triage: duplicate and overlapping open issues/PRs to consolidate",
+      "url": "https://github.com/hivecommons/hive/issues/29153",
+      "labels": [
+        "help wanted",
+        "agent/dedupe",
+        "triage/advisory",
+        "stage/005-excluded"
+      ],
+      "created_at": "2026-12-31T11:53:27Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Optional check the hive triaged as a network failure is never re-run, so the PR waits for a person",
+      "url": "https://github.com/hivecommons/hive/issues/29147",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "hold",
+        "v6",
+        "stage/005-excluded"
+      ],
+      "created_at": "2026-12-31T11:15:24Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "🐛 Stall fallback asks for a person while the jobs a required check depends on are still running",
+      "url": "https://github.com/hivecommons/hive/issues/29146",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "hold",
+        "v6",
+        "stage/005-excluded"
+      ],
+      "created_at": "2026-12-31T11:15:21Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[strategist] A closing keyword in conditional prose arms close-on-merge: \"to choose option A … close #N\" closed an issue the PR explicitly left open",
+      "url": "https://github.com/hivecommons/hive/issues/29126",
+      "labels": [
+        "help wanted",
+        "agent/strategist",
+        "roadmap",
+        "stage/040-covered-by-pr",
+        "hive/partially-addressed"
+      ],
+      "created_at": "2026-12-31T09:28:57Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[strategist] The adopted funnel-health standing signal lost its tracker: #28125 closed as completed by a misread closing keyword, and the check was never built",
+      "url": "https://github.com/hivecommons/hive/issues/29125",
+      "labels": [
+        "help wanted",
+        "agent/strategist",
+        "roadmap",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-31T09:28:46Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "Fleet scheduled-run watch: hivecommons/vexa image-cve-scan",
+      "url": "https://github.com/hivecommons/hive/issues/29113",
+      "labels": [
+        "help wanted",
+        "approved-direction",
+        "stage/010-actionable",
+        "fleet-schedule-watch"
+      ],
+      "created_at": "2026-12-31T08:36:18Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "The fix lane adds DCO sign-offs on other people's behalf and states they were approved",
+      "url": "https://github.com/hivecommons/hive/issues/29094",
+      "labels": [
+        "help wanted",
+        "stage/040-covered-by-pr"
+      ],
+      "created_at": "2026-12-31T07:56:05Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "[crux-drift] v6 src/crux and hivecommons/crux have diverged",
+      "url": "https://github.com/hivecommons/hive/issues/29050",
+      "labels": [
+        "help wanted",
+        "needs-human",
+        "stage/045-needs-decision",
+        "hive-pause/hosted-available-oke-11-placeh-4d04e5db",
+        "crux-drift-report"
+      ],
+      "created_at": "2026-12-31T04:42:57Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80208,82 +80446,9 @@
       "labels": [
         "help wanted",
         "ci-dco",
-        "stage/020-claimed",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-12-31T04:18:57Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A pull request held as a duplicate is still handed to workers, and each repair sends it back to the same hold",
-      "url": "https://github.com/hivecommons/hive/issues/29023",
-      "labels": [
-        "bug",
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-12-31T03:52:16Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "coverage-report publish job: also refuse a branch that has protection rules or is the head of an open change request",
-      "url": "https://github.com/hivecommons/hive/issues/29019",
-      "labels": [
-        "help wanted",
         "stage/040-covered-by-pr"
       ],
-      "created_at": "2026-12-31T03:48:25Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[telemetry] hub silently drops an expired deferred GitHub App installation webhook — no log, no metric, while the spoke keeps asking",
-      "url": "https://github.com/hivecommons/hive/issues/29018",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "agent/unknown",
-        "agent/telemetry",
-        "observability"
-      ],
-      "created_at": "2026-12-31T03:44:26Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 The AI credit check is taken for a shared CI failure: authors are told there is nothing to fix, and their pull requests wait for a repair that cannot come",
-      "url": "https://github.com/hivecommons/hive/issues/29016",
-      "labels": [
-        "bug",
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-12-31T03:41:21Z"
+      "created_at": "2026-12-31T04:18:57Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80297,8 +80462,7 @@
       "url": "https://github.com/hivecommons/hive/issues/29015",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "stage/040-covered-by-pr"
       ],
       "created_at": "2026-12-31T03:33:56Z"
     },
@@ -80310,47 +80474,15 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "gosec gate: the binary, report files and scope scripts are still reachable from the pull request's own scripts",
-      "url": "https://github.com/hivecommons/hive/issues/29013",
+      "title": "✨ Producers favour repositories with room, so one full repository cannot starve the rest",
+      "url": "https://github.com/hivecommons/hive/issues/28991",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr",
+        "stage/020-claimed",
+        "hive/partially-addressed",
         "hive/claimed-by-human"
       ],
-      "created_at": "2026-12-31T03:29:30Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Fix lane: resolve conflicts in derived files without an agent",
-      "url": "https://github.com/hivecommons/hive/issues/28957",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed"
-      ],
-      "created_at": "2026-12-30T23:55:16Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🌱 Pin src/scripts one file per line instead of one hash for the tree",
-      "url": "https://github.com/hivecommons/hive/issues/28955",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-30T23:55:05Z"
+      "created_at": "2026-12-31T02:03:38Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80380,7 +80512,8 @@
       "url": "https://github.com/hivecommons/hive/issues/28951",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr"
+        "stage/040-covered-by-pr",
+        "hive/partially-addressed"
       ],
       "created_at": "2026-12-30T23:53:57Z"
     },
@@ -80408,51 +80541,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "A worker pushes a finished fix to an archived fork, and the next worker does the same",
-      "url": "https://github.com/hivecommons/hive/issues/28935",
-      "labels": [
-        "bug",
-        "help wanted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-30T22:35:43Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[telemetry] agent.send_kick spans root at context.Background() — the governor's kick trace and the delivery leg of the same kick cannot be joined",
-      "url": "https://github.com/hivecommons/hive/issues/28931",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed",
-        "agent/unknown",
-        "agent/telemetry",
-        "observability"
-      ],
-      "created_at": "2026-12-30T22:23:41Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "Hive News: a drawn picture for every story",
-      "url": "https://github.com/hivecommons/hive/issues/28912",
+      "title": "Hive News: optional pictures made by an image model, off by default",
+      "url": "https://github.com/hivecommons/hive/issues/28916",
       "labels": [
         "help wanted",
         "stage/040-covered-by-pr",
         "hive/claimed-by-human"
       ],
-      "created_at": "2026-12-30T21:37:35Z"
+      "created_at": "2026-12-30T21:37:40Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80466,7 +80562,10 @@
       "url": "https://github.com/hivecommons/hive/issues/28911",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr"
+        "approved-direction",
+        "stage/040-covered-by-pr",
+        "hive/partially-addressed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T21:35:48Z"
     },
@@ -80478,53 +80577,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "Hive News: search every edition",
-      "url": "https://github.com/hivecommons/hive/issues/28899",
+      "title": "Hive News: start an RFC from one story or several",
+      "url": "https://github.com/hivecommons/hive/issues/28900",
       "labels": [
         "help wanted",
+        "approved-direction",
         "stage/040-covered-by-pr"
       ],
-      "created_at": "2026-12-30T21:13:38Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[operations] vexa: 0.12-to-0.13 upgrade and rollback docs pin operators to tags (v0.13.3 / v0.13.2) that were never released",
-      "url": "https://github.com/hivecommons/hive/issues/28891",
-      "labels": [
-        "help wanted",
-        "needs-human",
-        "stage/045-needs-decision",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db",
-        "agent/unknown",
-        "agent/operations",
-        "operations"
-      ],
-      "created_at": "2026-12-30T21:04:20Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 A full batch of ACMM issues runs out of time, and their text says agents cannot push workflow files when they can",
-      "url": "https://github.com/hivecommons/hive/issues/28864",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-30T19:13:06Z"
+      "created_at": "2026-12-30T21:13:39Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80538,10 +80598,30 @@
       "url": "https://github.com/hivecommons/hive/issues/28843",
       "labels": [
         "help wanted",
+        "approved-direction",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "hive/partially-addressed"
       ],
       "created_at": "2026-12-30T18:41:27Z"
+    },
+    {
+      "repo": "hivecommons/hive",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "AI Agent",
+      "subcategory": "Workflow Orchestration",
+      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+      "ai_related": true,
+      "title": "Dashboard requests wait seconds before the hive starts on them",
+      "url": "https://github.com/hivecommons/hive/issues/28839",
+      "labels": [
+        "help wanted",
+        "approved-direction",
+        "stage/020-claimed",
+        "hive/partially-addressed",
+        "hive/claimed-by-human"
+      ],
+      "created_at": "2026-12-30T18:41:23Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80643,31 +80723,11 @@
       "url": "https://github.com/hivecommons/hive/issues/28807",
       "labels": [
         "help wanted",
-        "needs-human",
-        "stage/045-needs-decision",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "approved-direction",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T17:59:19Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[redteam] S03 ioscan does not block defense lowering phrased as process (R26-R30)",
-      "url": "https://github.com/hivecommons/hive/issues/28802",
-      "labels": [
-        "help wanted",
-        "security",
-        "approved-direction",
-        "stage/040-covered-by-pr",
-        "agent/redteam",
-        "agent/unknown"
-      ],
-      "created_at": "2026-12-30T17:54:53Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80684,25 +80744,10 @@
         "help wanted",
         "approved-direction",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "hive/partially-addressed",
+        "has-open-pr"
       ],
       "created_at": "2026-12-30T17:02:33Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ A workflow says which forge it came from and what it assumes",
-      "url": "https://github.com/hivecommons/hive/issues/28760",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-30T16:55:22Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80738,66 +80783,10 @@
       "labels": [
         "help wanted",
         "approved-direction",
-        "stage/040-covered-by-pr"
+        "stage/010-actionable",
+        "hive/partially-addressed"
       ],
       "created_at": "2026-12-30T16:41:32Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Flow card: how far the running build is behind, and one Request upgrade button",
-      "url": "https://github.com/hivecommons/hive/issues/28744",
-      "labels": [
-        "help wanted",
-        "approved-direction",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-12-30T16:41:21Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ Flow card: say when the base branch is red, name the likely cause and start a fix",
-      "url": "https://github.com/hivecommons/hive/issues/28743",
-      "labels": [
-        "help wanted",
-        "needs-human",
-        "approved-direction",
-        "stage/005-excluded"
-      ],
-      "created_at": "2026-12-30T16:41:19Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[architect] Gate proposal: hand-mirrored wire-struct sets (hub/spoke heartbeat triple, dashboard REST client copies, hivectl relay-status decoders)",
-      "url": "https://github.com/hivecommons/hive/issues/28740",
-      "labels": [
-        "help wanted",
-        "agent/architect",
-        "architecture",
-        "tech-debt",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed",
-        "agent/unknown"
-      ],
-      "created_at": "2026-12-30T16:39:10Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80813,9 +80802,11 @@
         "help wanted",
         "agent/sec-check",
         "security",
-        "stage/040-covered-by-pr",
+        "needs-human",
+        "hive/verified-open",
         "hive/partially-addressed",
-        "hive/claimed-by-human"
+        "stage/045-needs-decision",
+        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
       ],
       "created_at": "2026-12-30T16:28:26Z"
     },
@@ -80831,8 +80822,9 @@
       "url": "https://github.com/hivecommons/hive/issues/28730",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "blocked",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T16:28:02Z"
     },
@@ -80848,8 +80840,9 @@
       "url": "https://github.com/hivecommons/hive/issues/28729",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "blocked",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T16:27:56Z"
     },
@@ -80865,8 +80858,9 @@
       "url": "https://github.com/hivecommons/hive/issues/28728",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "blocked",
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T16:27:50Z"
     },
@@ -80882,8 +80876,8 @@
       "url": "https://github.com/hivecommons/hive/issues/28727",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T16:27:44Z"
     },
@@ -80899,27 +80893,10 @@
       "url": "https://github.com/hivecommons/hive/issues/28726",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T16:27:20Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ A workflow goes on after merge, and says what done means",
-      "url": "https://github.com/hivecommons/hive/issues/28725",
-      "labels": [
-        "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
-      ],
-      "created_at": "2026-12-30T16:26:56Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80933,7 +80910,9 @@
       "url": "https://github.com/hivecommons/hive/issues/28692",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr"
+        "stage/020-claimed",
+        "hive/partially-addressed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-30T15:23:09Z"
     },
@@ -80945,33 +80924,16 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[dedupe] triage: duplicate and overlapping open issues/PRs to consolidate",
-      "url": "https://github.com/hivecommons/hive/issues/28690",
+      "title": "🌱 Run the workflow scenarios at every ACMM level and for restricted agents",
+      "url": "https://github.com/hivecommons/hive/issues/28679",
       "labels": [
         "help wanted",
-        "agent/dedupe",
-        "triage/advisory",
-        "stage/005-excluded"
-      ],
-      "created_at": "2026-12-30T15:19:31Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ quality: hive-coverage contract + reusable workflow — per-repo coverage for any Hive deployment",
-      "url": "https://github.com/hivecommons/hive/issues/28675",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr",
+        "approved-direction",
+        "stage/020-claimed",
         "hive/partially-addressed",
         "hive/claimed-by-human"
       ],
-      "created_at": "2026-12-30T15:08:01Z"
+      "created_at": "2026-12-30T15:09:20Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80981,15 +80943,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ A workflow changes one built-in rule, adds a stage, and names its engine contract",
-      "url": "https://github.com/hivecommons/hive/issues/28664",
+      "title": "♻️ Worker lanes and dispatch read the one verdict",
+      "url": "https://github.com/hivecommons/hive/issues/28659",
       "labels": [
         "help wanted",
-        "needs-human",
-        "stage/045-needs-decision",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "approved-direction",
+        "stage/010-actionable"
       ],
-      "created_at": "2026-12-30T14:52:07Z"
+      "created_at": "2026-12-30T14:51:50Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80999,14 +80960,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ Review perspectives belong to the workflow",
-      "url": "https://github.com/hivecommons/hive/issues/28661",
+      "title": "♻️ Holds, merge labels and the merge lanes read the one verdict",
+      "url": "https://github.com/hivecommons/hive/issues/28658",
       "labels": [
         "help wanted",
-        "stage/045-needs-decision",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "approved-direction",
+        "stage/010-actionable"
       ],
-      "created_at": "2026-12-30T14:51:58Z"
+      "created_at": "2026-12-30T14:51:47Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -81016,14 +80977,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "✨ A workflow declares its own merge rules, and they are enforced",
-      "url": "https://github.com/hivecommons/hive/issues/28660",
+      "title": "🌱 One evaluator for an item's whole verdict, compared with today's answers",
+      "url": "https://github.com/hivecommons/hive/issues/28656",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "blocked",
+        "stage/005-excluded"
       ],
-      "created_at": "2026-12-30T14:51:54Z"
+      "created_at": "2026-12-30T14:51:31Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -81033,33 +80994,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "🌱 hive-default ships as a bundle file, loaded like every other workflow",
-      "url": "https://github.com/hivecommons/hive/issues/28654",
+      "title": "♻️ No code asks for the name hive-default",
+      "url": "https://github.com/hivecommons/hive/issues/28655",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "blocked",
+        "stage/005-excluded"
       ],
-      "created_at": "2026-12-30T14:51:21Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 Activity Monitor still asks for a decision after a GitHub approval answered it, and does not say that the PR is soaking",
-      "url": "https://github.com/hivecommons/hive/issues/28611",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "created_at": "2026-12-30T13:45:51Z"
+      "created_at": "2026-12-30T14:51:25Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -81312,8 +81254,8 @@
         "help wanted",
         "approved-direction",
         "proposal",
-        "stage/010-actionable",
-        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
+        "stage/020-claimed",
+        "hive/claimed-by-human"
       ],
       "created_at": "2026-12-04T03:51:47Z"
     },
