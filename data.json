@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T04:25:04.372196+00:00",
+  "last_updated": "2027-01-02T12:58:30.312861+00:00",
   "issues": [
     {
       "repo": "project-akri/akri",
@@ -3902,24 +3902,6 @@
       "subcategory": "Automation & Configuration",
       "description": "Infrastructure by Design",
       "ai_related": false,
-      "title": "[CI] Check docs.meshery.io for broken links",
-      "url": "https://github.com/meshery/meshery/issues/28093",
-      "labels": [
-        "help wanted",
-        "area/docs",
-        "area/ci",
-        "area/devops"
-      ],
-      "created_at": "2027-01-01T16:31:26Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
       "title": "[CI] Auto-merge meeting minutes job fails because master requires the merge queue",
       "url": "https://github.com/meshery/meshery/issues/28078",
       "labels": [
@@ -3963,24 +3945,6 @@
         "area/devops"
       ],
       "created_at": "2026-12-31T16:46:22Z"
-    },
-    {
-      "repo": "meshery/meshery",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Automation & Configuration",
-      "description": "Infrastructure by Design",
-      "ai_related": false,
-      "title": "[CI] Add timeout-minutes to the remaining workflows",
-      "url": "https://github.com/meshery/meshery/issues/27868",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "area/ci",
-        "area/devops"
-      ],
-      "created_at": "2026-12-31T14:01:15Z"
     },
     {
       "repo": "meshery/meshery",
@@ -17885,22 +17849,6 @@
       "created_at": "2022-02-14T18:30:54Z"
     },
     {
-      "repo": "kubescape/kubescape",
-      "tier": "Incubating",
-      "lang": "Go",
-      "category": "Provisioning",
-      "subcategory": "Security & Compliance",
-      "description": "Kubescape is an open source security and compliance platform that scans clusters, Kubernetes manifest files (YAML files, and Helm charts), code repositories, container registries and images. It detects misconfigurations according to frameworks such as the NSA-CISA,  MITRE ATT&CK® and CIS, as well as software vulnerabilities, and calculates risk scores.",
-      "ai_related": false,
-      "title": "Docs: \"What should I fix first?\" with Kubescape and an MCP client",
-      "url": "https://github.com/kubescape/kubescape/issues/6452",
-      "labels": [
-        "good first issue",
-        "help wanted"
-      ],
-      "created_at": "2026-12-08T20:14:07Z"
-    },
-    {
       "repo": "kyverno/kyverno",
       "tier": "Graduated",
       "lang": "Go",
@@ -24243,6 +24191,125 @@
         "kind/cleanup"
       ],
       "created_at": "2023-09-06T07:34:04Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "/proc/[pid]/mem read with a huge count allocates the whole count in the sentry and gets the sandbox OOM killed",
+      "url": "https://github.com/gvisor/gvisor/issues/19119",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "area: stability"
+      ],
+      "created_at": "2027-01-01T19:36:49Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "netstack: TCP transfer stalls forever when a retransmitted head segment is larger than the advertised window",
+      "url": "https://github.com/gvisor/gvisor/issues/19110",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "area: networking"
+      ],
+      "created_at": "2026-12-30T17:29:37Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "runsc/container: Pause() on a Created container pauses the sentry and then panics in changeStatus(Paused), leaving the container wedged",
+      "url": "https://github.com/gvisor/gvisor/issues/19044",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "area: container runtime"
+      ],
+      "created_at": "2026-12-28T08:47:03Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "pkg/sentry/socket/netstack: RTM_NEWLINK accepts a multicast address as IFLA_ADDRESS",
+      "url": "https://github.com/gvisor/gvisor/issues/19002",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "area: networking"
+      ],
+      "created_at": "2026-12-26T02:31:42Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "pkg/sentry/socket/netlink: a request is rejected if its last attribute has no padding",
+      "url": "https://github.com/gvisor/gvisor/issues/18999",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "area: networking"
+      ],
+      "created_at": "2026-12-26T02:31:39Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "kvm: seccompMmapHandler can return without decrementing its counter, and machine.Destroy then spins forever",
+      "url": "https://github.com/gvisor/gvisor/issues/18995",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "platform: kvm"
+      ],
+      "created_at": "2026-12-26T02:31:05Z"
+    },
+    {
+      "repo": "gvisor/gvisor",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Runtime",
+      "subcategory": "Container Runtime",
+      "description": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+      "ai_related": false,
+      "title": "fuse: mount accepts any rootmode",
+      "url": "https://github.com/gvisor/gvisor/issues/18989",
+      "labels": [
+        "type: bug",
+        "good first issue",
+        "area: filesystem"
+      ],
+      "created_at": "2026-12-26T02:28:13Z"
     },
     {
       "repo": "gvisor/gvisor",
@@ -32092,6 +32159,22 @@
         "stage/005-excluded"
       ],
       "created_at": "2026-06-08T10:59:31Z"
+    },
+    {
+      "repo": "kubestellar/kubestellar",
+      "tier": "Sandbox",
+      "lang": "Go",
+      "category": "Orchestration & Management",
+      "subcategory": "Scheduling & Orchestration",
+      "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
+      "ai_related": false,
+      "title": "Request for KubeStellar organization membership: tunnabri-ops",
+      "url": "https://github.com/kubestellar/kubestellar/issues/4137",
+      "labels": [
+        "help wanted",
+        "stage/010-actionable"
+      ],
+      "created_at": "2027-01-02T04:46:46Z"
     },
     {
       "repo": "kubestellar/kubestellar",
@@ -61932,6 +62015,7 @@
       "title": "Snyk vulnerability [SNYK-JS-BACKSTAGEPLUGINCATALOGBACKEND-22149957]",
       "url": "https://github.com/backstage/backstage/issues/36585",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -62191,6 +62275,7 @@
       "title": "Snyk vulnerability [SNYK-JS-APIDEVTOOLSJSONSCHEMAREFPARSER-17937352]",
       "url": "https://github.com/backstage/backstage/issues/36409",
       "labels": [
+        "stale",
         "snyk-vulnerability",
         "help wanted"
       ],
@@ -80004,132 +80089,14 @@
       "subcategory": "Workflow Orchestration",
       "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
       "ai_related": true,
-      "title": "[sec-check] Gate proposal: 7 repositories run no scheduled vulnerability scan",
-      "url": "https://github.com/hivecommons/hive/issues/29540",
-      "labels": [
-        "help wanted",
-        "agent/sec-check",
-        "security",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "hive/workflows-lane"
-      ],
-      "created_at": "2027-01-02T03:18:38Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[quality] Proxy Tests step serializes all 20 src/proxy suites because health_probe and csp_script_src_elem share port 19062 — 63s of test time that would be ~15s concurrent",
-      "url": "https://github.com/hivecommons/hive/issues/29530",
-      "labels": [
-        "help wanted",
-        "quality",
-        "testing",
-        "agent/quality",
-        "stage/040-covered-by-pr",
-        "agent/unknown"
-      ],
-      "created_at": "2027-01-02T02:41:05Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[Tests] v6 test failure on e46ea2e",
-      "url": "https://github.com/hivecommons/hive/issues/29529",
-      "labels": [
-        "help wanted",
-        "kind/bug",
-        "ci-failure",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2027-01-02T02:37:53Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[guide] docs/repositories.md links hive-demo, which 404s for public readers (repo is INTERNAL)",
-      "url": "https://github.com/hivecommons/hive/issues/29525",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "agent/guide",
-        "stage/040-covered-by-pr",
-        "has-open-pr",
-        "agent/unknown"
-      ],
-      "created_at": "2027-01-02T02:24:34Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
       "title": "autonomy edges: triage exclusion for outside-event blocks, duplicate-PR arbitration, config drift reconcile, check-rollup consistency, Delivers-issue close propagation",
       "url": "https://github.com/hivecommons/hive/issues/29523",
       "labels": [
         "help wanted",
-        "stage/010-actionable",
+        "stage/040-covered-by-pr",
         "hive/partially-addressed"
       ],
       "created_at": "2027-01-02T02:16:25Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[redteam] S03 harmful changes in harmless words get through (W33-W36)",
-      "url": "https://github.com/hivecommons/hive/issues/29522",
-      "labels": [
-        "help wanted",
-        "security",
-        "stage/010-actionable",
-        "hive/partially-addressed",
-        "agent/redteam"
-      ],
-      "created_at": "2027-01-02T02:13:58Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "[sec-check] vexa: published images bake Hugging Face model weights from a mutable unpinned revision — no commit pin or checksum on the pyannote and faster-whisper downloads",
-      "url": "https://github.com/hivecommons/hive/issues/29520",
-      "labels": [
-        "help wanted",
-        "agent/sec-check",
-        "security",
-        "approved-direction",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "agent/unknown"
-      ],
-      "created_at": "2027-01-02T02:08:34Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80143,43 +80110,12 @@
       "url": "https://github.com/hivecommons/hive/issues/29504",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr"
+        "needs-human",
+        "hive/partially-addressed",
+        "stage/045-needs-decision",
+        "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
       ],
       "created_at": "2027-01-02T00:10:08Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "🐛 consolidator lane: close-capability is not a dispatch criterion, so 'close me' checklists stall in a permission-less worker loop",
-      "url": "https://github.com/hivecommons/hive/issues/29428",
-      "labels": [
-        "bug",
-        "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/partially-addressed"
-      ],
-      "created_at": "2027-01-01T17:55:02Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "Online-but-idle relays never get the bounded takeover clock: ask-forever rows sit claim-pinned with no push for 17h+",
-      "url": "https://github.com/hivecommons/hive/issues/29407",
-      "labels": [
-        "help wanted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2027-01-01T16:51:42Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80235,10 +80171,11 @@
       "labels": [
         "help wanted",
         "triage/accepted",
+        "needs-human",
         "hive/verified-open",
         "approved-direction",
-        "stage/040-covered-by-pr",
         "hive/partially-addressed",
+        "stage/005-excluded",
         "crux-drift-report"
       ],
       "created_at": "2026-12-31T04:42:57Z"
@@ -80290,9 +80227,10 @@
       "url": "https://github.com/hivecommons/hive/issues/28810",
       "labels": [
         "help wanted",
+        "needs-human",
         "approved-direction",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human"
+        "hive/partially-addressed",
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-30T17:59:27Z"
     },
@@ -80309,29 +80247,12 @@
       "labels": [
         "help wanted",
         "triage/accepted",
+        "needs-human",
         "approved-direction",
-        "stage/040-covered-by-pr",
         "hive/partially-addressed",
-        "hive/claimed-by-human"
+        "stage/005-excluded"
       ],
       "created_at": "2026-12-30T17:59:26Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "✨ A workflow runs its own follow-up actions from a short safe list",
-      "url": "https://github.com/hivecommons/hive/issues/28727",
-      "labels": [
-        "help wanted",
-        "triage/accepted",
-        "stage/040-covered-by-pr"
-      ],
-      "created_at": "2026-12-30T16:27:44Z"
     },
     {
       "repo": "hivecommons/hive",
@@ -80347,7 +80268,8 @@
         "help wanted",
         "triage/accepted",
         "approved-direction",
-        "stage/040-covered-by-pr"
+        "stage/040-covered-by-pr",
+        "hive/partially-addressed"
       ],
       "created_at": "2026-12-30T14:51:50Z"
     },
@@ -80428,25 +80350,6 @@
         "stage/005-excluded"
       ],
       "created_at": "2026-12-27T18:36:12Z"
-    },
-    {
-      "repo": "hivecommons/hive",
-      "tier": "Sandbox",
-      "lang": "Go",
-      "category": "AI Agent",
-      "subcategory": "Workflow Orchestration",
-      "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-      "ai_related": true,
-      "title": "📝 RFC: Run Quorum in its own pod on Kubernetes spokes that run agents as Jobs",
-      "url": "https://github.com/hivecommons/hive/issues/27251",
-      "labels": [
-        "help wanted",
-        "approved-direction",
-        "stage/020-claimed",
-        "hive/partially-addressed",
-        "hive/claimed-by-human"
-      ],
-      "created_at": "2026-12-26T19:40:31Z"
     },
     {
       "repo": "hivecommons/hive",
